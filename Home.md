@@ -1,3 +1,2 @@
-#Welcome to the DSPiRA wiki!
+# Welcome to the DSPiRA wiki!
 
-$\lamba$
