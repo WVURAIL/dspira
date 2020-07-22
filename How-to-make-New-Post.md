@@ -76,7 +76,7 @@ https://www.youtube.com/watch?v=jS5fTzMP_mg
 
 The above video is a video of Kermit the frog singing the rainbow connention
 ```
-```
+
 
 # Viewing the live webpage
 [wvurail.org/dspira-lessons](http://wvurail.org/dspira-lessons/)
