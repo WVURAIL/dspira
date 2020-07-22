@@ -56,6 +56,11 @@ tags: ['School Teachers', 'Students', 'Hobbyists' ]
 ```
 [Google](http://www.google.com){: .button}
 ```
+In Google Drive, 
+EXAMPLE:
+- open document
+- click share button (upper right corner)
+- ind ialogue box, change the get link attribute to Anyone with link with viewer priveleges 
 
 Add an embedded window of the youtube video to the page by simply paste the youtube link on the markdown page on its own. Please add a couple of lines describing the contents of the video at minimum. 
 
