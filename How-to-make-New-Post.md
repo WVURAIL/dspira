@@ -65,9 +65,9 @@ In Google Drive:
 
 EXAMPLE:
 - To add a Google doc lesson:
-http://www.google.com){: .button}
-[Velocity Curve Lesson](https://docs.google.com/document/d/1Rltdd6kSORlVFIaczRCB88xuIuG9YNwl-tOnGOPAy2o/edit?usp=sharing)
-
+```
+[Velocity Curve Lesson](https://docs.google.com/document/d/1Rltdd6kSORlVFIaczRCB88xuIuG9YNwl-tOnGOPAy2o/edit?usp=sharing){: .button}
+```
 
 - Add YouTube link:
 Add an embedded window of the youtube video to the page by simply paste the youtube link on the markdown page on its own. Please add a couple of lines describing the contents of the video at minimum. 
