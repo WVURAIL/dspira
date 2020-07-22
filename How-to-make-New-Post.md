@@ -17,10 +17,6 @@ dspira-lessons/Engineering/
 
 Again, the `_posts` folder is where your blog posts live. You typically write posts in Markdown, HTML is also supported.
 
-# Viewing the live webpage
-[wvurail.org/dspira-lessons](http://wvurail.org/dspira-lessons/)
-
-
 To create a post, add a file to appropriate `_posts` directory with the following format:
 
 ```
@@ -81,3 +77,7 @@ https://www.youtube.com/watch?v=jS5fTzMP_mg
 The above video is a video of Kermit the frog singing the rainbow connention
 ```
 ```
+
+# Viewing the live webpage
+[wvurail.org/dspira-lessons](http://wvurail.org/dspira-lessons/)
+
