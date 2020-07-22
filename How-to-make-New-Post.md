@@ -60,7 +60,9 @@ In Google Drive,
 EXAMPLE:
 - open document
 - click share button (upper right corner)
-- ind ialogue box, change the get link attribute to Anyone with link with viewer priveleges 
+- in dialogue box, change the get link attribute to Anyone with link with viewer priveleges. see screenshot below
+
+![screen shot of changing permissions of google document](https://github.com/WVURAIL/dspira-lessons/blob/master/images/SharedScreenshot.jpg)
 
 Add an embedded window of the youtube video to the page by simply paste the youtube link on the markdown page on its own. Please add a couple of lines describing the contents of the video at minimum. 
 
