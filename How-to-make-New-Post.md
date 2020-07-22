@@ -56,14 +56,20 @@ tags: ['School Teachers', 'Students', 'Hobbyists' ]
 ```
 [Google](http://www.google.com){: .button}
 ```
-In Google Drive, 
-EXAMPLE:
+In Google Drive:
 - open document
 - click share button (upper right corner)
 - in dialogue box, change the get link attribute to Anyone with link with viewer priveleges. see screenshot below
 
 ![screen shot of changing permissions of google document](https://github.com/WVURAIL/dspira-lessons/blob/master/images/SharedScreenshot.jpg)
 
+EXAMPLE:
+- To add a Google doc lesson:
+http://www.google.com){: .button}
+[Velocity Curve Lesson](https://docs.google.com/document/d/1Rltdd6kSORlVFIaczRCB88xuIuG9YNwl-tOnGOPAy2o/edit?usp=sharing)
+
+
+- Add YouTube link:
 Add an embedded window of the youtube video to the page by simply paste the youtube link on the markdown page on its own. Please add a couple of lines describing the contents of the video at minimum. 
 
 ```
