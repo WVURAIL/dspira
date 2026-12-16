@@ -43,7 +43,7 @@ jobs:
         python3 tools/test_export_assembly_guides.py
         python3 -m pip install --quiet PyMuPDF==1.28.2
         python3 -m pip install --quiet -r tools/notebook-requirements.txt
-        bundle exec jekyll build --trace
+        bundle exec jekyll build --trace --config _config.yml,tools/velocity-lab.yml
         python3 tools/test_publish_assets.py
         python3 tools/test_publish_hardware.py
         python3 tools/test_publish_notebooks.py
@@ -232,6 +232,20 @@ jobs:
         test ! -e _site/CNAME
         if grep -q 'name="robots" content="noindex"' _site/index.html; then exit 1; fi
         grep -q 'href="/dspira/' _site/index.html
+    - name: Set up Python for the interactive velocity notebook
+      uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+      with:
+        python-version: '3.12'
+    - name: Build and validate the browser workspace
+      env:
+        GITHUB_TOKEN: ''
+      run: |
+        set -euo pipefail
+        python -m venv "$RUNNER_TEMP/velocity-env"
+        source "$RUNNER_TEMP/velocity-env/bin/activate"
+        python -m pip install --quiet --only-binary=:all: --require-hashes -r tools/velocity-lab-requirements.txt
+        python -m pip check
+        python tools/build_velocity_lab.py --site _site
     - name: Upload the built site
       if: always()
       uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
