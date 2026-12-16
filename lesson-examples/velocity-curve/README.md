@@ -23,5 +23,10 @@ Verified against numpy 2.x / scipy 1.17 / matplotlib 3.10.
 
 ## Provenance
 
-Originally written for DSPIRA, this notebook lived in the now-archived `dspira-jupyter` repository. It appeared alongside unrelated JupyterLite demonstrations and had no lesson links. Moved here so it lives with the lesson it belongs
-to. It now reads data from CSV instead of hard-coding values. It also supports matplotlib 3.5+ (`plt.grid(b=...)` was removed).
+Pranav Sanghavi contributed the [original DSPIRA notebook and measurements](https://github.com/WVURAIL/dspira-site/tree/archive/dspira-jupyter/source-2022/content)
+to the JupyterLite project in 2022. The teaching edition here reads the seven
+measurements from a CSV file and uses the current Matplotlib grid argument.
+
+The [2022 JupyterLite site files](https://github.com/WVURAIL/dspira-site/tree/archive/dspira-jupyter/published-2022)
+are preserved separately for reference. Use the notebook and CSV in this
+directory for the current lesson.
