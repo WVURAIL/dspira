@@ -234,25 +234,44 @@ us. **Does it matter what units the frequency is in?**
 What we want is how fast hydrogen orbits the galactic center, as a function of
 how far out it is. What we measure is its speed along one line of sight.
 
-Use 200 km/s for the Sun's orbital speed; estimates range from 180 to 250 km/s. Use an orbital radius of 8 kpc, with roughly 1 kpc uncertainty. (The Earth's 30 km/s around the Sun
-matters for a careful measurement. Skip it for now.)
+For this classroom model, use the original lab values of 8 kpc and 200 km/s.
+These are the Sun's distance from the Galactic center and the assumed circular speed there.
+Call them \\(R_0\\) and \\(V_0\\), respectively.
+The diagram labels the same quantities \\(R_e\\) and \\(V_e\\).
 
 ![The tangent point method]({{ site.baseurl }}/images/astronomy/galactic-rotation.png)
 
-Use the **tangent point method**. Assume the fastest hydrogen along a sightline lies closest to the galactic center. Its orbital motion follows your line of sight there. So take the most extreme velocity
-you measured — most negative or most positive — at each galactic longitude.
+Use the **tangent point method** in the Galactic plane, assuming circular motion.
+Use radial velocities relative to the local standard of rest (LSR).
+The Doppler conversion above gives an observer-frame velocity.
+Apply the LSR correction for your time and pointing once, unless the spectrum already uses that frame.
 
-The radius that corresponds to is
+Write longitude \\(l\\) as a signed angle about the Galactic center.
+For example, 330° is −30°.
+Use only directions with \\(0 < |l| < 90^\circ\\).
+Choose the terminal velocity \\(v_{\rm t}\\) on the hydrogen emission profile.
+Use the positive edge in quadrant I and the negative edge in quadrant IV.
 
-$$ R_l = R_e \sin(l) $$
+At the tangent point the sightline is perpendicular to the radius.
+The right triangle in the diagram gives the **distance** from the Galactic center in either quadrant.
 
-with \\(R_e\\) the Sun's distance from the center and \\(l\\) the galactic
-longitude — valid, again, only for \\(|l| < 90°\\). The rotation speed there is
+$$
+R_l = R_0 |\sin l|
+$$
 
-$$ V_l = | V_{los} | + V_e \sin(|l|) $$
+The gas moves parallel to the sightline there, toward us or away from us.
+For the terminal velocities with the signs specified above, the circular speed is
 
-with \\(V_{los}\\) the extreme velocity at that longitude and \\(V_e\\) the Sun's
-orbital speed.
+$$
+V_l = |v_{\rm t}| + V_0 |\sin l|.
+$$
+
+**Check the signs with a model.** Try +30° with +100 km/s, then −30° with −100 km/s.
+Both cases give a radius of 4 kpc and a circular speed of 200 km/s.
+These pairs are practice values.
+
+For the geometry and velocity conventions, see [Sofue, *Rotation and mass in the Milky Way and spiral galaxies*](https://doi.org/10.1093/pasj/psw103)
+and [McClure-Griffiths and Dickey on fourth-quadrant measurements](https://doi.org/10.1086/522297).
 
 Plot \\(V_l\\) against \\(R_l\\) and you have a rotation curve for the Milky Way.
 
@@ -263,13 +282,15 @@ its mass in the visible disk would give you.**
 
 ## A worked example: the Green Bank Telescope
 
-The 2017 DSPIRA cohort connected their new spectrometer to the **Green Bank Telescope**. They recorded a 24-hour drift scan. That notebook is
-here, with the calibration worked through:
+The 2017 DSPIRA cohort used a GNU Radio spectrometer at the **Green Bank Telescope**.
+The 19,280 integrations span about 10.70 hours from the first integration timestamp to the last.
 
 * [Read the GBT drift scan notebook]({{ '/notebooks/gbt-drift/' | relative_url }}){: .btn .btn-wvu-blue}
 
-The data file remains on Green Bank's systems and is not included. This notebook reverses that observation's intermediate-frequency downconversion and corrects a clock error. It also selects integration ranges specific to that file. Read it as a worked example. Before applying it to your data, follow the README's instructions for adapting it. Comparing a horn telescope's spectrum against a 100 m
-dish's is worth the detour.
+Start with the saved spectra. The team used a reference interval and assumed temperatures to estimate gain.
+[Check the gain and the elapsed time]({{ '/institute/' | relative_url }}#read-the-drift-scan) without the original HDF5 recording.
+Compare the reference interval with the next 100 integrations.
+The frequency reversal, clock correction and integration ranges belong to this observation.
 
 ## Where this lab stops
 

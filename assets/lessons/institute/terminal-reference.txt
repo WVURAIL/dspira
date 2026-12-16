@@ -1,0 +1,44 @@
+DSPIRA   |   Terminal reference for an observing session
+West Virginia University Radio Astronomy Instrumentation Laboratory
+
+FIND YOUR FILES
+  pwd                         Print the current directory.
+  ls -lh                      List names and file sizes.
+  cd ~/Downloads              Enter Downloads if it is in your home directory.
+  cd ..                       Move up one directory.
+  df -h .                     Show free space on the current filesystem.
+  du -sh .                    Show the size of the current directory tree.
+
+INSPECT A TEXT FILE
+  file "scan.csv"             Check the file type. Quote names containing spaces.
+  head -n 3 "scan.csv"        Show the first three lines.
+  tail -n 2 "scan.csv"        Show the final two lines.
+  less "scan.csv"             Browse the file. Press q to exit.
+  grep '^120,' "scan.csv"     Select lines that start with 120 and a comma.
+  awk 'END {print NR}' "scan.csv"
+                              Count records, including any header.
+
+PRACTICE WITH THE SAMPLE
+  Download quadrants_ii_iii_velocity_vs_longitude.csv from the institute
+  exercises. Open the folder containing it in a terminal. Try these lines.
+
+  sample=quadrants_ii_iii_velocity_vs_longitude.csv
+  head -n 2 "$sample"
+  awk -F, 'NR > 1 && NF == 2 {n++} END {print n}' "$sample"
+  grep '^120,' "$sample"
+
+  The first line gives the quantity and unit for each column. Expect seven
+  data rows. The row at 120 degrees gives 66.1 km/s. Text tools work on CSV.
+  Use the observation lesson's HDF5 instructions for a binary recording.
+
+CHECK A SOFTWARE COPY
+  git status --short          Show local edits before attempting an update.
+  git branch --show-current   Check the working branch.
+  git log -1 --oneline        Record the revision in your observation notes.
+  man grep                    Read a command's manual. Press q to exit.
+
+Keep the original recording unchanged. Work on a copy in another folder.
+Record the target, time reference, frequency units and receiver settings.
+
+Adapted from the DSPIRA institute Linux notes by Pranav Sanghavi.
+https://rail.wvu.edu/dspira/CommandLine_and_Git/

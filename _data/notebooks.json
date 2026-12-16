@@ -50,11 +50,11 @@
     "summary": "Read the 2017 observation and its ten preserved plots.",
     "lesson": "/Observations/",
     "lesson_title": "Observation and analysis lesson",
-    "requirements": "Use Python 3, Jupyter, NumPy, Matplotlib, and h5py. The original HDF5 dataset is unavailable.",
+    "requirements": "To run the cells, use the original recording with Python, Jupyter, NumPy, Matplotlib and h5py. The download contains the saved plots and analysis code.",
     "notes": [
-      "The ten plots shown here come from the original 2017 run. They have not been recomputed.",
-      "The original HDF5 dataset is missing, so this notebook cannot currently be rerun as supplied.",
-      "Frequency conversion, clock correction, and integration ranges are specific to the GBT observation. Adapt them before analyzing another dataset."
+      "The 2017 DSPIRA team recorded 19,280 spectra spanning 10.70 hours between the first and last integrations.",
+      "The gain estimate uses a reference interval with assumed sky and system temperatures. Compare its spectrum with the following 100 integrations.",
+      "Use your own frequency conversion, time correction and reference interval for a different observation."
     ],
     "group": "Teaching examples"
   },
