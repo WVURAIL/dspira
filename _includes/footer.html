@@ -72,10 +72,12 @@ accessibility statement is the lab's and covers this site too.
             <div class="col-md-8 col-xl-4 mb-4 mb-md-0">
                <h2 class="h6 fw-bold text-wvu-gold mb-3">Lessons</h2>
                <ul class="list-unstyled mb-0 lh-sm">
-                  <li class="mb-3"><a class="text-decoration-none" href="{{ '/all/' | relative_url }}">All lessons</a></li>
-                  <li class="mb-3"><a class="text-decoration-none" href="{{ '/kits/' | relative_url }}">Telescope kits</a></li>
+                  {%- for item in site.data.nav %}
+                  {%- unless item.home %}
+                  <li class="mb-3"><a class="text-decoration-none" href="{{ item.url | relative_url }}">{{ item.footer | default: item.text | escape }}</a></li>
+                  {%- endunless %}
+                  {%- endfor %}
                   <li class="mb-3"><a class="text-decoration-none" href="{{ '/labs/' | relative_url }}">Associate research labs</a></li>
-                  <li class="mb-3"><a class="text-decoration-none" href="{{ '/forum/' | relative_url }}">Ask on GitHub Discussions</a></li>
                   <li class="mb-3"><a class="text-decoration-none" href="{{ '/updates/' | relative_url }}">Lesson updates (RSS)</a></li>
                </ul>
             </div>

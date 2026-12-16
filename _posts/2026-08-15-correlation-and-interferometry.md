@@ -10,6 +10,7 @@ order: 8
 permalink: /correlation-and-interferometry/
 meta_description: "Explore convolution, autocorrelation, and cross-correlation. Use GNU Radio labs to understand how two horn telescopes form an interferometer."
 equipment: "A computer with Jupyter, NumPy, SciPy, and Matplotlib to run the notebook. Simulations require no telescope."
+no_telescope: "Explore the notebook’s saved plots or run the simulations in Jupyter."
 preparation: "Review waves, phase, and Fourier analysis. Read the theory alongside the notebook before attempting the optional hardware extension."
 ---
 

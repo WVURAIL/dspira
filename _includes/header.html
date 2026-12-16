@@ -41,9 +41,9 @@ class, so the two cannot drift apart.
       <div class="container">
          {%- comment %}
          Below the lg breakpoint the Design System hides .wvu-site-nav__items
-         until its script adds is-opened; this button is the DS's own toggle
-         markup, class for class, so that script drives it. Without JavaScript
-         the footer still lists every route.
+         until its script adds is-opened. The script adds data-meom-nav when
+         it takes control. Before then, lessons.css exposes the links directly.
+         The footer also lists all routes using the same navigation data.
          {% endcomment %}
          <button aria-controls="wvu-site-nav__items" aria-expanded="false" type="button"
                  class="wvu-site-nav__toggle js-wvu-site-nav-toggle border-0 bg-transparent text-white position-relative ps-0 pe-3 d-flex d-lg-none align-items-center">

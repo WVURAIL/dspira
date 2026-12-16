@@ -9,6 +9,7 @@ categories: ['Astronomy']
 order: 5
 meta_description: "Measure the speed of Earth around the Sun with radio telescope data. Use classroom models, Doppler shifts, and guided student activities."
 equipment: "Student worksheets, Stellarium, and the linked class spreadsheet. Supplied telescope data support the analysis without a telescope."
+no_telescope: "Compare a model of Earth’s motion with the supplied observations in a spreadsheet."
 preparation: "Start with motion, coordinate systems, and Doppler shifts. Collecting your own telescope data is an optional final activity."
 ---
 This intensive activity sequence is intended for high school students and above. Students eventually use the DSPIRA Radio Horn Telescope to measure Earth's speed around the Sun. The reference point to measure this speed with be the Center of the Galaxy (GC).   

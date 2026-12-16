@@ -33,6 +33,14 @@
 
 /* 01. Text and links ------------------------------------------------------- */
 
+/* The WVU navigation script marks the list when it wires up the menu.
+   If scripts are blocked, keep the links usable on small screens. */
+@media screen and (max-width: 991.98px) {
+   #wvu-site-nav__items:not([data-meom-nav]) { display: flex; flex-wrap: wrap; }
+   #wvu-site-nav__items:not([data-meom-nav]) > li { border-bottom: 0; }
+   #nav-primary .wvu-site-nav__toggle:has(+ ul:not([data-meom-nav])) { display: none !important; }
+}
+
 /* Lesson copy carries filenames (spectrometer_w_cal.grc, gr-radio_astro) and
    bare URLs (CASPER wiki pages, dsprelated articles) wider than a 320px phone.
    break-word splits a word only when it has nowhere else to go, so ordinary

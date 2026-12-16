@@ -10,12 +10,16 @@ lead: Choose an activity, review its materials, and prepare it for your class.
 
 | Your class has | Start here | Prepare first |
 |---|---|---|
-| Internet access, no telescope | [How Fast Are We Moving?]({{ '/HowFastAreWeMoving' | relative_url }}) | Choose a worksheet level and read the teacher notes. |
-| Computers with GNU Radio | [Signals and sound lab]({{ '/dsplab-intro/' | relative_url }}) | Install the software and try the first flowgraph. |
+| A web browser | [Build a wave from harmonics]({{ '/fourier/' | relative_url }}) | Try removing a tone and drawing a wave. Audio is optional. |
+| Internet access and a calculator | [How Fast Are We Moving?]({{ '/HowFastAreWeMoving' | relative_url }}) | Choose a worksheet level and read the teacher notes. |
+| Computers with GNU Radio | [Signals and sound lab]({{ '/dsplab-intro/' | relative_url }}) | Follow the [current software guide]({{ '/software/' | relative_url }}) and test the first flowgraph. |
 | Time and workspace for construction | [Build a telescope]({{ '/start/#build' | relative_url }}) | Review parts, costs, tools, and software compatibility. |
 | A working horn telescope | [Observe the radio sky]({{ '/categories/observing/' | relative_url }}) | Check setup, calibration, and data storage. |
 
-These routes use the same lessons students read. Teacher notes and worksheets stay beside the relevant activity.
+Browse [activities that need no telescope]({{ '/all/' | relative_url }}?no_telescope=1). Filter by equipment such as a browser or a worksheet.
+
+For a longer sequence, follow the [seven institute labs]({{ '/institute/' | relative_url }}).
+The [drift scan exercise]({{ '/institute/' | relative_url }}#read-the-drift-scan) uses archived Green Bank Telescope observations from 2017. Students can work from saved plots with a calculator.
 
 ## Download and adapt materials
 

@@ -1,12 +1,14 @@
 - text: Start here
   url: /start/
 - text: Lessons
+  footer: All lessons
   url: /all/
 - text: Teach
   url: /teach/
 - text: Telescope kits
   url: /kits/
 - text: Help
+  footer: Ask on GitHub Discussions
   url: /forum/
 - text: WVU RAIL
   url: /

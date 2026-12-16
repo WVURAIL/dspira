@@ -4,32 +4,16 @@
    System's own: its navigation script (loaded by the layout, after <main>)
    looks for .js-wvu-site-nav-toggle and .js-wvu-site-nav-items, toggles
    is-opened and aria-expanded, swaps "Open Menu" / "Close Menu", and closes
-   on Escape. This script retires the old service worker, filters lessons,
-   and makes overflowing content keyboard-accessible.                                                */
+   on Escape. This script filters lessons and makes overflowing content
+   keyboard-accessible. */
 (function () {
    "use strict";
-
-   /* --- Retire the old service worker ------------------------------------
-      The previous theme registered a cache-first service worker with no
-      skipWaiting(). It cached the stylesheet and the index page and kept
-      serving them, so a returning visitor could see the old site for as long
-      as they kept a tab open. Deleting sw.js is not enough on its own —
-      browsers that already installed it need to be told to let go.       */
-   if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.getRegistrations().then(function (regs) {
-         regs.forEach(function (r) { r.unregister(); });
-      }).catch(function () { /* nothing to clean up */ });
-      if (window.caches && caches.keys) {
-         caches.keys().then(function (names) {
-            names.forEach(function (n) { caches.delete(n); });
-         }).catch(function () { /* nothing to clean up */ });
-      }
-   }
 
    // Filter lessons and hide modules without matches.
    var filterBox = document.querySelector("[data-lesson-filter]");
    if (filterBox) {
       var input = filterBox.querySelector("#lesson-filter");
+      var noTelescope = filterBox.querySelector("#no-telescope");
       var count = filterBox.querySelector(".filter__count");
       var jump = filterBox.querySelector("[data-results-link]");
       var clear = filterBox.querySelector("[data-clear-filter]");
@@ -47,21 +31,27 @@
       };
       var apply = function () {
          var q = input.value.trim();
+         var filtered = !!q || noTelescope.checked;
          var terms = normalize(q).split(/\s+/).filter(Boolean);
          var shown = 0;
          cards.forEach(function (card) {
             var words = normalize(card.getAttribute("data-search"));
-            var hit = terms.every(function (term) { return words.indexOf(term) !== -1; });
+            // Only a teacher-selected activity qualifies. A mention of a
+            // browser in a construction guide does not make it an activity.
+            var activity = card.querySelector("[data-no-telescope]");
+            var hit = (!noTelescope.checked || !!activity) &&
+               terms.every(function (term) { return words.indexOf(term) !== -1; });
             card.hidden = !hit;
+            if (activity) activity.hidden = !noTelescope.checked;
             if (hit) shown++;
          });
          groups.forEach(function (group) {
             group.hidden = !group.querySelector(".lesson-card:not([hidden])");
          });
-         intros.forEach(function (intro) { intro.hidden = !!q; });
-         jump.hidden = !q || !shown;
-         clear.hidden = !q;
-         count.textContent = !q ? "" : shown === 0
+         intros.forEach(function (intro) { intro.hidden = filtered; });
+         jump.hidden = !filtered || !shown;
+         clear.hidden = !filtered;
+         count.textContent = !filtered ? "" : shown === 0
             ? "No lessons match. Try another search or clear the filter."
             : shown + " of " + cards.length + " lessons match";
       };
@@ -69,14 +59,19 @@
          var url = new URL(window.location.href);
          if (input.value.trim()) url.searchParams.set("q", input.value.trim());
          else url.searchParams.delete("q");
+         if (noTelescope.checked) url.searchParams.set("no_telescope", "1");
+         else url.searchParams.delete("no_telescope");
          window.history.replaceState(window.history.state, "", url.toString());
          apply();
       };
       var restore = function () {
-         input.value = new URL(window.location.href).searchParams.get("q") || "";
+         var params = new URL(window.location.href).searchParams;
+         input.value = params.get("q") || "";
+         noTelescope.checked = params.get("no_telescope") === "1";
          apply();
       };
       input.addEventListener("input", update);
+      noTelescope.addEventListener("change", update);
       window.addEventListener("pageshow", restore);
       window.addEventListener("popstate", restore);
       input.addEventListener("keydown", function (event) {
@@ -84,6 +79,7 @@
       });
       clear.addEventListener("click", function () {
          input.value = "";
+         noTelescope.checked = false;
          update();
          input.focus();
       });
