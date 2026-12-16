@@ -58,19 +58,14 @@ jobs:
         JEKYLL_ENV: production
         HARDWARE_REVISION: ${{ inputs.hardware_revision }}
         NOTEBOOK_REVISION: ${{ inputs.notebook_revision }}
-    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      with:
-        repository: WVURAIL/wvurail.github.io
-        ref: ebaef70170bc770905f01e5f7bff1432d3a6a51f
-        path: .dependencies/checks
-        persist-credentials: false
     - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
       with:
         node-version: '22'
     - name: Trim unused Design System styles
       run: |
-        npm ci --prefix .dependencies/checks/.github/site-tools
-        node .dependencies/checks/.github/site-tools/scripts/trim_styles.mjs _site assets/wvu-design-system/site.min.css
+        npm ci --prefix .github/site-tools
+        npm test --prefix .github/site-tools
+        node .github/site-tools/scripts/trim_styles.mjs _site assets/wvu-design-system/site.min.css
     - name: Embedded videos and watch links
       run: python3 tools/check_videos.py --site _site
     - name: Every lesson and index page built
@@ -167,41 +162,10 @@ jobs:
         print("%d lessons across %d modules" % (sum(len(v) for v in by_module.values()), len(by_module)))
         sys.exit(1 if bad else 0)
         PY
-    - name: The forum rooms send people to their GitHub Discussions category
-      run: |
-        set -euo pipefail
-        # The rooms are plain pages now. SCM ruled that nothing forum-like may
-        # be served from the University domain, so the giscus comment boxes
-        # went; each room links to the Discussions category on GitHub where
-        # its threads have always lived. The slug comes from _data/forum.yml,
-        # and a wrong one is a 404 on GitHub rather than a build error — so
-        # the six URLs are spelled out here as well, verified live, and the
-        # two copies have to agree.
-        fail=0
-        for pair in index:general antennas:antennas astronomy:astronomy \
-                    dsp:dsp electronics:electronics gnuradio:gnu-radio
-        do
-          room=${pair%%:*}
-          slug=${pair##*:}
-          if [ "$room" = index ]; then
-            f="_site/forum/index.html"
-          else
-            f="_site/forum/$room/index.html"
-          fi
-          if [ ! -s "$f" ]; then
-            echo "::error::$f is missing or empty"; fail=1; continue
-          fi
-          grep -qF "href=\"https://github.com/WVURAIL/dspira/discussions/categories/$slug\"" "$f" \
-            || { echo "::error::$f does not link to the '$slug' Discussions category"; fail=1; }
-        done
-        echo "forum rooms checked: 6"
-        # And no page may mention giscus at all. If the word is back, so is a
-        # comment box, or the include that made one.
-        if grep -rli 'giscus' _site --include='*.html'; then
-          echo "::error::giscus is back in the built site — see the pages listed above"
-          fail=1
-        fi
-        exit $fail
+    - name: Check external forum links and earlier threads
+      run: ruby tools/check_forum.rb _site
+    - name: Verify the Fourier activity
+      run: node --test tools/test_fourier.js
     - name: WVU common elements on every page
       run: |
         set -euo pipefail

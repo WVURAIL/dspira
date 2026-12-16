@@ -21,3 +21,5 @@ __pycache__/
 /.dependencies/
 
 /_retired/
+
+/.github/site-tools/node_modules/

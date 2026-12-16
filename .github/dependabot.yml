@@ -39,3 +39,7 @@ updates:
       update-types:
       - minor
       - patch
+- package-ecosystem: npm
+  directory: /.github/site-tools
+  schedule:
+    interval: weekly

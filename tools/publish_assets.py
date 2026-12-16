@@ -33,7 +33,10 @@ def download(url):
     return data
 
 
-def publish(site, manifest, fetch=download):
+SNAPSHOTS = Path(__file__).resolve().parent / 'compatibility'
+
+
+def publish(site, manifest, fetch=download, snapshots=SNAPSHOTS):
     site = Path(site).resolve()
     entries = manifest['files']
     seen = set()
@@ -43,9 +46,13 @@ def publish(site, manifest, fetch=download):
         if old in seen:
             raise ValueError('Repeated legacy address: ' + old)
         seen.add(old)
-        if ('source' in entry) == ('url' in entry):
-            raise ValueError('Each asset needs one local source or pinned URL: ' + old)
-        if 'source' in entry:
+        if sum(key in entry for key in ('source', 'snapshot', 'url')) != 1:
+            raise ValueError('Expected one source per legacy asset: ' + old)
+        if 'snapshot' in entry:
+            file = inside(Path(snapshots).resolve(), entry['snapshot'])
+            if file.suffix != '.payload' or not re.fullmatch(r'[0-9a-f]{64}', entry.get('sha256', '')):
+                raise ValueError('Invalid frozen download: ' + old)
+        elif 'source' in entry:
             if inside(site, entry['source']) == inside(site, old):
                 raise ValueError('An asset cannot alias itself: ' + old)
         else:
@@ -63,7 +70,10 @@ def publish(site, manifest, fetch=download):
                 raise ValueError('Missing published asset: ' + entry['source'])
             data = source.read_bytes()
         else:
-            data = fetch(entry['url'])
+            if 'snapshot' in entry:
+                data = inside(Path(snapshots).resolve(), entry['snapshot']).read_bytes()
+            else:
+                data = fetch(entry['url'])
             if hashlib.sha256(data).hexdigest() != entry['sha256']:
                 raise ValueError('Compatibility asset checksum mismatch: ' + entry['legacy'])
         if target.exists() and (not target.is_file() or target.read_bytes() != data):

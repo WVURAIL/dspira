@@ -2,7 +2,7 @@
   {
     "old": "https://github.com/WVURAIL/os_radio_astro_hw",
     "new": "https://github.com/WVURAIL/dspira-hardware",
-    "behavior": "GitHub repository redirect"
+    "behavior": "Use the current board design repository"
   },
   {
     "old": "https://rail.wvu.edu/dspira-lessons/",
@@ -12,12 +12,12 @@
   {
     "old": "https://github.com/WVURAIL/gr-dspira",
     "new": "https://github.com/WVURAIL/dspira-software",
-    "behavior": "Historical repository retained with a current-project link"
+    "behavior": "Earlier project with a separate maintained successor"
   },
   {
     "old": "https://github.com/WVURAIL/cra",
     "new": "https://rail.wvu.edu/dspira/",
-    "behavior": "Historical repository retained with current lesson links"
+    "behavior": "Earlier classroom materials now have a teaching guide"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/examples/DSPIRA/interferometer_simpleSpectrometer_Lime_adding.grc",
@@ -106,7 +106,7 @@
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro",
     "new": "https://github.com/WVURAIL/radio-research-software",
-    "behavior": "Repository renamed; GitHub redirects the old address"
+    "behavior": "Use the maintained research software repository"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/chart_recorder.py",

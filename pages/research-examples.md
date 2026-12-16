@@ -11,6 +11,8 @@ These exploratory examples support advanced work on pulsars and radio transients
 Andrew Dyck developed them in 2019, with project setup and documentation by Pranav Sanghavi.
 They live in `radio-research-software`, alongside the research applications.
 
+[Original notebooks, pulse-detection code and observing records](https://github.com/WVURAIL/radio-research-software/tree/main/reference/experiments) include a guide to the source revisions. Start with the classroom examples below for current instructions.
+
 ## Read a notebook
 
 Read each notebook directly on DSPIRA. Each page includes a download for opening the example in Jupyter.

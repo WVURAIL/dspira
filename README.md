@@ -4,8 +4,7 @@ Lessons and classroom resources for Digital Signal Processing in Radio Astronomy
 Visit the [DSPIRA website](https://rail.wvu.edu/dspira/) for teaching materials and downloads.
 Start with [CONTRIBUTING.md](CONTRIBUTING.md) to suggest changes or submit a lesson.
 
-The lab website build (`WVURAIL/rail.wvu.github.io`) publishes `main` at
-`rail.wvu.edu/dspira/`; this repository does not deploy a site of its own.
+The lab website build publishes the main branch at https://rail.wvu.edu/dspira/.
 
 ## Find the right files
 
@@ -25,6 +24,8 @@ The lab website build (`WVURAIL/rail.wvu.github.io`) publishes `main` at
 | [css](css/), [assets/js](assets/js/) | Site styles and behavior |
 | [tools](tools/) | Build helpers and link, layout, math, and contrast checks |
 | [.github](.github/) | Publishing workflows, issue templates, and migration records |
+
+The [frozen download guide](tools/compatibility/README.md) explains how the site keeps earlier downloads available independently of the old hosts. See [LICENSE](https://github.com/WVURAIL/dspira-site/blob/main/LICENSE) for the site project and [LICENSE.txt](LICENSE.txt) for third-party notices. Retain the credits and file-specific terms with each contributed resource.
 
 The [asset directory guide](assets/README.md) lists the attachment folders and explains old download addresses.
 `FilesUploaded` has been replaced by folders grouped by lesson or topic.

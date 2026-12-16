@@ -1,12 +1,11 @@
 cff-version: 1.2.0
-message: "If you use DSPIRA lesson materials or curricula in your teaching or research, please cite it as below."
+message: "If you use DSPIRA lesson materials or curricula in your teaching or research, please cite this collection."
 title: "dspira: Digital Signal Processing in Radio Astronomy Curriculum"
 authors:
   - name: "WVU Radio Astronomy Instrumentation Lab (WVURAIL)"
     website: "https://github.com/WVURAIL"
-repository-code: "https://github.com/WVURAIL/dspira"
+repository-code: "https://github.com/WVURAIL/dspira-site"
 url: "https://rail.wvu.edu/dspira/"
-license: "CC-BY-4.0"
 keywords:
   - "education"
   - "dspira"

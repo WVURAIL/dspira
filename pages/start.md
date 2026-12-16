@@ -11,6 +11,8 @@ lead: Choose a route that fits your equipment and interests.
 **No telescope needed:** [How Fast Are We Moving?]({{ '/HowFastAreWeMoving' | relative_url }}) explores orbital motion.
 Choose the basic, advanced, or physics worksheet. You need internet access and the activity materials.
 
+[Build a wave from harmonics]({{ '/fourier/' | relative_url }}) runs in a browser. Draw a waveform, change its frequency content and compare the result. Audio is optional.
+
 For a software activity, [the introductory GNU Radio lab]({{ '/dsplab-intro/' | relative_url }}) explores signals and sound.
 Install GNU Radio before starting. Later receiver labs require additional equipment.
 

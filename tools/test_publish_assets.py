@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 import hashlib
+import json
 from pathlib import Path
 import tempfile
 import unittest
 
-from publish_assets import publish
+from publish_assets import publish, MANIFEST
 from version_downloads import version_downloads
 
 
@@ -61,6 +62,27 @@ class AssetPublishingTests(unittest.TestCase):
             publish(self.site, {'files': [entry]}, fetch=lambda url: b'changed')
         with self.assertRaisesRegex(ValueError, 'pinned GitHub revision'):
             publish(self.site, {'files': [dict(entry, url=entry['url'].replace('a' * 40, 'main'))]})
+
+
+    def test_all_frozen_downloads_can_be_published_offline(self):
+        entries = json.loads(MANIFEST.read_text())['files']
+        self.assertFalse(any('url' in item for item in entries))
+        copies = [item for item in entries if 'snapshot' in item]
+        self.assertGreaterEqual(len(copies), 19)
+        publish(self.site, {'files': copies}, fetch=lambda url: self.fail(url))
+        for item in copies:
+            self.assertEqual(hashlib.sha256((self.site / item['legacy']).read_bytes()).hexdigest(),
+                             item['sha256'])
+
+    def test_tampering_and_snapshot_traversal_fail(self):
+        entry = dict(legacy='old.zip', snapshot='one.payload', sha256='0' * 64)
+        (self.site / 'one.payload').write_bytes(b'changed')
+        with self.assertRaisesRegex(ValueError, 'checksum mismatch'):
+            publish(self.site, {'files': [entry]}, snapshots=self.site)
+        with self.assertRaisesRegex(ValueError, 'Unsafe'):
+            publish(self.site, {'files': [dict(entry, snapshot='../one.payload')]}, snapshots=self.site)
+        with self.assertRaisesRegex(ValueError, 'one source'):
+            publish(self.site, {'files': [dict(entry, source='x')]}, snapshots=self.site)
 
 
 class DownloadVersionTests(unittest.TestCase):

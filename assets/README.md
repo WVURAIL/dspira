@@ -136,3 +136,9 @@ python3 tools/publish_assets.py --site _site
 
 Update current links and the compatibility map whenever an existing resource moves.
 The former twelve-byte `FilesUploaded/blankfile` placeholder was removed; substantive downloads remain available.
+
+### Frozen compatibility files
+
+Pinned downloads now come from [local snapshots](../tools/compatibility/README.md).
+The publisher checks every SHA-256 before writing the historical file. Normal
+aliases continue to follow the current published versions.

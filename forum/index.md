@@ -16,7 +16,7 @@ GitHub say so in their text and open in the same tab.
 {%- assign discussions = "https://github.com/" | append: site.data.forum.repo | append: "/discussions" %}
 
 Pick the room closest to your question, or browse everything from the button at
-the end. The threads go back to 2020.
+the end. You can also browse the [earlier conversations](#earlier-conversations).
 
 ## The rooms
 
@@ -39,3 +39,13 @@ the end. The threads go back to 2020.
 <p class="mb-0">
    <a class="btn btn-wvu-blue" href="{{ discussions }}">Open the DSPIRA forum on GitHub</a>
 </p>
+
+## Earlier conversations {#earlier-conversations}
+
+These links open the original threads on GitHub. Use the rooms above to start a new discussion.
+
+<ul>
+{% for thread in site.data.earlier_discussions %}
+  <li><a href="{{ thread.url | escape }}">{{ thread.title | escape }}</a></li>
+{% endfor %}
+</ul>

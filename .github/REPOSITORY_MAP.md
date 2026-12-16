@@ -4,13 +4,13 @@
 
 | Repository | Responsibility |
 | --- | --- |
-| dspira | Educational site, lessons, worksheets, teacher guides, small lesson-specific code |
+| dspira-site | Educational site, lessons, worksheets, teacher guides, small lesson-specific code |
 | dspira-software | Seven classroom telescope applications and twelve DSPIRA processing blocks |
 | radio-research-software | Research acquisition, event detection, and transient experiments; formerly gr-radio_astro |
 | dspira-hardware | Physical designs and fabrication files; formerly os_radio_astro_hw |
 | lightwork | Numbered technical memos |
-| wvurail.github.io | Lab website |
-| rail-preview | Archived approval preview; build tools now belong to wvurail.github.io |
+| rail.wvu.edu | Lab website published separately from the lessons |
+| rail-preview | Archived approval preview; the lesson build carries its own stylesheet checks |
 
 DSPIRA applications and blocks have one maintained home in dspira-software.
 Migration manifests there record original paths and byte hashes.
@@ -23,11 +23,10 @@ Regenerate saved flowgraphs after installing the new DSPIRA package.
 The public map is generated from `_data/repository_links.json` and available at
 `/dspira/repository-map/` and `/dspira/repository-links.json`.
 
-- GitHub redirects os_radio_astro_hw to dspira-hardware. Do not reuse the old name.
-- GitHub redirects gr-radio_astro to radio-research-software. Keep that old name unused too.
+- os_radio_astro_hw and gr-radio_astro still identify distinct repositories. Use the maintained hardware and research links.
 - Individual GitHub file moves have no redirect. The map includes replacement
   flowgraph URLs and immutable original commit links.
-- wvurail.github.io serves the old dspira-lessons paths and the gr-dspira software redirect.
+- The lab build serves the old dspira-lessons paths and the gr-dspira software redirect.
 - Archive-dependent websites and recovery downloads were retired after their releases were deleted.
 - See ARCHIVE_RETIREMENT.md for current hosting ownership and retained material.
 - Original commit messages, tags, citations, binary documents, and frozen research
@@ -45,7 +44,7 @@ contained relevant names before the reorganization; they are not broken-link cou
 
 | Repository | Matching text lines before changes |
 | --- | --- |
-| dspira | 41 |
+| dspira-site | 41 |
 | wvurail.github.io | 1 |
 | rail-preview | 0 |
 | dspira-lessons | 0 |

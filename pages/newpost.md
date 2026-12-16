@@ -44,7 +44,7 @@ The lesson receives a permanent address that can be used in handouts.
 
 ## Contribute through GitHub
 
-Regular contributors can submit a pull request to the [DSPIRA repository](https://github.com/WVURAIL/dspira).
+Regular contributors can submit a pull request to the [DSPIRA repository](https://github.com/WVURAIL/dspira-site).
 <a href="{{ '/assets/templates/lesson-template.txt' | relative_url }}" download="lesson-template.md">Download website lesson template (.md)</a>
 and follow the [contributor guide](https://github.com/WVURAIL/dspira-site/blob/main/CONTRIBUTING.md).
 This Markdown template includes the metadata and headings needed for a website lesson.
@@ -56,7 +56,7 @@ Keep worksheets and editable originals together in `assets/worksheets/<lesson-sl
 Put illustrations in `images/<topic>/` and instructional guides in `assets/lessons/<lesson-slug>/`.
 Use lowercase filenames with hyphens, and link to existing software or hardware files instead of copying them.
 
-[Open the lesson submission form](https://github.com/WVURAIL/dspira/issues/new?template=lesson-submission.yml)
+[Open the lesson submission form](https://github.com/WVURAIL/dspira-site/issues/new?template=lesson-submission.yml)
 if you prefer to discuss a draft first. GitHub submissions are public and require an account.
 
 ## Suggest a small correction

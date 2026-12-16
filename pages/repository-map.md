@@ -13,19 +13,19 @@ Start with the DSPIRA website for lessons and downloads. Contributors can use th
 
 | Repository | What belongs there |
 | --- | --- |
-| [dspira](https://github.com/WVURAIL/dspira) | Lessons, worksheets, teacher guides, and the educational website |
+| [dspira-site](https://github.com/WVURAIL/dspira-site) | Lessons, worksheets, teacher guides, and the educational website |
 | [dspira-software](https://github.com/WVURAIL/dspira-software) | Classroom applications, DSPIRA processing blocks, and observation-processing scripts |
 | [radio-research-software](https://github.com/WVURAIL/radio-research-software) | Research acquisition, event detection, and transient experiments |
 | [dspira-hardware](https://github.com/WVURAIL/dspira-hardware) | Schematics, board layouts, and fabrication files |
 | [lightwork](https://github.com/WVURAIL/lightwork) | Numbered technical memos |
-| [wvurail.github.io](https://github.com/WVURAIL/wvurail.github.io) | Lab people, research, publications, and contact information |
+| [WVU RAIL](https://rail.wvu.edu/) | Lab people, research, publications, and contact information |
 
 Install classroom applications and their blocks together from `dspira-software`.
 Research applications have a separate home in `radio-research-software`.
 
 ## Older names and links
 
-GitHub redirects the former hardware name and `gr-radio_astro` repository name. Keep those old names unused so the redirects continue working.
+The original repositories and the maintained projects have separate addresses. Follow the current links below when updating a saved bookmark.
 Moved GitHub files cannot redirect individually. Use their replacement links below or the original commit links in the downloadable map.
 
 Retained experiments and lab images are available as [historical material]({{ '/history/' | relative_url }}).
