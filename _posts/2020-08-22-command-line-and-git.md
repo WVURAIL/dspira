@@ -62,8 +62,9 @@ terminal.
 | `su [user]` | Switch user |
 | `who` | Who is logged in |
 
-There are printable one-page versions of this all over the internet. Search for
-"Linux command cheat sheet", print one, and put it next to the telescope.
+[Save the DSPIRA terminal reference (plain text)]({{ '/assets/lessons/institute/terminal-reference.txt' | relative_url }}){: download="terminal-reference.txt" }.
+Print a copy or keep it with your observation files.
+The [institute practice exercise]({{ '/institute/' | relative_url }}#inspect-a-recording) uses a sample CSV and leaves it unchanged.
 
 ---
 

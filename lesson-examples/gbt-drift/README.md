@@ -1,32 +1,33 @@
 # A drift scan with the Green Bank Telescope
 
-`gbt_drift_scan.ipynb` analyzes a real observation. The 2017 RET-DSPIRA cohort fixed the **Green Bank Telescope** on one position for a 24-hour drift scan. They recorded it with their own GNU Radio spectrometer.
+The 2017 DSPIRA cohort used an Airspy receiver and a GNU Radio spectrometer to record the Green Bank Telescope's intermediate-frequency signal. The 19,280 integrations contain 4,096 channels each. The first and last integration timestamps are 10.7044 hours apart.
 
-It is worth reading even if you never run it. The calibration section shows how the GBT's noise diode converts arbitrary units to kelvin. This known-temperature source switches on and off throughout the observation. This follows the hot/cold calibration principle in [the Observations lesson](https://rail.wvu.edu/dspira/Observations/). The instrument can perform it continuously.
+## Read the saved observation
 
-The observation began at 2017-08-01 09:25:56 and ended the following morning. Its dataset contains 19,280 integrations of 4,096 channels.
+- [Open the worked example](https://rail.wvu.edu/dspira/notebooks/gbt-drift/) or download [the teaching notebook](gbt_drift_scan.ipynb). It preserves all ten plots from the later analysis.
+- [Compare the earlier notebook](gbt_drift_2017_notes.ipynb). It starts with a check of the first 500 integrations. The later notebook shows two uncalibrated spectra before that check. Six PNG files match between versions. The other four differ in rendering, which can include labels and titles.
 
-## Running it
+Pranav Sanghavi saved both notebooks on August 3, 2017. The earlier version retains all 19 original cells after a new introductory note. The ten PNGs come directly from the saved HTML outputs. The copy omits the interactive JavaScript. The teaching notebook uses inline plots. Neither download includes the original HDF5 recording.
 
-You need `h5py`, `numpy` and `matplotlib`.
+## Interpret the calibration
 
-**The data file is unavailable.** Its current location has not been confirmed. The notebook opens the original 300 MB HDF5 file through an absolute path:
+The gain estimate uses rows 300 through 399 as a reference. The calculation assumes a 7 K sky and a 143.5 K system temperature. The spectrometer had no recorded noise-diode reference. Check how rows 400 through 499 compare with the reference before interpreting the full scan.
 
-```python
-'/home/dspradio/grc_data/2017-08-01_09.25.56_GBTdrift.h5'
-```
+The start printed in the teaching notebook comes from the header. The end uses a timestamp corrected by 12 hours. Use the difference between the last and first integration timestamps from the same array for elapsed time.
 
-The format matches `hdf5_sink` output, so you can apply these techniques to your drift scans. However, this notebook requires adaptation. Three details are specific to this observation. The frequency axis reverses the **GBT's intermediate-frequency downconversion** (`1670.4e6 -
-...`). For a horn, use `np.arange(flength)*fstep + fstart` instead. Timestamps include a **+12 h correction for that day's clock error**. Several cells select ranges specific to this 19,280-integration file. Read it as a worked example; the noise-diode
-calibration is the part that transfers.
+## Adapt the example
 
-Read the [notebook preview](https://rail.wvu.edu/dspira/notebooks/gbt-drift/) without Jupyter. It includes ten plots restored from the original 2017 HTML export. Those plots are also saved in the downloadable notebook. They are historical results, not a fresh execution. `gbt_rendered_2017.html` redirects to the preview.
+The code uses Python, Jupyter, NumPy, Matplotlib and h5py. To work with another observation, change the HDF5 path and check the shapes of the spectrum and timestamp datasets. The recording name is `2017-08-01_09.25.56_GBTdrift.h5`.
 
-## What changed when this moved here
+Use your receiver's tuning and channel order. The frequency reversal around 1670.4 MHz, clock adjustment and row ranges are specific to this GBT observation. Choose a reference measurement appropriate for your instrument. For horn spectra, see the [observation lesson](https://rail.wvu.edu/dspira/Observations/).
 
-The analysis code is preserved, with the plotting backend changed for portability.
+## Source record
 
-**Static plots replace obsolete widgets.** The original notebook used interactive JavaScript outputs that required classic Jupyter and a live kernel. The restored PNG plots now display in modern notebook viewers. Notebook metadata records their source and explains the missing-data limitation.
+The source repository is WVURAIL/dspira. The two commits below identify the notebook editions independently of the website address.
 
-**`%matplotlib notebook` is now `%matplotlib inline`.** Running it saves plots into the notebook so they survive sharing. That is the
-change that makes the outputs worth keeping next time.
+| Edition | Original path | Commit |
+|---|---|---|
+| Earlier working copy | gbtdrift/.ipynb_checkpoints/gbt-checkpoint.ipynb | 9bde5cf0ded9e83edff6822ebd9410e34d33a2d7 |
+| Later analysis | gbtdrift/gbt.ipynb | a75ea3dba1ef86857cde68afe9057badc6074c02 |
+
+See the [source notice](../../assets/lessons/lectures/SOURCE-NOTICE.txt) and [project license](../../assets/lessons/lectures/SOURCE-LICENSE.txt). The earlier file's metadata records the source SHA-256 digest. The ten images in the teaching notebook also match those in the later source notebook.
