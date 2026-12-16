@@ -28,7 +28,7 @@ jobs:
         persist-credentials: false
         lfs: true
     - name: Set up Ruby
-      uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199 # v1
+      uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1
       with:
         ruby-version: '3.3'
         bundler-cache: true
@@ -58,7 +58,7 @@ jobs:
         JEKYLL_ENV: production
         HARDWARE_REVISION: ${{ inputs.hardware_revision }}
         NOTEBOOK_REVISION: ${{ inputs.notebook_revision }}
-    - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
       with:
         node-version: '22'
     - name: Trim unused Design System styles
