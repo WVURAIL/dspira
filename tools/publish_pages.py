@@ -34,7 +34,12 @@ def page_url(base, relative):
     return base.rstrip('/') + '/' + quote(path, safe='/')
 
 
-def make_alias(source, destination, canonical, exclude=()):
+# New lesson pages belong only under /dspira/. Keep the existing university
+# aliases explicit so adding a page cannot automatically publish a redirect.
+PAGES = Path(__file__).parent / "compatibility" / "lesson-pages.txt"
+
+
+def make_alias(source, destination, canonical, exclude=(), pages=None):
     source, destination = Path(source).resolve(), Path(destination).resolve()
     if source == destination or source in destination.parents or destination in source.parents:
         raise ValueError('Alias and source directories must be separate.')
@@ -47,11 +52,22 @@ def make_alias(source, destination, canonical, exclude=()):
             raise ValueError('Excluded alias paths must be relative and stay inside the source.')
         excluded.add(relative.as_posix())
 
+    if pages is not None:
+        published = {f.relative_to(source).as_posix() for f in source.rglob("*.html")}
+        missing = set(pages) - published
+        if missing:
+            raise ValueError("Missing compatibility pages: " + ", ".join(sorted(missing)))
+
     def ignore(directory, names):
         relative = Path(directory).relative_to(source)
-        return [name for name in names if (relative / name).as_posix() in excluded]
+        omitted = []
+        for name in names:
+            path = (relative / name).as_posix()
+            if path in excluded or (pages is not None and name.endswith(".html") and path not in pages):
+                omitted.append(name)
+        return omitted
 
-    shutil.copytree(source, destination, ignore=ignore if excluded else None)
+    shutil.copytree(source, destination, ignore=ignore)
     for path in destination.rglob('*.html'):
         path.write_text(redirect(page_url(canonical, path.relative_to(destination))), encoding='utf-8')
     for name in ('CNAME', 'sitemap.xml', 'sitemap.xml.gz', 'feed.xml'):
@@ -67,7 +83,8 @@ def main():
                         help='Relative source path to omit from an alias copy; repeat for multiple paths.')
     args = parser.parse_args()
     if args.alias:
-        make_alias(args.site, args.alias, args.canonical, args.exclude)
+        pages = set(PAGES.read_text(encoding="utf-8").splitlines())
+        make_alias(args.site, args.alias, args.canonical, args.exclude, pages)
         print('Created compatibility site:', args.alias)
 
 

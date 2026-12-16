@@ -38,7 +38,7 @@ The public map is generated from `_data/repository_links.json` and available at
 
 The original audit reviewed text in all 24 organization repositories, plus the DSPIRA
 and gr-radio_astro wikis. The approval preview has since been archived.
-Active websites publish from main; their shared build tools belong to wvurail.github.io.
+The lab publishes the lessons from main. The lesson build carries its own stylesheet tools in .github/site-tools.
 Binary attachments were preserved. Search counts below identify repositories that
 contained relevant names before the reorganization; they are not broken-link counts.
 

@@ -27,7 +27,7 @@ meta_description: "Browse historical DSPIRA and radio astronomy experiments, wit
 <li id="{{ item.id }}" class="mb-4">
 <strong>{{ item.title | escape }}</strong> ({{ item.format }}, {{ item.date }})<br>
 {{ item.note | escape }}<br>
-<a href="{{ item.download_path | relative_url }}">Download {{ item.title | escape }}</a> &middot; <a href="{{ item.original_url }}">View original source</a>
+<a href="{{ item.download_path | relative_url }}">Download {{ item.title | escape }}</a> &middot; {% if item.original_url contains '/WVURAIL/gr-transient/' %}<a href="{{ '/assets/history/radio-experiments/manifest.json' | relative_url }}">Source record and checksums</a>{% else %}<a href="{{ item.original_url }}">View original source</a>{% endif %}
 {% if item.recovery_issue_url %}<br><a href="{{ item.recovery_issue_url }}">Help recover the missing recording for {{ item.title | escape }}</a>{% endif %}
 </li>
 {% endfor %}

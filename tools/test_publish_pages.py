@@ -6,6 +6,21 @@ from publish_pages import make_alias, page_url, redirect
 
 
 class MigrationTests(unittest.TestCase):
+    def test_new_lessons_do_not_add_redirects(self):
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "current"
+            (source / "new").mkdir(parents=True)
+            (source / "index.html").write_text("existing")
+            (source / "new/index.html").write_text("new")
+            (source / "new/file.txt").write_text("content")
+            dest = Path(directory) / "alias"
+            make_alias(source, dest, "/dspira/", pages={"index.html"})
+            self.assertIn("location.replace", (dest / "index.html").read_text())
+            self.assertFalse((dest / "new/index.html").exists())
+            self.assertEqual((dest / "new/file.txt").read_text(), "content")
+            with self.assertRaisesRegex(ValueError, "Missing compatibility pages"):
+                make_alias(source, Path(directory) / "bad", "/dspira/", pages={"missing.html"})
+
     def test_page_paths(self):
         self.assertEqual(page_url('https://example.org/dspira/', Path('index.html')), 'https://example.org/dspira/')
         self.assertEqual(page_url('/dspira', Path('labs/01/index.html')), '/dspira/labs/01/')
