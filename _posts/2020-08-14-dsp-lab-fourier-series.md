@@ -13,6 +13,8 @@ equipment: "A computer with GNU Radio for the waveform and transform exercises. 
 preparation: "Review the introductory signal-generator exercises, sine waves, and frequency displays before combining harmonics."
 ---
 
+[Try the Fourier explorer]({{ '/fourier/' | relative_url }}) to compare two tones and their spectrum before opening GNU Radio.
+
 ## 1. Fourier Analysis
 
 Fourier Analysis is a very powerful tool that comes into play when we discuss periodic signals. Colloquially, a periodic signal repeats.  

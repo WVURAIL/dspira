@@ -12,6 +12,14 @@ Useful course materials now have active homes. Browse [teaching downloads]({{ '/
 Start with the [current lessons]({{ '/' | relative_url }}) when planning a class.
 The material below records earlier courses and research projects. Historical software may need older tools or unsupported hardware.
 
+## Institute activities
+
+[Explore institute exercises and the Green Bank Telescope notebook]({{ '/institute/' | relative_url }}).
+The guide points to original plots, notes and current lessons.
+
+[Build a waveform in the Fourier explorer]({{ '/fourier/' | relative_url }}).
+Combine two tones, approximate a square wave or draw a period and listen to the result.
+
 ## Earlier experiments
 
 Browse the [historical experiment catalog]({{ '/history/experiments/' | relative_url }}) for older receiver configurations, audio demonstrations, pulsar notebooks, and diagnostic figures. Each entry offers a direct download from this website; one ZIP also contains all 53 distinct files and their provenance. Current applications remain linked separately.
