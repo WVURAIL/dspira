@@ -10,6 +10,7 @@ order: 6
 permalink: /dsplab-filters/
 meta_description: "Build digital filters in GNU Radio. Explore moving averages, FIR and IIR filters, audio equalizers, and a guitar tuner in this DSPIRA lab."
 equipment: "GNU Radio and computer audio input and output. Applying filters to FM radio also requires the previous receiver setup."
+no_telescope: "Filter one note out of a chord in GNU Radio and compare the spectra. Skip the FM receiver extension."
 preparation: "Complete the Fourier analysis lab. Test audio capture before the chord exercise; use the FM extension only with receiver access."
 ---
 

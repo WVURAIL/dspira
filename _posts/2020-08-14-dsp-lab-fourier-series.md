@@ -10,6 +10,7 @@ order: 5
 permalink: /dsplab-fourier1/
 meta_description: "Explore Fourier series and transforms in GNU Radio. Build periodic waveforms and use transform pairs to connect time and frequency views."
 equipment: "A computer with GNU Radio for the waveform and transform exercises. No radio receiver is needed."
+no_telescope: "Generate a square wave in GNU Radio and identify the harmonics in its spectrum."
 preparation: "Review the introductory signal-generator exercises, sine waves, and frequency displays before combining harmonics."
 ---
 

@@ -10,6 +10,7 @@ order: 3
 permalink: /dsplab-intro/
 meta_description: "Get started with GNU Radio flowgraphs. Build signal generators and explore sampling, sound, histograms, and Python in this DSPIRA lab."
 equipment: "A computer with GNU Radio and audio output. The GQRX radio section additionally requires a receiver, antenna, and drivers."
+no_telescope: "Connect a signal generator to an audio output in GNU Radio. Skip the GQRX receiver section."
 preparation: "Try the signal-generator exercises first. Classes without a receiver can skip GQRX and continue with simulated signals."
 ---
 
