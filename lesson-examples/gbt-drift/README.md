@@ -23,11 +23,9 @@ Use your receiver's tuning and channel order. The frequency reversal around 1670
 
 ## Source record
 
-The source repository is WVURAIL/dspira. The two commits below identify the notebook editions independently of the website address.
+Both editions come from the `gbtdrift` directory in WVURAIL/dspira.
 
-| Edition | Original path | Commit |
-|---|---|---|
-| Earlier working copy | gbtdrift/.ipynb_checkpoints/gbt-checkpoint.ipynb | 9bde5cf0ded9e83edff6822ebd9410e34d33a2d7 |
-| Later analysis | gbtdrift/gbt.ipynb | a75ea3dba1ef86857cde68afe9057badc6074c02 |
+- **Earlier working copy.** The `.ipynb_checkpoints` folder contains `gbt-checkpoint.ipynb` at [commit 9bde5cf0](https://github.com/WVURAIL/dspira/blob/9bde5cf0ded9e83edff6822ebd9410e34d33a2d7/gbtdrift/.ipynb_checkpoints/gbt-checkpoint.ipynb).
+- **Later analysis.** The file `gbt.ipynb` is at [commit a75ea3db](https://github.com/WVURAIL/dspira/blob/a75ea3dba1ef86857cde68afe9057badc6074c02/gbtdrift/gbt.ipynb).
 
 See the [source notice](../../assets/lessons/lectures/SOURCE-NOTICE.txt) and [project license](../../assets/lessons/lectures/SOURCE-LICENSE.txt). The earlier file's metadata records the source SHA-256 digest. The ten images in the teaching notebook also match those in the later source notebook.
