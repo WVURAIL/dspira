@@ -37,6 +37,11 @@ def prepare(site, content):
     source = site / "assets/notebooks/velocity-curve" / BOOK
     sample = site / "lesson-examples/velocity-curve" / CSV
     doc = nbformat.read(source, as_version=4)
+    # Cell ids need nbformat 4.5; the published notebook is older. Fixed ids keep the build reproducible.
+    if doc.nbformat_minor < 5:
+        doc = nbformat.v4.upgrade(doc, from_version=4, from_minor=doc.nbformat_minor)
+        for i, cell in enumerate(doc.cells):
+            cell.id = f"cell-{i}"
     nbformat.validate(doc)
     check(all(c.cell_type in {"markdown", "code"} for c in doc.cells),
           "Expected only Markdown and Python cells")
