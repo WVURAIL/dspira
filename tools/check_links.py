@@ -348,8 +348,14 @@ def check_url(url):
     return "CHECK", "no response"
 
 
+# Files the site build publishes or generates: the hardware guides (publish_hardware.py), the notebooks
+# (publish_notebooks.py) and the JupyterLite workspace (build_velocity_lab.py). They are found in a built
+# site when one is here; without one they cannot be checked, which is not the same as missing.
+PUBLISHED_PREFIXES = ("assets/hardware/", "assets/notebooks/", "jupyterlite/")
+
+
 def published_hardware_exists(path, built_site="_site"):
-    return (path.startswith(("assets/hardware/", "assets/notebooks/"))
+    return (path.startswith(PUBLISHED_PREFIXES)
             and ".." not in path.split("/")
             and os.path.isfile(os.path.join(built_site, path)))
 
@@ -393,6 +399,7 @@ def main():
             own[f] = own[f] | shell
 
     internal, external, assets = [], defaultdict(list), []
+    unbuilt = []
     anchor_problems = []
     base = args.baseurl.strip("/")
 
@@ -452,7 +459,10 @@ def main():
                 # the .scss is in the repo.
                 scss_twin = path.endswith(".css") and os.path.exists(path[:-4] + ".scss")
                 if not os.path.exists(path) and not scss_twin and not published_hardware_exists(path):
-                    assets.append((u, f, line, "file not found"))
+                    if path.startswith(PUBLISHED_PREFIXES) and not os.path.isdir("_site"):
+                        unbuilt.append((u, f, line, "published by the site build; build the site to check it"))
+                    else:
+                        assets.append((u, f, line, "file not found"))
             elif path.startswith(".."):
                 internal.append((u, f, line, "relative path escapes the site root"))
             else:
@@ -529,6 +539,9 @@ def main():
           "ones that show a 404 to a student following the lessons.")
     block("Missing local files", assets,
           "Images and PDFs referenced by a lesson that are not in the repo.")
+    block("Published at build time, not checked", unbuilt,
+          "Hardware guides, notebooks and the JupyterLite workspace come from the site build. "
+          "Build the site (_site/) and run this again to check them.")
 
     if not args.offline:
         for bucket, title, note in (

@@ -83,7 +83,7 @@ under the repository's own license.
 
 Two places worth knowing about, both free.
 
-* [**Essential Radio Astronomy**](https://science.nrao.edu/opportunities/courses/era){: .btn .btn-wvu-blue}
+* [**Essential Radio Astronomy**](https://www.cv.nrao.edu/~sransom/web/xxx.html){: .btn .btn-wvu-blue}
   — NRAO's course. Clear, concise and complete, at a level a step above these
   lessons. The place to go when you want the derivation rather than the result.
 
