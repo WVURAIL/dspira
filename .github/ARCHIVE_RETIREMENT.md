@@ -9,9 +9,7 @@ archive-dependent institute, CRA, and transient website copies.
 - DSPIRA publishes current lessons, teaching resources, and downloads from active repositories.
 - The historical experiment catalog and lab images remain under `/dspira/history/`.
   Their files are stored in this repository and do not depend on release assets.
-- The lab site maintains `/dspira-lessons/` compatibility paths for current lessons
-  and the `/gr-dspira/` redirect to the current software guide.
-- The lab workflow runs hourly to refresh current lesson redirects.
+- The lab's Publish Pages workflow rebuilds daily, so changes on `main` reach `/dspira/`.
 - The former `/dspira/history/sites/`, `/dspira-archive/`, `/cra/`, and
   `/gr-transient/` publications are retired. Do not link current pages to them.
 

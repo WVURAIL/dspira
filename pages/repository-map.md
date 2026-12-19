@@ -29,7 +29,6 @@ The original repositories and the maintained projects have separate addresses. F
 Moved GitHub files cannot redirect individually. Use their replacement links below or the original commit links in the downloadable map.
 
 Retained experiments and lab images are available as [historical material]({{ '/history/' | relative_url }}).
-Current lesson addresses under `/dspira-lessons/` forward through the lab website.
 
 [Download the link map as JSON]({{ '/repository-links.json' | relative_url }}){: download=""}.
 
