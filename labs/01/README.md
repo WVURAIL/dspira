@@ -346,4 +346,4 @@ Create a new flowgraph in grc.
 Extra Materials:
 
 - [A guided tutorial by gnuradio](https://wiki.gnuradio.org/index.php/Guided_Tutorial_GRC)
-- this tutorial has been adapted from this [lab](http://ecee.colorado.edu/~mathys/ecen4652/labs.html)
+- this tutorial has been adapted from Peter Mathys's ECEN 4652 Communication Laboratory at the University of Colorado Boulder
