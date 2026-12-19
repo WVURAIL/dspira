@@ -26,7 +26,6 @@ The public map is generated from `_data/repository_links.json` and available at
 - os_radio_astro_hw and gr-radio_astro still identify distinct repositories. Use the maintained hardware and research links.
 - Individual GitHub file moves have no redirect. The map includes replacement
   flowgraph URLs and immutable original commit links.
-- The lab build serves the old dspira-lessons paths and the gr-dspira software redirect.
 - Archive-dependent websites and recovery downloads were retired after their releases were deleted.
 - See ARCHIVE_RETIREMENT.md for current hosting ownership and retained material.
 - Original commit messages, tags, citations, binary documents, and frozen research

@@ -34,9 +34,6 @@ jobs:
         bundler-cache: true
       env:
         BUNDLE_GEMFILE: ${{ github.workspace }}/Gemfile
-    - name: Test migration compatibility
-      run: |
-        python3 tools/test_publish_pages.py
     - name: Build
       run: |
         python3 tools/export_assembly_guides.py --check
