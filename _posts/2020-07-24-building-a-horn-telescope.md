@@ -32,7 +32,7 @@ Why does the horn have these dimensions? How do they relate to observing the 21 
 
    - an Airspy Software Defined Radio: [Airspy R2](https://airspy.com/airspy-r2) 
 
-   - A [coaxial cable](https://www.coaxrf.com/shop/1-rf-coaxial-cables/times-microwave-lmr240/sma-male-times-microwave-lmr240/lmr240-sma-male-to-sma-male-coaxial-rf-pigtail-cable/) with SMA connectors is needed to connect the LNA to the SDR.
+   - A coaxial cable (SMA male to SMA male, such as LMR-240) is needed to connect the LNA to the SDR.
 
    - computer and software options:
 
