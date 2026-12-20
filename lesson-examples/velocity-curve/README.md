@@ -1,4 +1,4 @@
-# Velocity Curve — analysis code
+# Velocity Curve analysis code
 
 Code companion to the lesson
 [*Determining a Velocity Curve of the Milky Way Galaxy*](https://rail.wvu.edu/dspira/Astronomy_VelocityCurve_Overview).
@@ -6,7 +6,7 @@ Code companion to the lesson
 | File | What it does |
 |---|---|
 | `galactic_plane_sine_fit.ipynb` | Fits a sine curve to HI Doppler velocity vs. galactic longitude (Part 1, Quadrants II and III) |
-| `quadrants_ii_iii_velocity_vs_longitude.csv` | Sample dataset — replace with your class's measurements |
+| `quadrants_ii_iii_velocity_vs_longitude.csv` | Sample dataset; replace with your class's measurements |
 
 ## Using it with your own data
 

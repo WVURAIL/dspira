@@ -6,20 +6,19 @@ A lesson, on the WVU Design System: a blue page-head band (module eyebrow,
 title, summary), then the breadcrumb, the lesson body, the audience tags, the
 previous/next pager and the tail, all in the 16-of-24 reading column.
 
-Previous/next walk the lesson's own module, in curriculum order. A curriculum is
-read in module order, and the dates are publication dates — several lessons
-share one to the day — so a chronological pager was close to random: "Next"
-from the horn-construction overview used to be the two-horn interferometer.
+Previous/next walk the lesson's own module in curriculum order. The dates are
+publication dates and several lessons share one, so a pager by date would put
+the two-horn interferometer after the horn-construction overview.
 
-Every lesson now carries exactly one category and an `order`, so the chain
-through a module is unambiguous.
+Every lesson has exactly one category and an `order`, so the chain through a
+module is unambiguous.
 
-Only core Liquid here — one sort and one pass over the sibling list — because
-GitHub Pages runs Jekyll 3.9 and anything newer fails the build silently,
-serving the last good copy of the site.
+Only core Liquid is used here (one sort and one pass over the sibling list)
+because GitHub Pages runs Jekyll 3.9, and anything newer fails the build
+silently and leaves the last good copy of the site in place.
 
 The `no-print` class marks the navigation furniture (breadcrumb, tags, pager)
-that a printed or save-as-PDF copy of a lesson does not want; the layout's
+that a printed or save-as-PDF copy of a lesson leaves out; the layout's
 print rules hide it. The wrapper class "prose" stays: the residual stylesheet
 targets it for images, tables and figures in the markdown.
 {%- endcomment -%}
@@ -76,8 +75,8 @@ targets it for images, tables and figures in the markdown.
             {%- if prevpost or nextpost %}
             {%- comment -%}
             Two cards, each one link, so the accessible name is the direction and
-            the title together. "Next" alone sits in the right-hand column, as it
-            did before, so the two never swap sides between lessons.
+            the title together. "Next" alone sits in the right-hand column, so the
+            two never swap sides between lessons.
             {%- endcomment -%}
             <nav class="mt-5 no-print" aria-label="Lessons in this module">
                <div class="row g-3">

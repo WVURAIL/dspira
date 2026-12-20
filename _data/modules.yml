@@ -1,20 +1,20 @@
-# The modules, in the order a newcomer should meet them: build the antenna, wire
-# up the receiver behind it, get it talking to a computer, observe with it, and
-# then do the signal processing and the astronomy the data is for.
+# The modules, in the order a newcomer should meet them: build the antenna,
+# wire up the receiver behind it, connect it to a computer, observe with it,
+# then do the signal processing and the astronomy.
 #
 # `category` must match the `categories:` value in the lessons' front matter
 # exactly. Every lesson list and count on the site is derived from it, so a
-# mismatch shows up as a module with no lessons rather than as a silent gap.
+# mismatch shows up as a module with no lessons.
 #
-# The card photograph is images/modules/<category slugified>.jpg. It is derived
-# rather than named here so the two cannot drift apart; adding a module means
-# adding the file under the matching name.
+# The card photograph is images/modules/<category slugified>.jpg. The path is
+# derived from the category, so adding a module means adding the file under
+# the matching name.
 #
 # Eleven modules became seven in August 2026. Four of the old ones existed only
-# to hold two lessons that were each filed under two names at once, and four
-# more were built from the same two or three words — Telescope Hardware Setup,
-# Telescope Software Setup, Horn Operation, Telescope Operation — which nobody
-# could tell apart on the index. The old slugs redirect; see categories/.
+# to hold two lessons that were each filed under two names, and four more had
+# names that were hard to tell apart on the index (Telescope Hardware Setup,
+# Telescope Software Setup, Horn Operation, Telescope Operation). The old slugs
+# redirect; see categories/.
 - category: Horn Construction
   equipment: "Parts list, hand tools, and a suitable workspace."
   preparation: "Review the complete parts overview before cutting or assembling."

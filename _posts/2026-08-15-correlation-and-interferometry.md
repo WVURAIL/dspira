@@ -69,13 +69,13 @@ f * (g + h) \,&=\, (f * g) + (f * h) &\qquad (\text{distributivity})\\
 \end{align}
 $$
 
-Convolution smooths. Convolving a rectangle with itself produces a triangle. Convolving that result with the rectangle again approaches a Gaussian. That is the central limit theorem happening in front of you — repeated
+Convolution smooths. Convolving a rectangle with itself produces a triangle. Convolving that result with the rectangle again approaches a Gaussian. This is the central limit theorem: repeated
 convolution drives almost anything towards a bell curve.
 
 ![A boxcar convolved with itself, twice]({{ site.baseurl }}/images/interferometry/convolution-boxcar.png)
 
 The reason this matters for a telescope is the next picture. Point sources on
-the sky are spikes. Your telescope has a beam — a response pattern roughly
+the sky are spikes. Your telescope has a beam, a response pattern roughly
 15° across for a DSPIRA horn. **What you record is the sky convolved with the
 beam.**
 
@@ -122,12 +122,12 @@ $$
 Unlike convolution, cross-correlation does **not** flip a function. Thus, \\( f \star g \neq g \star f \\), while \\( f * g = g * f \\).
 
 Autocorrelation is how a radio telescope finds signal underneath noise. Below
-is a sine wave three times smaller than the noise it sits in — invisible in the
-raw trace. Its autocorrelation still reveals the period. The noise is uncorrelated at nonzero lags, while the sine wave remains correlated.
+is a sine wave three times smaller than the noise it sits in and
+invisible in the raw trace. Its autocorrelation still reveals the period. The noise is uncorrelated at nonzero lags, while the sine wave remains correlated.
 
 ![Autocorrelation recovering a period from noise]({{ site.baseurl }}/images/interferometry/autocorrelation.png)
 
-This is not an analogy for what the spectrometer does — it is what the
+This is exactly what the
 spectrometer does. [`calibrated-spectrometer.grc`]({{ site.baseurl }}/HornOperation_runningSpectrometer) displays a power spectrum. This is the Fourier transform of the horn voltage's autocorrelation. The Wiener–Khinchin theorem establishes this equivalence. It explains how the hydrogen line emerges from a much larger noise floor.
 
 [↑ Go to the Top of the Page](#)
@@ -177,7 +177,7 @@ $$R_c= \langle V_1 V_2 \rangle_t$$
 $$R_c =\frac{V_0^2}{2}\cos{\omega \tau}=\frac{V_0^2}{2}\cos \Delta \Phi$$
 
 where \\( \tau \\) is the time delay in the signal path. A source at angle \\( \theta \\) from the baseline reaches one antenna first. The geometric delay is \\( \tau = b\cos\theta / c \\). As the Earth turns, that
-delay sweeps, and the output oscillates — the **fringe**.
+delay sweeps, and the output oscillates. This is the **fringe**.
 
 This is a cosine correlator. Add a phase delay of \\( \pi/2 \\) to one signal path to make a sine correlator:
 
@@ -202,7 +202,7 @@ measures the Fourier transform of the sky, one spatial frequency per baseline.**
 Everything in aperture synthesis follows from it.
 
 Here is the fringe pattern of a two-element interferometer with a baseline
-three wavelengths long — the left panel. The lobes are the directions where the
+three wavelengths long (left panel). The lobes are the directions where the
 two paths arrive in phase.
 
 ![Fringe pattern of a two-element interferometer]({{ site.baseurl }}/images/interferometry/fringes.png)
@@ -226,12 +226,12 @@ Two elements give you one spatial frequency at a time. Earth's rotation sweeps t
 
 See [**Fundamentals of Radio Interferometry**](https://github.com/ratt-ru/foi-course) for the standard treatment. Rhodes University and the National Astrophysics and Space Science Programme produced this course book. It is free to read and uses runnable notebooks. Chapter 4, *Visibility Space*, continues from this page. Start there.
 
-Closer to home, and worth doing in this order:
+Related material, best read in this order:
 
-* [Additive Interferometry Using Two DSPIRA Radio Horn Telescopes (view PDF)](https://github.com/WVURAIL/lightwork/blob/main/memos/memo-031.pdf) — LightWork Memo 31. This is a measured version of the fringe pattern above. A solar transit on a 5.0 m baseline produced 0.043 rad spacing, compared with 0.042 rad predicted. This is what the theory on this page looks like when it comes out of a real horn.
-* [Setting up a 2 Horn Interferometer]({{ site.baseurl }}/SettingUp2HornInterferometer) — building one and running it
-* [Interferometry]({{ site.baseurl }}/Interferometry) — the rest of the interferometry material on this site
-* [Fourier Analysis]({{ site.baseurl }}/dsplab-fourier1/) and [Expert Mode]({{ site.baseurl }}/dsplab-fourier2/) — the transforms this page leans on
+* [Additive Interferometry Using Two DSPIRA Radio Horn Telescopes (view PDF)](https://github.com/WVURAIL/lightwork/blob/main/memos/memo-031.pdf): LightWork Memo 31. It measures the fringe pattern above with real horns. A solar transit on a 5.0 m baseline produced 0.043 rad spacing, compared with 0.042 rad predicted.
+* [Setting up a 2 Horn Interferometer]({{ site.baseurl }}/SettingUp2HornInterferometer): building one and running it
+* [Interferometry]({{ site.baseurl }}/Interferometry): the rest of the interferometry material on this site
+* [Fourier Analysis]({{ site.baseurl }}/dsplab-fourier1/) and [Expert Mode]({{ site.baseurl }}/dsplab-fourier2/): the transforms this page uses
 
 [↑ Go to the Top of the Page](#)
 

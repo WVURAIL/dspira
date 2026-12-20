@@ -7,14 +7,12 @@ meta_description: "Browse all DSPIRA radio astronomy lessons by module. Find con
 {%- comment -%}
 Every lesson, grouped by module, in curriculum order. This is the only page
 that lists them all. Built on the WVU Design System (v3, Bootstrap 5.3 on a
-24-column grid) with stock classes only — no site CSS.
+24-column grid) with stock classes only and no site CSS.
 
-There used to be two: /lesson-modules/ rendered the same set with module
-photographs instead of summaries, which made "Modules" and "All lessons" two
-nav entries for one page. That URL redirects here now, and the photograph and
-blurb it carried are at the head of each section below.
+/lesson-modules/ redirects here. The module photograph and blurb are at the
+head of each section below.
 
-The filter box is progressive enhancement — assets/js/lessons.js reveals it and
+The filter box is progressive enhancement: assets/js/lessons.js reveals it and
 wires it up. With JavaScript off the box never appears and the full list is
 there to read.
 
@@ -61,7 +59,7 @@ Hooks other things depend on, kept exactly as written:
 {%- comment -%}
 Sections alternate white and not-quite-white the way the old page cycled
 section--tint; the cards take the other one so they stand off their band. The
-counter is incremented only for a module that actually renders, so a module
+counter is incremented only for a module that renders, so a module
 with no lessons cannot break the alternation. The "Module N" number stays on
 forloop.index so it matches the front page and the category pages.
 {%- endcomment -%}
@@ -102,8 +100,7 @@ forloop.index so it matches the front page and the category pages.
       {%- comment -%}
       The number is printed by Liquid from the lesson's own `order`, not by a
       CSS counter or the list marker: the filter hides cards, and a counter
-      would renumber whatever is left, so searching would quietly renumber the
-      curriculum. row-cols-* sizes the <li>s as columns without a class on them.
+      would renumber whatever is left whenever the list is searched. row-cols-* sizes the <li>s as columns without a class on them.
       {%- endcomment -%}
       <ol class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4 list-unstyled mb-0">
          {%- for post in lessons %}

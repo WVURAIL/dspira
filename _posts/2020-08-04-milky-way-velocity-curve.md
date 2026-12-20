@@ -153,7 +153,7 @@ Students find their own azimuth and altitude in Stellarium and complete the tabl
 The conclusions sheet retains example data from the original class.
 The Part 1 and Part 2 handouts above are the current lesson versions.
 
-* [Galactic Plane Observation 1, 2018 (view PDF)]({{ site.baseurl }}/assets/worksheets/velocity-curve/galactic-plane-observation-1-2018.pdf){: .btn .btn-wvu-blue} — the observing sheet. Its spreadsheet analysis section is useful whatever dates you observe on.
+* [Galactic Plane Observation 1, 2018 (view PDF)]({{ site.baseurl }}/assets/worksheets/velocity-curve/galactic-plane-observation-1-2018.pdf){: .btn .btn-wvu-blue}. The observing sheet. Its spreadsheet analysis section is useful whatever dates you observe on.
 * [Galactic Plane Observation 1: Conclusions, 2018 (view PDF)]({{ site.baseurl }}/assets/worksheets/velocity-curve/galactic-plane-observation-1-conclusions-2018.pdf){: .btn .btn-wvu-blue}. Class results for quadrants II and III, including uncertainty estimates and conclusion questions.
 
 

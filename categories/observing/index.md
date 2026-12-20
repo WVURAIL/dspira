@@ -14,12 +14,12 @@ The module ends with two extensions to single-horn observing. First, turn drift 
 
 For two-horn observations, use the setup lesson and its companion technical memo:
 
-* [Setting up and operating a 2-horn interferometer]({{ '/SettingUp2HornInterferometer' | relative_url }}) —
+* [Setting up and operating a 2-horn interferometer]({{ '/SettingUp2HornInterferometer' | relative_url }}):
   covers both the adding and the multiplying spectrometer programs.
-* [Adding interferometry to a 2-horn system (view PDF)](https://github.com/WVURAIL/lightwork/blob/main/memos/memo-031.pdf) —
+* [Adding interferometry to a 2-horn system (view PDF)](https://github.com/WVURAIL/lightwork/blob/main/memos/memo-031.pdf):
   LightWork Memo 31.
 
-For what an interferometer is actually good for, see
+For what an interferometer is used for, see
 [Interferometry]({{ site.baseurl }}/Interferometry) in the Astronomy module.
 
 ## Choose what you need

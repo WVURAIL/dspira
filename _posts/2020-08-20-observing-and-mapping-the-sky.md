@@ -144,14 +144,14 @@ After 24 hours you have a full circle of sky at that elevation. Move up by 10
 degrees, about half a beam width, and go again. A few weeks of that maps the
 whole sky.
 
-> **Write down the pointing.** Not in a notebook — in the file. The `pointing` box in the `hdf5_sink` block is the only record of the telescope's aim.
+> **Write down the pointing** in the file, not only in a notebook. The `pointing` box in the `hdf5_sink` block is the only record of the telescope's aim.
 > The map script needs this information. Write azimuth then elevation in degrees,
 > like `A180E40`, **before** you start recording.
 >
 > The block ships with `AZ,EL` in that box. That is a placeholder. A file saved
 > with it cannot be mapped.
 >
-> Everything else you can think of — your location, the telescope, the weather —
+> Everything else (your location, the telescope, the weather)
 > goes in the `notes` box. You will not remember anything you did not write down.
 
 ### Turning the observations into a map
@@ -179,10 +179,10 @@ That writes two files into the directory you are standing in:
 
 | File | What it holds |
 |---|---|
-| `h1map_drift.csv` | integrated hydrogen intensity per sky pixel — kelvin·km/s if you calibrated |
+| `h1map_drift.csv` | integrated hydrogen intensity per sky pixel (kelvin·km/s if you calibrated) |
 | `hitmap_drift.csv` | how many samples landed in each pixel |
 
-The map is **`h1map / hitmap`** — signal divided by exposure. Open both in a
+The map is **`h1map / hitmap`**: signal divided by exposure. Open both in a
 spreadsheet and divide one by the other, or let Python do it:
 
 ```bash
@@ -192,7 +192,7 @@ python3 map_from_csv.py -d ~/my_observation_map/
 ```
 
 That draws the map in galactic coordinates and saves `gal_map.pdf`. Put several
-observations' csv files in the same directory — give them distinct names — and
+observations' csv files, with distinct names, in the same directory and
 they are combined into one map.
 
 A warning about dividing by zero is expected. Pixels you have not looked at yet
@@ -202,8 +202,8 @@ have no hits, so they come out blank. A partial map is supposed to have holes.
 
 ## 3. The rotation curve of the Milky Way
 
-Use Stellarium or similar to plan. **Stay in quadrant I — galactic longitude
-between 0° and 90°.** The tangent point method requires a line of sight inside the Sun's orbit. This means \\(|l| < 90°\\).
+Use Stellarium or similar to plan. **Stay in quadrant I (galactic longitude
+between 0° and 90°).** The tangent point method requires a line of sight inside the Sun's orbit. This means \\(|l| < 90°\\).
 (Quadrants II and III reveal galactic rotation, as shown in Part 1 of the classroom lesson. Their lines of sight have no tangent point. They cannot yield a rotation curve with this method.)
 
 Point along the galactic equator, step by 10 degrees, and record 30 seconds to

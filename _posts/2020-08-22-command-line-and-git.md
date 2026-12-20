@@ -14,7 +14,7 @@ preparation: "Use this introduction before source-based installation. Experience
 ---
 
 Several lessons here open a terminal and start typing. If that is unfamiliar
-territory, this is the short version — enough to follow the rest without being a
+territory, this is a short version: enough to follow the rest, without a full
 Linux course.
 
 Nothing here is specific to radio astronomy. Skip it if you already live in a
@@ -24,7 +24,7 @@ terminal.
 
 | Command | What it does |
 |---|---|
-| **`man [command]`** | **Show the manual for a command. The one to remember — every command below has a manual page.** |
+| **`man [command]`** | **Show the manual for a command. Every command below has a manual page.** |
 | `pwd` | Where am I? |
 | `ls [options]` | What is in here? |
 | `cd /directorypath` | Go somewhere |
@@ -41,7 +41,7 @@ terminal.
 |---|---|
 | `cat [filename]` | Print a file to the screen |
 | `less [filename]` | Read a file one page at a time. `q` to quit. |
-| `tail [filename]` | The last 10 lines — useful for logs |
+| `tail [filename]` | The last 10 lines, useful for logs |
 | `head [filename]` | The first 10 lines |
 | `grep pattern [file]` | Find lines matching a pattern |
 | `find [path] [expression]` | Find files matching a pattern |
@@ -149,5 +149,5 @@ the first install, including what to do when `cmake` cannot find something.
 
 ## If you want to go further
 
-* [Pro Git](https://git-scm.com/book/en/v2) — the standard book, free online
+* [Pro Git](https://git-scm.com/book/en/v2): the standard book, free online
 * [GitHub's Get Started guides](https://docs.github.com/en/get-started)

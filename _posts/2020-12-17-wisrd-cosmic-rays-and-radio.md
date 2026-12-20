@@ -22,12 +22,12 @@ They investigate radiation from high-energy particle cascades in the atmosphere,
 
 **[Preparations for the Detection of Radio Waves Created by High-Energy Cosmic
 Rays using the WISRD Cosmic Ray Detector](https://drive.google.com/file/d/1IJ3-HkYX14fHSujKklYOS62CL6nTMqmP/view)**
-— L. Perttula, R. Cortez, S. Zohar, J. Reis and J. A. Wise. The opening paper
+by L. Perttula, R. Cortez, S. Zohar, J. Reis and J. A. Wise. The opening paper
 of the *WISRD Research &amp; Engineering Journal*, Volume 4 Issue 1, Spring 2022,
 pages 2 to 12. The report describes four scintillators, their photomultiplier tubes, and a Fermilab data acquisition board. It explains the detector's calibration and integration with radio telescopes.
 
-**[Cosmic ray detector calibration, spring 2023](https://drive.google.com/file/d/1blapCsGn7M0rHwacW5Ehk3zLXRY6rN84/view)**
-— a progress poster. They are replacing a voltage box and stepper motors with Raspberry Pi-controlled digital potentiometers for remote calibration. They also report an unexplained oscillation in anomalous-event rates that remains under investigation.
+**[Cosmic ray detector calibration, spring 2023](https://drive.google.com/file/d/1blapCsGn7M0rHwacW5Ehk3zLXRY6rN84/view)**.
+A progress poster. They are replacing a voltage box and stepper motors with Raspberry Pi-controlled digital potentiometers for remote calibration. They also report an unexplained oscillation in anomalous-event rates that remains under investigation.
 
 ## If you want to try this
 

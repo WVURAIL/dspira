@@ -1,32 +1,29 @@
 {%- comment -%}
 Third-party requests this page makes, and why:
 
-  Typekit (use.typekit.net)          -> the WVU Design System's typefaces. The
-                                        self-hosted Inter / Instrument Serif /
-                                        JetBrains Mono files the old stylesheet
-                                        shipped were deleted with it; the
+  Typekit (use.typekit.net)          -> the WVU Design System's typefaces. No
+                                        font files are self-hosted; the
                                         Design System sets the type.
   The Design System CSS and menu script are pinned local assets. Their source,
   build commands, and license are in assets/wvu-design-system/README.md.
 
-  MathJax 2.7.9 from cdnjs           -> about a megabyte, previously loaded on
-                                        all the lessons. Seven contain maths, so
-                                        it loads only where the page sets
-                                        `usemathjax: true`.
+  MathJax 2.7.9 from cdnjs           -> about a megabyte. Seven lessons
+                                        contain maths, so it loads only where
+                                        the page sets `usemathjax: true`.
 
 Not made: the Font Awesome Pro kit the Design System's docs list is
 account-bound and 403s from any non-allowlisted origin, so icons are inline SVG
 from _includes/icon.html, a few hundred bytes. Typekit is not domain-locked at
 the network layer.
 
-The single-dollar inline delimiter is gone too. It was matching prices in the
-parts lists — "$30 ... $54" turned everything between them into an equation.
+The single-dollar inline delimiter is not used. It matched prices in the parts
+lists: "$30 ... $54" turned everything between them into an equation.
 {%- endcomment -%}
-{%- comment %}Category pages set `category`, not `title` — without the extra
+{%- comment %}Category pages set `category`, not `title`. Without the extra
 fallback every one of them shares the bare site title, which fails a reader
 navigating by window title (WCAG 2.4.2).{% endcomment -%}
 {%- comment %}Tag pages set `tag`, category pages set `category`, and neither sets
-`title` — without both fallbacks every one of them shipped the bare site title,
+`title`. Without both fallbacks every one of them would get the bare site title,
 which fails a reader navigating by window title (WCAG 2.4.2). The tag is
 hyphenated in the data ("School-Teachers"), so it is spaced here the same way
 the tag page spaces its own heading.{% endcomment -%}
@@ -55,8 +52,8 @@ the tag page spaces its own heading.{% endcomment -%}
    {%- comment %}
    One robots meta, never two. page.noindex is per page; site.noindex_all is
    set only by a staging build's config override, so a review copy under
-   another path never gets indexed — a project site cannot serve the host's
-   robots.txt, so this is the only tool for it. Either one wins outright;
+   another path is never indexed. A project site cannot serve the host's
+   robots.txt, so this is the only way to do it. Either one wins outright;
    otherwise a page may still ask for something other than "all" with
    meta_robots.
    {% endcomment -%}
@@ -81,7 +78,7 @@ is parsed. Only pages with an above-the-fold background photo preload it.
 <noscript><link rel="stylesheet" href="https://use.typekit.net/yys7vri.css"></noscript>
    <link rel="stylesheet" href="{{ '/assets/wvu-design-system/site.min.css' | relative_url }}" />
    {%- comment %}
-   What little the Design System does not cover — compiled by Jekyll from
+   Styles the Design System does not cover, compiled by Jekyll from
    css/lessons.scss. Loaded last so it can override.
    {% endcomment %}
    <link rel="stylesheet" href="{{ '/css/lessons.css' | relative_url }}" />
@@ -98,15 +95,15 @@ is parsed. Only pages with an above-the-fold background photo preload it.
    Teachers print these lessons for students, so the printed page is a real
    target, and the old stylesheet's print intent carries over: black text on
    plain paper. The Design System's blue and off-white bands lose their
-   background and their white and gold text turns black — browsers drop
+   background and their white and gold text turns black (browsers drop
    background colours when printing, which would otherwise leave a white title
-   on a white page — and the deep bands shrink so the title is not alone at
+   on a white page), and the deep bands shrink so the title is not alone at
    the top of the sheet. The pagination rules keep a heading with what follows
-   it and an image or list item on one page; .row is deliberately not in that
+   it and an image or list item on one page; .row is not in that
    list, because a lesson's whole body is one .row, and a block taller than a
    page that must not break gets pushed to a fresh page first, leaving a blank
-   one behind. Everything about the content itself — tables and code that must
-   not scroll, video embeds, an off-site link followed by its address — is in
+   one behind. Rules for the content itself (tables and code that must not
+   scroll, video embeds, an off-site link followed by its address) are in
    css/lessons.scss, section 09.
    {% endcomment -%}
    <style>
@@ -162,7 +159,7 @@ is parsed. Only pages with an above-the-fold background photo preload it.
       window.MathJax = {
          messageStyle: "none",
          tex2jax: {
-            /* Deliberately no ['$','$'] — the lessons quote prices. */
+            /* No ['$','$']: the lessons quote prices. */
             inlineMath: [["\\(", "\\)"]],
             displayMath: [["$$", "$$"], ["\\[", "\\]"]],
             processEscapes: true

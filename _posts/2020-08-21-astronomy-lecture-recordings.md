@@ -21,7 +21,7 @@ want one.
 * [Astronomy Lecture 1](https://wvu.mediasite.com/Mediasite/Play/03a2e48acc71480d8671fe86e49fc8291d){: .btn .btn-wvu-blue}
 * [Astronomy Lecture 2](https://wvu.mediasite.com/Mediasite/Play/9a78180f099e42cb83f3e7dcc5ecaa901d){: .btn .btn-wvu-blue}
 * [Astronomy Lecture 3](https://wvu.mediasite.com/Mediasite/Play/1f5b8658b1e04f4e9aef71c9bf8d4d121d){: .btn .btn-wvu-blue}
-* **Astronomy Lecture 4** — a planetarium session, not recorded
+* **Astronomy Lecture 4**: a planetarium session, not recorded
 * [Astronomy Lecture 5](https://wvu.mediasite.com/Mediasite/Play/d474f6f0d1714acf9b89d1b884d30c551d){: .btn .btn-wvu-blue}
 * [Astronomy Lecture 6](https://wvu.mediasite.com/Mediasite/Play/720042133bd34738af0d92c296f562e31d){: .btn .btn-wvu-blue}
 * [Astronomy Lecture 7](https://wvu.mediasite.com/Mediasite/Play/751df502867e4704880ba31de01d026c1d){: .btn .btn-wvu-blue}
@@ -84,8 +84,8 @@ under the repository's own license.
 Two places worth knowing about, both free.
 
 * [**Essential Radio Astronomy**](https://www.cv.nrao.edu/~sransom/web/xxx.html){: .btn .btn-wvu-blue}
-  — NRAO's course. Clear, concise and complete, at a level a step above these
-  lessons. The place to go when you want the derivation rather than the result.
+  is NRAO's course, one level above these lessons. Use it when you want the
+  derivations behind the results.
 
 * [**Open Source Radio Telescopes**](http://opensourceradiotelescopes.org){: .btn .btn-wvu-blue}
   provides collaborative telescope designs and methods for readers from middle school upward. Other people's builds, and

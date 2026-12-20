@@ -1,4 +1,4 @@
-# DSPIRA lesson audit — September 25–26, 2026
+# DSPIRA lesson audit, September 25–26, 2026
 
 All 49 lessons across seven modules were reviewed after the repository reorganization.
 This report separates link availability, software execution, and physical experiment verification.

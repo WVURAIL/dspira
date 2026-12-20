@@ -8,7 +8,7 @@
    kramdown labels every footnote <li> role="doc-endnote" and its list
    role="doc-endnotes". ARIA 1.2 deprecated doc-endnote (and
    doc-biblioentry), so an accessibility checker reports one violation per
-   footnote — four lessons carry them. The role adds nothing a list item
+   footnote (four lessons have them). The role adds nothing a list item
    does not already convey, and there is no kramdown switch for it, so it
    is stripped from the rendered page here. Move doc-noteref from the sup
    wrapper to its link, where that role is valid. Keep doc-endnotes and

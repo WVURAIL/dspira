@@ -5,7 +5,7 @@
 ---
 
 /* ==========================================================================
-   DSPIRA lessons — residual stylesheet
+   DSPIRA lessons: residual stylesheet
 
    The WVU Design System (site.min.css, linked by the layout) styles the
    masthead, navigation, footer, page heads, cards, buttons and grids. This
@@ -13,8 +13,8 @@
    written in Markdown: kramdown emits bare <img>, <table>, <pre>,
    <blockquote> and <figure> with no class on them, so .img-fluid, .table,
    .table-responsive, .ratio and .figure-caption are out of reach, and the
-   equivalent has to come from element selectors scoped to .prose — the
-   wrapper the post, page and module layouts put round rendered Markdown.
+   equivalent has to come from element selectors scoped to .prose (the
+   wrapper the post, page and module layouts put round rendered Markdown).
 
    Colours, borders and radii are the Design System's own tokens (--bs-*),
    so the content follows the DS rather than carrying a second palette.
@@ -47,12 +47,11 @@
    text still wraps between words; a link gets `anywhere` because a 580px URL
    has no natural break at all and would push the whole page sideways.
    Underlines need nothing here: the DS reboot underlines every link. */
-/* A lesson title can be a filename with no spaces in it — spectrometer_w_cal.grc,
-   gr_radio_astro_Installation_Ubuntu20 — and the Design System sets a page-head
-   h1 large enough that one such token is wider than a 320px phone. The whole
-   page then slides sideways, which reads as the site being broken rather than as
-   a bug. The old hand-written stylesheet carried this rule and the port dropped
-   it; four lesson pages leaked up to 172px before it came back. break-word only
+/* A lesson title can be a filename with no spaces in it (spectrometer_w_cal.grc,
+   gr_radio_astro_Installation_Ubuntu20), and the Design System sets a page-head
+   h1 large enough that one such token is wider than a 320px phone. Without this
+   rule the whole page slides sideways; four lesson pages overflowed by up to
+   172px. break-word only
    splits a word that has nowhere else to go, so ordinary titles still wrap
    between words. Headings are not inside .prose, so the rule below does not
    cover them. */
@@ -85,8 +84,8 @@ h1, h2, h3, h4, h5, h6 { overflow-wrap: break-word; }
 
 /* Inline floats carried over from the original pages: align="left" on an
    <img>, and the .img-circle portraits on the Astronomy module page, which
-   float by inline style. Below md they are un-floated — a 170px float beside
-   a 320px column leaves no room for the sentence — with !important because
+   float by inline style. Below md they are un-floated, since a 170px float
+   beside a 320px column leaves no room for the text. !important is needed because
    the inline style="float:…" would otherwise win. */
 .prose img[align="left"]  { float: left;  margin: 0.3rem 1.4rem 1rem 0; }
 .prose img[align="right"] { float: right; margin: 0.3rem 0 1rem 1.4rem; }

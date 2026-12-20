@@ -1,8 +1,8 @@
 Third-party material redistributed with this site.
 
-The site's own code and lessons are MIT — see LICENSE. This file covers the
-things in the repository that somebody else wrote. The MIT text below applies to
-the Bootstrap and Font Awesome stylesheets named in it.
+The site's own code and lessons are MIT (see LICENSE). This file covers the
+parts of the repository written by others. The MIT text below applies to the
+Bootstrap and Font Awesome stylesheets named in it.
 
 
 BOOTSTRAP 3.3.6 and 3.3.7
@@ -17,39 +17,36 @@ Inlined by nbconvert into the two exported notebooks, about 246 KB apiece:
   lesson-examples/gbt-drift/gbt_rendered_2017.html
 
 Nothing else on the site uses it. The site itself is styled by the WVU Design
-System (a Bootstrap 5.3 fork) linked from designsystem.wvu.edu and not
-redistributed here, plus the hand-written css/lessons.scss — which is exactly
-why those two pages are served outside the site layout: their copy of
-Bootstrap 3 redefines .container, .btn, body and h1, all of which the Design
-System also uses.
+System (a Bootstrap 5.3 fork), linked from designsystem.wvu.edu and not
+redistributed here, and by the hand-written css/lessons.scss. Those two pages
+are served outside the site layout because their copy of Bootstrap 3 redefines
+.container, .btn, body and h1, which the Design System also uses.
 
 
-FONT AWESOME 4.2.0 — stylesheet only
+FONT AWESOME 4.2.0 (stylesheet only)
 ------------------------------------
   Copyright Dave Gandy, http://fontawesome.io
   http://fontawesome.io/license  (Font: SIL OFL 1.1, CSS: MIT)
 
-Also inlined into those same two notebook exports. Only the stylesheet is here;
-the font files it asks for are not in this repository, so the OFL half of that
-dual licence does not apply — and the few icons it styles do not render on those
+Also inlined into the same two notebook exports. Only the stylesheet is here.
+The font files it requests are not in this repository, so the OFL half of that
+dual licence does not apply, and the few icons it styles do not render on those
 two pages.
 
 
-WHAT THIS FILE USED TO SAY
---------------------------
-It credited Sai Kiran Sripada, John Otander, animate.css and Basscss: the Jekyll
-theme this site was built on, and the CSS framework that theme vendored. The
-theme was replaced and all 22 Basscss partials deleted when css/style.scss was
-written by hand, and none of those four has a line left in the repository.
+EARLIER CREDITS
+---------------
+Earlier versions of this file credited Sai Kiran Sripada, John Otander,
+animate.css and Basscss: the Jekyll theme the site was built on and the CSS
+framework that theme vendored. The theme was replaced and all 22 Basscss
+partials were deleted when css/style.scss was written by hand, so none of their
+code remains and the credits were removed.
 
-They are removed rather than left in out of politeness. A notice file that lists
-code which is not here is wrong in the same way as one that omits code which is,
-and this file was managing both at once — the four font files the old
-stylesheet self-hosted (Instrument Serif, Inter, JetBrains Mono, under the SIL
-Open Font License) were being redistributed with no notice at all. The notice
-this file then carried for them went in turn when the site moved to the WVU
-Design System in 2026: its typefaces are served by Typekit, and no font file is
-in the repository any more.
+The old stylesheet also self-hosted four font files (Instrument Serif, Inter,
+JetBrains Mono, under the SIL Open Font License), first without a notice and
+then with one. The fonts and their notice were removed when the site moved to
+the WVU Design System in 2026. Its typefaces are served by Typekit, and no font
+file is in the repository.
 
 
 MIT License

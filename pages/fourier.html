@@ -20,13 +20,13 @@ meta_description: "Explore Fourier series in a browser. Separate two tones, appr
       <p id="draw-help">Drag across the top plot, or use the arrow keys there. Left and right choose a sample. Up and down change its height. The last sample wraps around to the first.</p>
       <button type="button" class="btn btn-wvu-blue mb-2" data-reset>Reset drawing</button>
     </div>
-    <p class="small mb-1"><strong>Time</strong> · One cycle, 4.55 ms<br>Dashed line — original &nbsp; Solid line — reconstruction</p>
+    <p class="small mb-1"><strong>Time</strong> · One cycle, 4.55 ms<br>Dashed line: original &nbsp; Solid line: reconstruction</p>
     <svg data-wave viewBox="0 0 560 185" width="100%" aria-label="One cycle of the original and reconstructed signals" role="img" style="display:block;background:#f4f7fa"></svg>
     <span data-cursor role="status" class="small"></span>
     <label for="wave-highest" class="fw-bold mt-3">Highest harmonic included</label>
     <output for="wave-highest" id="wave-cutoff"></output>
     <input id="wave-highest" class="form-range" type="range" min="1" max="15" value="3" step="1">
-    <p class="small mb-1"><strong>Frequency</strong> · Amplitude by harmonic number<br>Filled bars — included &nbsp; Outlined bars — omitted</p>
+    <p class="small mb-1"><strong>Frequency</strong> · Amplitude by harmonic number<br>Filled bars: included &nbsp; Outlined bars: omitted</p>
     <svg data-spectrum viewBox="0 0 560 143" width="100%" aria-label="Amplitudes of the first fifteen harmonics" role="img" style="display:block;background:#f4f7fa"></svg>
     <p data-description class="small mt-2" aria-live="polite"></p>
     <div class="d-flex flex-wrap gap-2">

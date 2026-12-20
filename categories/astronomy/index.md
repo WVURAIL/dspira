@@ -1,7 +1,7 @@
 ---
 layout: catpag
 category: Astronomy
-lead: The science the telescope is for — coordinates, the Milky Way, and measuring its rotation.
+lead: The science the telescope is for: coordinates, the Milky Way, and measuring its rotation.
 meta_description: "Explore DSPIRA astronomy activities about the Milky Way, celestial coordinates, and orbital motion. Connect classroom models to telescope data."
 ---
 
@@ -35,7 +35,7 @@ Each topic provides roughly one to two weeks of lessons for a high school or col
 [Go to Milky Way Activities]({{ site.baseurl }}/Astro_MWG){: .btn .btn-wvu-blue}
  
 ### 4. Determining a Velocity Curve of the Milky Way Galaxy 
-<img alt="Neutral hydrogen velocity plotted against galactic longitude from the Leiden/Dwingeloo and IAR HI surveys — the map the horn data builds toward" src="{{ '/images/astronomy/neutral-hydrogen-map.png' | relative_url }}" align="left" width="170px"/>
+<img alt="Neutral hydrogen velocity plotted against galactic longitude from the Leiden/Dwingeloo and IAR HI surveys, the map the horn data builds toward" src="{{ '/images/astronomy/neutral-hydrogen-map.png' | relative_url }}" align="left" width="170px"/>
 - This final DSPIRA project puts the completed horn telescope to work. Students use it to investigate the Milky Way's rotation.  A rudimentary map of the Milky Way can begin to be constructed from the data from the scope.  This can then lead to discussions for the necessity of Dark Matter to account for the velocities being observed.  
 
 [Go to Velocity Curve Activities]({{ site.baseurl }}/Astronomy_VelocityCurve_Overview){: .btn .btn-wvu-blue}
