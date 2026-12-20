@@ -6,6 +6,11 @@
     <title>{{ site.title | default: site.github.repository_name }} by {{ site.github.owner_name }}</title>
 
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <style>
+      .site-moved { margin: -50px -50px 30px; }
+      @media screen and (max-width: 480px) { .site-moved { margin: -15px -15px 15px; } }
+      @media print { .site-moved { margin: 0 0 20px; } }
+    </style>
     <meta name="viewport" content="width=device-width">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>    
@@ -14,7 +19,7 @@
     <![endif]-->
   </head>
   <body>
-    <div role="note" style="position: sticky; top: 0; z-index: 20; margin-bottom: 20px; padding: 12px 16px; background: #002855; color: #fff; text-align: center; font-size: 17px; line-height: 1.5;">This is the original site. <a href="https://rail.wvu.edu/dspira/" style="display: inline-block; color: #eaaa00; font-weight: bold; text-decoration: underline;">Visit the new DSPIRA site</a></div>
+    {% include moved-banner.html %}
     <div class="wrapper">
       <header>
         <h1>{{ site.title | default: site.github.repository_name }}</h1>
