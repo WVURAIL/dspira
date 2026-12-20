@@ -15,23 +15,23 @@ kramdown only treats
     f(x) = |x|
     $$
 
-as a displayed equation when the opening $$ begins a block — which means a blank
-line above it. Write the same three lines directly underneath a sentence and
-kramdown reads the whole thing as one paragraph, so the equation renders *inline*:
-body size, mid-sentence, where a centred line was meant.
+as a displayed equation when the opening $$ begins a block, which needs a blank
+line above it. Written directly under a sentence, the three lines become part of
+the paragraph and the equation renders *inline*: body size, mid-sentence,
+instead of on its own centred line.
 
-Nothing warns you. The build passes, the equation is correct, MathJax renders it
-happily. It is just in the wrong place, and inline maths does not wrap — one
-"$$" in the wrong column and the page scrolls sideways on a phone.
+There is no warning. The build passes and MathJax renders the equation. Inline
+maths does not wrap, so a misplaced "$$" can make the page scroll sideways on a
+phone.
 
-One did. /dsplab-fourier1/ leaked 211px at 320px because a triangle-wave
+/dsplab-fourier1/ overflowed by 211px at 320px because a triangle-wave
 definition sat directly under "The triangular wave is defined as:". It took two
 CI rounds to find, because the equation looked fine in the report and the fault
-was three lines of markdown with a blank line missing.
+was a missing blank line in the markdown.
 
 WHAT IT DOES NOT COVER
 
-Whether the maths is right, or whether it renders well. It checks one thing: that
+Whether the maths is right, or whether it renders well. It checks only that
 every $$ fence has a blank line on its outside, so kramdown sees a block.
 """
 
@@ -82,18 +82,18 @@ def check_file(path):
         if not 0 <= neighbour < len(lines):
             continue                                  # the edge of the file
         beside = lines[neighbour].strip()
-        # Blank, or another fence — two equations back to back are two blocks.
+        # Blank, or another fence (two equations back to back are two blocks).
         if not beside or beside == "$$":
             continue
         faults.append((n, "opening" if opening else "closing", beside[:64]))
     return faults
 
 
-# Only the first of these is a bug today. The second is how the first gets made:
-# every trapped equation in this repository sits under a line of prose that was
-# itself written under a closing fence.
+# Only the first is a rendering bug. The second is flagged because every inline
+# equation found in this repository sat under prose that was itself written
+# directly under a closing fence.
 WHY = {
-    "opening": ("renders inline instead of displayed — kramdown needs a blank "
+    "opening": ("renders inline instead of displayed; kramdown needs a blank "
                 "line above the $$"),
     "closing": ("needs a blank line below the $$, or the next equation written "
                 "here renders inline"),

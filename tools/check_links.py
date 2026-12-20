@@ -16,8 +16,8 @@ Findings land in one of three buckets:
   BROKEN    Confirmed dead. Worth fixing.
   CHECK     Could not be settled automatically. Google Drive, Google Docs and
             YouTube all answer "200 OK" for files that were deleted or made
-            private, and plenty of sites block scripts outright. Reporting
-            these as broken would be a lie, so they are listed separately.
+            private, and many sites block scripts. These cannot be confirmed
+            broken, so they are listed separately.
   OK        Responded normally.
 
 The offline half - internal page links, heading anchors and local files - needs
@@ -26,12 +26,12 @@ no network and is the part that catches most real breakage.
 Anchors are checked in both directions:
 
   - in-page   [1.6. Exercises](#16-exercises)  - the tables of contents at the
-              head of the labs are nothing else, and they rot silently every
-              time a heading is renamed or a section renumbered
+              head of the labs are made of these, and they break without
+              warning when a heading is renamed or a section renumbered
   - cross-page {{ site.baseurl }}/dsplab-sdr/#21-introduction
 
 `tools/test_check_links.py` pins the anchor rules against output from the real
-kramdown gems and breaks things on purpose to prove this checker still notices.
+kramdown gems and breaks things on purpose to check that this checker notices.
 Run it after touching anything in here.
 """
 
@@ -43,8 +43,8 @@ TIMEOUT = 20
 WORKERS = 12
 UA = "Mozilla/5.0 (compatible; dspira-link-check/1.0)"
 
-# Hosts whose 200 means nothing much - they serve a friendly page for content
-# that has been deleted, moved private, or needs a login.
+# Hosts whose 200 does not prove the content exists: they serve a normal page
+# for content that has been deleted, made private, or needs a login.
 UNVERIFIABLE = (
     "drive.google.com", "docs.google.com", "forms.gle",
     "youtube.com", "youtu.be", "www.youtube.com",
@@ -56,7 +56,7 @@ UNVERIFIABLE = (
 
 def source_files():
     # Everything Jekyll publishes as a page. A directory missing from this list
-    # is not reported as a gap by anything - it simply goes unchecked - so a new
+    # is not reported as a gap by anything (it goes unchecked), so a new
     # top-level directory of pages needs a line here. forum/ and the
     # categories/*/index.html redirect stubs were invisible until 2026.
     #
@@ -286,7 +286,7 @@ def links_in(path, baseurl):
     for i, raw_line in enumerate(text.split("\n"), 1):
         # Fenced code blocks hold examples, not links - the newpost template
         # shows '![alt](.../name-of-your-image-file.FORMAT)' as a pattern to
-        # copy, and reporting that as a broken image helps nobody.
+        # copy, not a real image.
         if raw_line.lstrip().startswith(("```", "~~~")):
             in_fence = not in_fence
             continue
@@ -531,8 +531,8 @@ def main():
     block("Broken heading anchors", anchor_problems,
           "Links to a heading that does not exist. Most of these are tables of "
           "contents that were left behind when a section was renamed or "
-          "renumbered: the page still loads, the link just does nothing, so "
-          "nobody reports it. The ids are the ones kramdown really generates - "
+          "renumbered: the page still loads but the link goes nowhere, so "
+          "readers rarely report it. The ids are the ones kramdown generates - "
           "lowercase, punctuation removed - see the notes in this script.")
     block("Broken internal links", internal,
           "Links to pages on this site that nothing publishes. These are the "

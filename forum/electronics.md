@@ -7,7 +7,7 @@ meta_description: "Electronics Forum: ask questions and share radio astronomy pr
 ---
 {%- comment -%}
 A room of the DSPIRA forum. Its GitHub Discussions category comes from
-_data/forum.yml, keyed by `room` above. No comment box may be embedded here —
+_data/forum.yml, keyed by `room` above. No comment box may be embedded here;
 see forum/index.md for why.
 {%- endcomment -%}
 {%- assign room = site.data.forum.rooms[page.room] %}

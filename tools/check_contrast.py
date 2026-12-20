@@ -9,32 +9,30 @@ Needs a browser:  pip install playwright && playwright install chromium
 
 WHY THIS EXISTS
 
-Contrast is not something you can eyeball. A colour that looks fine to the
-person who chose it, on the monitor they chose it on, can be unreadable to a
-student with low vision or on a projector in a bright classroom — and these
-lessons get projected in classrooms.
+A colour that looks fine on one monitor can be unreadable to a student with low
+vision or on a projector in a bright classroom, and these lessons are projected
+in classrooms.
 
-It also cannot be checked by reading the stylesheet, because what matters is
-the pair of colours that actually meet: a rule sets a colour, an ancestor four
-levels up supplies the background, and a translucent layer in between changes
-the answer. This measures the rendered result.
+Contrast cannot be checked by reading the stylesheet. It depends on the pair of
+colours that actually meet: a rule sets a colour, an ancestor several levels up
+supplies the background, and a translucent layer in between changes the result.
+This measures the rendered page.
 
 The thresholds are WCAG 2.1 AA: 4.5:1 for body text, 3:1 for large text, where
 large means 24px or 18.66px bold.
 
-A WARNING FROM WRITING IT
+ONLY ELEMENTS WITH THEIR OWN TEXT
 
-The first version of this measured every element with a text node child, which
-includes containers whose visible words live in their children. Those inherit a
-colour they never paint. It reported 81 of 82 pages as broken, and every one of
-those was wrong. Only elements with their own non-whitespace text are measured
-now — and that is why --self-test exists.
+Measuring every element with a text node child includes containers whose
+visible words are in their children. Those inherit a colour they never paint.
+An earlier version did this and reported 81 of 82 pages as broken, all wrongly.
+Only elements with their own non-whitespace text are measured, and --self-test
+covers that case.
 
 WHAT IT DOES NOT COVER
 
 Contrast of text against images, focus indicators, and anything that needs a
-pointer or a keyboard. It is one measurable slice of accessibility, not a
-substitute for the rest.
+pointer or a keyboard.
 """
 
 import argparse
@@ -131,17 +129,17 @@ def is_redirect_stub(path):
 def settle(page, browser):
     """Return a page with nothing in flight, replacing it if need be.
 
-    Every page is measured on one shared browser page, which is far faster than
-    a reload per width. That is fine until a page navigates itself — a
+    Every page is measured on one shared browser page, which is much faster
+    than a reload per width. A page that navigates itself breaks this: a
     meta-refresh stub does, and so does a load that timed out while its
-    navigation carried on. The next goto then dies with "interrupted by another
-    navigation", and the page stays poisoned, so every goto after it dies too.
+    navigation carried on. The next goto then fails with "interrupted by another
+    navigation", and every goto after it on that page fails too.
     One flake became thirty-nine failures in CI that way.
 
-    Parking at about:blank is not enough on its own: that goto gets interrupted
-    by the same in-flight navigation. So if it will not park, the page is thrown
-    away and a fresh one opened. Verified by forcing every single load to fail
-    on its first attempt — with this, all 79 recover on the retry.
+    Parking at about:blank is not enough on its own, because that goto gets
+    interrupted by the same in-flight navigation. If it will not park, the page
+    is closed and a new one opened. Tested by forcing every load to fail on its
+    first attempt: all 79 pages recover on the retry.
     """
     try:
         page.goto("about:blank", wait_until="load", timeout=5000)
@@ -205,8 +203,8 @@ def run(site, base, quiet=False):
         page = new_page(browser)
         try:
             for url in pages:
-                # Retry once, then report. Skipping a page that would not load
-                # meant it passed silently, which is the opposite of the job.
+                # Retry once, then report, so a page that will not load does not
+                # pass silently.
                 err = None
                 for attempt in (1, 2):
                     try:
@@ -215,7 +213,7 @@ def run(site, base, quiet=False):
                         break
                     except Exception as e:                       # noqa: BLE001
                         err = str(e)[:90]
-                        page = settle(page, browser)   # or the next goto dies too
+                        page = settle(page, browser)   # or the next goto fails too
                 if err:
                     unreachable.append((url, err))
                     continue
@@ -236,13 +234,13 @@ def run(site, base, quiet=False):
         print(f"{len(pages)} pages at {' and '.join(f'{w}px' for w in WIDTHS)}, "
               f"baseurl {base or '(none)'}")
         for u, why in sorted(ALLOW.items()):
-            print(f"  not checked: {u} — {why}")
+            print(f"  not checked: {u}: {why}")
         for u in sorted(stubs):
-            print(f"  not checked: {u} — meta-refresh redirect stub")
+            print(f"  not checked: {u}: meta-refresh redirect stub")
 
     if unreachable and not quiet:
         for url, err in unreachable:
-            print(f"::error::{url} did not load, twice — {err}")
+            print(f"::error::{url} did not load, twice: {err}")
 
     if not bad:
         if not quiet:
@@ -266,8 +264,8 @@ PASSES = """<!doctype html><html><body style="background:#fff">
 <p style="color:#444;font-size:16px">Dark grey on white is about 9:1.</p>
 </body></html>"""
 
-# 3.0:1 — fine for large text, not for this. The kind of near miss that is
-# invisible by eye and is most of what this catches.
+# 3.0:1: passes for large text, fails for body text. Near misses like this are
+# hard to see by eye and are most of what this check catches.
 FAILS = """<!doctype html><html><body style="background:#fff">
 <p style="color:#949494;font-size:16px">Mid grey on white is about 3:1.</p>
 </body></html>"""
@@ -308,7 +306,7 @@ def main():
     if args.self_test:
         return self_test()
     if not os.path.isdir(args.site):
-        sys.exit(f"::error::{args.site} does not exist — build the site first")
+        sys.exit(f"::error::{args.site} does not exist; build the site first")
     base = args.baseurl if args.baseurl is not None else baseurl_from_config()
     return run(args.site, base)
 

@@ -1,4 +1,4 @@
-/* DSPIRA lessons — site behaviour. Vanilla ES5, no dependencies.
+/* DSPIRA lessons site behaviour. Vanilla ES5, no dependencies.
 
    There is no menu code here. The masthead's mobile menu is the WVU Design
    System's own: its navigation script (loaded by the layout, after <main>)

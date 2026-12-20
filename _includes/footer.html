@@ -1,11 +1,11 @@
 {%- comment -%}
 The Design System footer, after the lab site's layout. Two bands: the coal
 band with the site's own columns and the contact block, then the bottom bar
-WVU's Common Elements require on every page — copyright and the four University links.
+WVU's Common Elements require on every page: copyright and the four University links.
 
-Links to the lab site — "/", "/education/", "/accessibility/" — are
-root-absolute on purpose: it is a sibling GitHub Pages site on the same host,
-so relative_url would wrongly put this site's baseurl in front of them. The
+Links to the lab site ("/", "/education/", "/accessibility/") are
+root-absolute. It is a sibling GitHub Pages site on the same host, so
+relative_url would put this site's baseurl in front of them. The
 accessibility statement is the lab's and covers this site too.
 {%- endcomment -%}
 <footer>
@@ -27,11 +27,11 @@ accessibility statement is the lab's and covers this site too.
                   <p>Lessons are free to use.</p>
 
                   {%- comment %}
-                  The funders, as the old footer showed them. The three logos ship
-                  in their own colourways — the WVU one is dark blue — so each sits
-                  on a white tile rather than vanishing into the coal. The widths
-                  are the logos' own aspect ratios at 34px tall, so the row does
-                  not shift as they arrive.
+                  The funders, as the old footer showed them. The three logos use
+                  their own colours (the WVU one is dark blue), so each sits on a
+                  white tile to stay visible on the coal band. The widths are the
+                  logos' aspect ratios at 34px tall, so the row does not shift
+                  while they load.
                   {% endcomment %}
                   <ul class="funders list-inline mb-0">
                      <li class="list-inline-item me-3 mb-2">
@@ -55,8 +55,8 @@ accessibility statement is the lab's and covers this site too.
                {%- comment %}
                Common Elements requires physical address, mailing address, email,
                phone and fax on EVERY page. Every value comes from the contact:
-               block in _config.yml, copied from the lab site's — the lab and the
-               lessons share one address. The fax is the department's; the lab
+               block in _config.yml, copied from the lab site's, because the lab and
+               the lessons share one address. The fax is the department's; the lab
                has none.
                {% endcomment -%}
                <address class="mb-0">
@@ -127,7 +127,7 @@ accessibility statement is the lab's and covers this site too.
 
                {%- comment %}
                REQUIRED, and absent from both the official Hugo theme and
-               designsystem.wvu.edu's own footer — verified. Do not remove.
+               designsystem.wvu.edu's own footer (checked). Do not remove.
                {% endcomment -%}
 
                <ul class="list-inline mb-3">

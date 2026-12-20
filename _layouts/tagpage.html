@@ -5,8 +5,8 @@ layout: default
 An audience page: every lesson carrying `page.tag`, as the same card list the
 module pages use, with the lesson's module as the card's meta line.
 
-The list item carries the class lesson-card and nothing else, on purpose: the build
-workflow counts that exact attribute on /all/, which uses the same markup. The
+The list item carries only the class lesson-card, because the build workflow
+counts that exact attribute on /all/, which uses the same markup. The
 Design System classes go on the card inside it; the list itself is a Bootstrap
 row-cols grid, which sizes its children without a column class on each.
 {%- endcomment -%}

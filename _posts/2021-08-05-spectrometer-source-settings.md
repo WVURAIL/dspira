@@ -41,7 +41,7 @@ Options:
 + RTL-SDR
 
     **Two changes are needed, not one.** The `samp_rate` change alone moves the
-    hydrogen line out of the recorded band — see the box above. Make both.
+    hydrogen line out of the recorded band (see the box above). Make both.
 
     - Source block: Change the "Device Argument" to: rtl=0, bias=1, pack=0, as shown:
 
@@ -78,7 +78,7 @@ Options:
 
         <img alt="LimeSDR Channel A tab: NCO frequency 0, Calibration bandwidth samp_rate, LNA path W, Analog filter bandwidth 16e6, Digital filter bandwidth 0, Gain 45 dB" src="{{ '/images/receiver-electronics/limesdr-channel-a.png' | relative_url }}" align="center" width="500px"/>
         
-    - `samp_rate Variable` block: The Lime SDR can use a 10 MHz samp_rate; so no change is needed in this block. Leave `freq` at 1419e6 as well — the band stays 1414 – 1424 MHz, the same as the Airspy R2.
+    - `samp_rate Variable` block: The Lime SDR can use a 10 MHz samp_rate; so no change is needed in this block. Leave `freq` at 1419e6 as well; the band stays 1414 – 1424 MHz, the same as the Airspy R2.
 
     - Install gr-limesdr - software needed for the Lime SDR block to run in GNU Radio.
 
@@ -107,7 +107,7 @@ Options:
 
         <img alt="PlutoSDR Source properties: LO Frequency 2400000000, Sample Rate int(samp_rate), RF Bandwidth 20000000, Buffer size 32768, Manual Gain (RX1) 64 dB" align="center" width="300" height="267" src="{{ '/images/receiver-electronics/plutosdr-source.png' | relative_url }}">
 
-    - The `samp_rate` and `freq` Variable blocks should be set to the values shown — `samp_rate` 3.5e6 **and** `freq` 1421e6. Both changes are needed. Centering at 1419 MHz includes the line but leaves less room on its high-frequency side. At 1421 MHz the band is 1419.25 – 1422.75 MHz.
+    - The `samp_rate` and `freq` Variable blocks should be set to the values shown: `samp_rate` 3.5e6 **and** `freq` 1421e6. Both changes are needed. Centering at 1419 MHz includes the line but leaves less room on its high-frequency side. At 1421 MHz the band is 1419.25 – 1422.75 MHz.
 
         <img alt="samp_rate Variable block properties: Id samp_rate, Value 3.5e6" align="center" width="300" height="106" src="{{ '/images/receiver-electronics/plutosdr-sample-rate.png' | relative_url }}">
         <img alt="freq Variable block properties: Id freq, Value 1421e6" align="center" width="298" height="130" src="{{ '/images/receiver-electronics/plutosdr-frequency.png' | relative_url }}">

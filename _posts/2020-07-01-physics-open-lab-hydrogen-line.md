@@ -14,7 +14,7 @@ optional: true
 ---
 
 [PhysicsOpenLab](https://physicsopenlab.org/) publishes worked experiments for
-people doing physics outside an institution — detectors, spectrometers,
+people doing physics outside an institution: detectors, spectrometers and
 electronics. Their hydrogen line project documents a 21 cm receiver end to end.
 
 [Hydrogen Line Project Documentation (view PDF)](https://physicsopenlab.org/wp-content/uploads/2020/07/Hydrogen-Line-Project-Documentation.pdf){: .btn .btn-wvu-blue}
