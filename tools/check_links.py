@@ -428,8 +428,8 @@ def main():
 
             parsed = urllib.parse.urlparse(u)
             # Only URLs under this site's baseurl are ours to verify.
-            # rail.wvu.edu also hosts sibling projects (/lightwork/,
-            # /dspira-2019/ and so on) that live in other repositories, so
+            # rail.wvu.edu also hosts the lab pages and sibling projects
+            # such as /lightwork/ that live in other repositories, so
             # those are external as far as this checker is concerned.
             norm_path = re.sub(r"/{2,}", "/", parsed.path)
             host = (parsed.hostname or "").lower()
