@@ -13,6 +13,10 @@ The documented summer cohorts ran from 2017 through 2019. The lessons and educat
 [Choose an activity or telescope project]({{ '/start/' | relative_url }}).
 Teachers can [prepare a class]({{ '/teach/' | relative_url }}) or [contribute materials by email]({{ '/newpost/' | relative_url }}).
 
+<figure class="lesson-video" id="welcome-video">
+{% include youtube.html title="Welcome to DSPIRA" url="https://www.youtube.com/watch?v=mfUJNtRLFJY" video="mfUJNtRLFJY" %}
+</figure>
+
 For cohort rosters, funding, and the program timeline, visit [DSPIRA program history]({{ site.lab_url }}/education/#timeline).
 
 ## From a participant

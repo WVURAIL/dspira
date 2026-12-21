@@ -6,7 +6,7 @@ title: "How Fast Are We Moving?"
 summary:  Exploring how fast we are moving in the Milky Way Galaxy
 tags: ['School-Teachers', 'Students', 'Hobbyists']
 categories: ['Astronomy']
-order: 4
+order: 3
 meta_description: "Calculate how fast Earth and the Sun move through space. Use a classroom activity to compare rotation, orbital motion, and galactic motion."
 keywords: ["orbital speed", "no telescope", "beginner", "classroom"]
 equipment: "Internet access, a calculator, and the selected worksheet. No telescope is needed."

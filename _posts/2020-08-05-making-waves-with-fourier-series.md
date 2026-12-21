@@ -21,9 +21,22 @@ Try the two tones first. Predict which peak disappears when you move the highest
 
 [Making Waves with Fourier Series (view PDF)]({{ site.baseurl }}/assets/lessons/fourier-series/teacher-notes.pdf){: .btn .btn-wvu-blue}
 
-A related paper-based exercise, which needs no software at all:
+A related paper exercise finds hidden periods in noisy graphs. It needs no software:
 
 [Fourier Transform Activity (view PDF)]({{ site.baseurl }}/assets/worksheets/fourier-series/worksheet.pdf){: .btn .btn-wvu-blue}
+[Graphs and masks to print (view PDF)]({{ site.baseurl }}/assets/worksheets/fourier-series/signal-graphs-and-masks.pdf){: .btn .btn-wvu-blue}
+
+Print the graphs and masks at 100% so that they match in size. The first page has the answers.
+
+Play these two sounds when the activity asks for them:
+
+<p id="pulse-sound">A pulse every second</p>
+<audio controls preload="none" aria-labelledby="pulse-sound" src="{{ site.baseurl }}/assets/worksheets/fourier-series/pulse-every-second.wav"></audio>
+
+<p id="noisy-pulse-sound" class="mt-3">The same pulse with noise added</p>
+<audio controls preload="none" aria-labelledby="noisy-pulse-sound" src="{{ site.baseurl }}/assets/worksheets/fourier-series/pulse-with-noise.wav"></audio>
+
+To change the pulse and noise levels, use the [2018 pulse flowgraph for GNU Radio 3.7 (download GRC)]({{ site.baseurl }}/assets/worksheets/fourier-series/pulse-sounds-2018.grc){: download=""}.
 
 Download the original GNU Radio 3.7 flowgraph below, then open it in GNU Radio Companion.
 Review compatibility before using it with a newer installation. The software repository retains its source and revision notes.

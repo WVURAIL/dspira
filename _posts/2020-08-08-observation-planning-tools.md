@@ -3,10 +3,10 @@ permalink: /ObserveTools
 layout: post
 date:   2020-07-27
 title: "Tools for Observational Astronomy"
-summary:  The Radio Horn works best with the Milky Way, so let's learn about it
+summary: Student activities on the electromagnetic spectrum, the Doppler effect, sky coordinates and Stellarium
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Astronomy']
-order: 3
+order: 1
 meta_description: "Build the skills needed for radio astronomy observations. Explore the electromagnetic spectrum, Doppler shifts, and celestial coordinates."
 equipment: "Internet access, student worksheets, and Stellarium Web. These introductory activities do not require a telescope."
 no_telescope: "Use the coordinate worksheet to locate targets in Stellarium Web."

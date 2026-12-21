@@ -34,10 +34,10 @@ Some options for obtaining a low noise amplifier include the following. All of t
 
 + Best option: the DSPIRA LNA. WVU Professor Kevin Bandura designed this amplifier for a 1420 MHz radio telescope. This option requires ordering the circuit board and components, and then assembling the components by soldering. Details on ordering the parts and instructions on how to solder the circuit are provided [here.]({{ site.baseurl }}/DetailedLNAInstructions)
 
-    The total cost for the parts of this circuit is approximately $30.
+    The parts for this circuit cost approximately $60.
 
-+ Next best option: [Low Noise Amplifier Filtered Hydrogen Line 1420 MHz LNA *32 dB* Gain LNA with Bias Tee](https://gpio.com/products/hydrogen-line-lna-with-bias-tee); $54.
-+ Next best option: [Nooelec SAWbird+ H1](https://www.nooelec.com/store/sdr/sdr-addons/sawbird-h1.html). This module combines a SAW filter and cascaded low-noise amplifiers for hydrogen line observations; $44.95.
++ Next best option: [Low Noise Amplifier Filtered Hydrogen Line 1420 MHz LNA *32 dB* Gain LNA with Bias Tee](https://gpio.com/products/hydrogen-line-lna-with-bias-tee); $90 in December 2026.
++ Next best option: [Nooelec SAWbird+ H1](https://www.nooelec.com/store/sdr/sdr-addons/sawbird-h1.html). This module combines a SAW filter and cascaded low-noise amplifiers for hydrogen line observations; $49.95 in December 2026.
 
 
 
