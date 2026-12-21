@@ -247,6 +247,17 @@ h1, h2, h3, h4, h5, h6 { overflow-wrap: break-word; }
 }
 .lesson-video { scroll-margin-top: 1rem; }
 
+/* Home page introduction. Phones show the title, the photograph, then the
+   text. Wide screens put the photograph beside both. */
+.home-intro { display: grid; gap: 1.5rem; }
+.home-intro__photo { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
+@media (min-width: 992px) {
+   .home-intro { grid-template: "title photo" auto "start photo" auto / 15fr 9fr; column-gap: 2.5rem; }
+   .home-intro__title { grid-area: title; align-self: end; }
+   .home-intro__start { grid-area: start; }
+   .home-intro__photo { grid-area: photo; align-self: center; aspect-ratio: 1000 / 780; }
+}
+
 /* The filter on /all/ needs nothing here: it ships with the `hidden`
    attribute and the DS reboot's [hidden] { display: none !important } keeps
    it out of the way until lessons.js removes the attribute. */
