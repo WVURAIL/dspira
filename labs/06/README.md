@@ -77,8 +77,8 @@ Blocks should now be available in gnuradio-companion.
  **Additionally install h5py**
   
  ```bash
- sudo apt install python-h5py
- sudo apt install python-ephem
+ sudo apt install python3-h5py
+ sudo apt install python3-ephem
  ```
 
 Blocks should now be available in gnuradio-companion, in the 'radio_astro' section.

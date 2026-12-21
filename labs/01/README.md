@@ -35,7 +35,7 @@ Open terminal, ( open by right clicking on desktop and choosing open terminal fr
 ```bash
 	sudo apt install git
 	sudo apt install cmake
-	sudo apt install python-apt
+	sudo apt install python3-apt
 ```
 
 
