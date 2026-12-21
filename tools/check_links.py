@@ -14,10 +14,10 @@ No installation needed - Python 3 standard library only.
 Findings land in one of three buckets:
 
   BROKEN    Confirmed dead. Worth fixing.
-  CHECK     Could not be settled automatically. Google Drive, Google Docs and
-            YouTube all answer "200 OK" for files that were deleted or made
-            private, and many sites block scripts. These cannot be confirmed
-            broken, so they are listed separately.
+  CHECK     Could not be settled automatically. Google Drive and Google Docs
+            answer "200 OK" for files that were deleted or made private, and
+            many sites block scripts. These cannot be confirmed broken, so
+            they are listed separately.
   OK        Responded normally.
 
 The offline half - internal page links, heading anchors and local files - needs
@@ -47,7 +47,6 @@ UA = "Mozilla/5.0 (compatible; dspira-link-check/1.0)"
 # for content that has been deleted, made private, or needs a login.
 UNVERIFIABLE = (
     "drive.google.com", "docs.google.com", "forms.gle",
-    "youtube.com", "youtu.be", "www.youtube.com",
     "mediasite.com", "wvu.mediasite.com",
 )
 
@@ -280,6 +279,14 @@ def links_in(path, baseurl):
         text = open(path, encoding="utf-8", errors="replace").read()
     except OSError:
         return
+    # The lesson videos are links too, but they live inside a Liquid statement.
+    for m in re.finditer(r"\{%\s*include youtube\.html\s.*?%\}", text, flags=re.S):
+        line = text.count("\n", 0, m.start()) + 1
+        given = dict(re.findall(r'(\w+)="([^"]*)"', m[0]))
+        if given.get("url", "").startswith("http"):
+            yield html.unescape(given["url"]), line
+        for video in filter(None, given.get("next", "").split(",")):
+            yield "https://www.youtube.com/watch?v=" + video.strip(), line
     # Liquid statements can contain HTML strings that are not emitted links.
     text = re.sub(r"\{%.*?%\}", lambda m: "\n" * m[0].count("\n"), text, flags=re.S)
     in_fence = False
@@ -309,8 +316,43 @@ def links_in(path, baseurl):
 
 # ---------------------------------------------------------------- checking
 
+def youtube_items(url):
+    """The video and playlist a YouTube link names, as canonical addresses."""
+    parsed = urllib.parse.urlparse(url)
+    host = (parsed.hostname or "").removeprefix("www.").removeprefix("m.")
+    if host not in ("youtube.com", "youtu.be", "youtube-nocookie.com"):
+        return []
+    query = urllib.parse.parse_qs(parsed.query)
+    video = query.get("v", [""])[0]
+    short = re.match(r"/(?:embed/|shorts/|live/)?([\w-]{11})$", parsed.path)
+    if not video and short and (host == "youtu.be" or parsed.path.count("/") > 1):
+        video = short[1]
+    items = ["https://www.youtube.com/watch?v=" + video] if video else []
+    if query.get("list"):
+        items.append("https://www.youtube.com/playlist?list=" + query["list"][0])
+    return items
+
+
+def check_youtube(items):
+    """YouTube serves a normal page for a deleted video, but its oEmbed address answers 404."""
+    for item in items:
+        ask = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(item, safe="")
+        try:
+            urllib.request.urlopen(urllib.request.Request(ask, headers={"User-Agent": UA}), timeout=TIMEOUT).close()
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 404):
+                return "BROKEN", f"YouTube has no {item}"
+            return "CHECK", f"HTTP {e.code} from YouTube for {item} - private or embedding is off"
+        except Exception as e:                    # noqa: BLE001
+            return "CHECK", f"could not ask YouTube ({type(e).__name__})"
+    return "OK", "YouTube has it"
+
+
 def check_url(url):
     """Return (bucket, detail). Tries HEAD, falls back to GET."""
+    items = youtube_items(url)
+    if items:
+        return check_youtube(items)
     host = urllib.parse.urlparse(url).netloc.lower()
     if any(host.endswith(u) or host == u for u in UNVERIFIABLE):
         return "CHECK", "host answers 200 even for deleted/private content"
@@ -550,7 +592,7 @@ def main():
             ("CHECK", "External links needing a human",
              "Could not be settled automatically - either the host blocks "
              "scripts, or it answers 200 even when the content is gone. "
-             "Google Drive, Google Docs, YouTube and Mediasite are all in "
+             "Google Drive, Google Docs and Mediasite are all in "
              "this category, so a 'CHECK' here is not evidence of a problem."),
         ):
             rows = []

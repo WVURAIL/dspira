@@ -117,6 +117,23 @@ def main():
     if links != [("/dspira/all/", 3), ("#real-heading", 4)]:
         fails.append("Liquid link extraction: %r" % (links,))
 
+    # Lesson videos sit inside a Liquid statement; each one has to reach the weekly check.
+    with tempfile.NamedTemporaryFile(mode="w", suffix=".md", encoding="utf-8") as fixture:
+        fixture.write('text\n{% include youtube.html title="Two parts" video="aaaaaaaaaaa" next="bbbbbbbbbbb"\n'
+                      '   url="https://www.youtube.com/watch?v=aaaaaaaaaaa&amp;list=PLone" %}\n')
+        fixture.flush()
+        links = list(C.links_in(fixture.name, BASEURL))
+    if links != [("https://www.youtube.com/watch?v=aaaaaaaaaaa&list=PLone", 2),
+                 ("https://www.youtube.com/watch?v=bbbbbbbbbbb", 2)]:
+        fails.append("lesson video extraction: %r" % (links,))
+    video, playlist = "https://www.youtube.com/watch?v=aaaaaaaaaaa", "https://www.youtube.com/playlist?list=PLone"
+    for url, want in ((video, [video]), (video + "&list=PLone&index=5", [video, playlist]), (playlist, [playlist]),
+                      ("https://youtu.be/aaaaaaaaaaa?t=85", [video]),
+                      ("https://www.youtube-nocookie.com/embed/aaaaaaaaaaa?rel=0", [video]),
+                      ("https://www.youtube.com/@dspira/playlists", []), ("https://example.com/watch?v=aaaaaaaaaaa", [])):
+        if C.youtube_items(url) != want:
+            fails.append("YouTube items for %s: %r" % (url, C.youtube_items(url)))
+
     print("fixtures - ids against the real kramdown output")
     for src, want in FIXTURES:
         got = C.gfm_id(C.heading_raw_text(src, BASEURL))

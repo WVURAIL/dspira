@@ -47,6 +47,7 @@ Use a local preview when reviewing changes. The former approval preview is archi
 
 Embed lesson videos with the shared include. Give each video a descriptive title and its original YouTube URL.
 Use `start=433` to begin at 7:13. For a playlist, replace `video` with `playlist` and use the playlist ID.
+To play several videos in your own order, list the later video IDs in `next`, separated by commas.
 
 ```liquid
 {% include youtube.html video="Oo28QCEZe_g" title="Setting up a horn telescope" url="https://youtu.be/Oo28QCEZe_g" %}

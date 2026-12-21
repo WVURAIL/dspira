@@ -32,10 +32,6 @@ Next, [build the cradle and stand]({{ '/cradle-and-stand/' | relative_url }}) to
 
 **The Baby DSPIRA horn** is a smaller design with its own stand.
 It uses the same components and software as the standard horn.
-Use the [mini-horn construction guide (view PDF)]({{ site.baseurl }}/assets/lessons/horn-construction/mini-horn-construction.pdf) and the demonstration videos below.
-
-<figure class="lesson-video" id="video-PLxSg3s3C3JCH2yBC_kHLGCpd0tqQ6gM1h">
-{% include youtube.html title="Baby DSPIRA horn construction playlist" url="https://youtube.com/playlist?list=PLxSg3s3C3JCH2yBC_kHLGCpd0tqQ6gM1h" playlist="PLxSg3s3C3JCH2yBC_kHLGCpd0tqQ6gM1h" %}
-</figure>
+Use the [mini-horn construction guide (view PDF)]({{ site.baseurl }}/assets/lessons/horn-construction/mini-horn-construction.pdf) and the [construction videos]({{ site.baseurl }}/Other_Horn_Designs#video-baby-horn).
 
 [Explore other horn designs]({{ site.baseurl }}/Other_Horn_Designs).
