@@ -7,6 +7,7 @@ summary:  Details of horn telescope software installation on a computer
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Software Setup']
 order: 2
+keywords: ["Ubuntu", "Linux", "Windows", "GNU Radio"]
 meta_description: "Choose a software setup for your horn radio telescope. Compare Ubuntu installation options and find the GNU Radio tools used by DSPIRA."
 equipment: "A computer with internet access. Removable storage is needed only for the bootable-drive installation route."
 preparation: "Choose one installation route for your computer. Read the software compatibility guide before changing an existing system."

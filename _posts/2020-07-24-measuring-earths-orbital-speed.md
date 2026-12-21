@@ -7,6 +7,7 @@ summary:  This is a multi-activity lesson leading towards measuring the Speed of
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Astronomy']
 order: 4
+keywords: ["high school", "redshift", "Doppler effect", "orbit", "Stellarium", "spreadsheet"]
 meta_description: "Measure the speed of Earth around the Sun with radio telescope data. Use classroom models, Doppler shifts, and guided student activities."
 equipment: "Student worksheets, Stellarium, and the linked class spreadsheet. Supplied telescope data support the analysis without a telescope."
 no_telescope: "Compare a model of Earth’s motion with the supplied observations in a spreadsheet."

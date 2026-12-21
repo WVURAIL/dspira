@@ -7,6 +7,7 @@ summary:  Options for obtaining an LNA
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Receiver Electronics']
 order: 1
+keywords: ["cost", "price", "SAWbird", "Nooelec", "bias tee", "filter", "21 cm hydrogen line", "solder"]
 meta_description: "Compare low-noise amplifier options for a DSPIRA horn telescope. Find ready-made hardware and instructions for building the DSPIRA amplifier."
 equipment: "A browser to compare amplifier options. Building an amplifier requires the separate assembly parts and tools."
 preparation: "Choose a ready-made amplifier or the construction route. Check power and cable requirements before connecting it to a receiver."

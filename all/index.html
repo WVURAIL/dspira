@@ -22,6 +22,12 @@ Hooks other things depend on, kept exactly as written:
     classes sit on the elements inside them.
   * data-lesson-filter, .filter__input, .filter__count, [data-module],
     .lesson-card[data-search] are what lessons.js queries.
+  * [data-page-search] links are pages that are not lessons. The search shows
+    the ones whose words match, inside [data-related-pages].
+
+A lesson is found by its title, summary, module, equipment notes and the
+`keywords:` line in its front matter. Add to `keywords:` any word a teacher or
+student would type that those do not already contain.
 {%- endcomment -%}
 <div class="bg-wvu-blue text-white interior-head">
    <div class="container">
@@ -40,7 +46,7 @@ Hooks other things depend on, kept exactly as written:
             <label class="form-label" for="lesson-filter">Filter lessons by topic or equipment</label>
             <input class="form-control form-control-lg filter__input" id="lesson-filter" type="search"
                    autocomplete="off" spellcheck="false" aria-controls="lesson-results"
-                   placeholder="Try Fourier or browser">
+                   placeholder="Try Doppler or RTL-SDR">
             <div class="form-check mt-3">
                <input class="form-check-input" type="checkbox" id="no-telescope"
                       aria-controls="lesson-results" aria-describedby="no-telescope-help">
@@ -48,6 +54,14 @@ Hooks other things depend on, kept exactly as written:
                <p class="small mb-0" id="no-telescope-help">Show lessons with an activity you can do without a telescope. Some include optional observing tasks.</p>
             </div>
             <p class="filter__count small mt-2 mb-0" role="status" aria-live="polite" aria-atomic="true" style="min-height:1.5em"></p>
+            <div data-related-pages hidden>
+               <p class="small fw-bold mt-2 mb-1">Other pages</p>
+               <ul class="list-inline small mb-2">
+                  {%- for page_link in site.data.search_pages %}
+                  <li class="list-inline-item me-3" data-page-search="{{ page_link.title | escape }} {{ page_link.words | join: ' ' | escape }}"><a class="text-white" href="{% if page_link.lab %}{{ site.lab_url }}{{ page_link.url }}{% else %}{{ page_link.url | relative_url }}{% endif %}">{{ page_link.title }}</a></li>
+                  {%- endfor %}
+               </ul>
+            </div>
             <a href="#lesson-results" class="text-white" data-results-link hidden>Go to results</a>
             <button type="button" class="btn btn-outline-light ms-3" data-clear-filter hidden>Clear filter</button>
          </div>

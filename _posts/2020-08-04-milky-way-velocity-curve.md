@@ -7,6 +7,7 @@ summary: Instructions and handouts for determining a velocity curve of the MWG
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Astronomy']
 order: 6
+keywords: ["dark matter", "rotation curve", "redshift", "blueshift", "AP Physics", "advanced high school", "college", "worksheet", "Python", "notebook", "21 cm hydrogen line"]
 meta_description: "Use horn telescope data to plot the Milky Way rotation curve. Find instructions and classroom handouts for this DSPIRA astronomy activity."
 equipment: "Observation handouts, Stellarium, and a calibrated horn telescope for collecting spectra. Analysis uses a spreadsheet or the optional notebook."
 preparation: "Review Doppler shifts and galactic coordinates. Replace the historical observing dates and locations before planning your own observations."

@@ -7,6 +7,7 @@ summary: Cut the horn panels, join the seams, and attach the can receiver.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Horn Construction']
 order: 3
+keywords: ["insulation board", "foil", "flashing", "panel", "cut"]
 meta_description: "Build the horn and can antenna for a DSPIRA radio telescope. Find construction plans, materials, and links to other horn telescope designs."
 equipment: "Foil-faced insulation board, a new metal can, probe components, tape, flashing, and the tools listed below."
 preparation: "Choose your horn design before gathering parts. Review the soldering guidance before assembling the probe."

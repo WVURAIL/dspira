@@ -7,6 +7,7 @@ summary: Connect a radio receiver and investigate amplitude modulation, frequenc
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Digital Signal Processing']
 order: 4
+keywords: ["RTL-SDR", "Airspy", "AM", "FM radio", "modulation", "filter"]
 permalink: /dsplab-sdr/
 meta_description: "Use a software-defined radio with GNU Radio. Explore receiver settings, amplitude and frequency modulation, and an FM radio flowgraph."
 equipment: "GNU Radio, GQRX, an SDR receiver with its driver, an antenna, and computer audio output."

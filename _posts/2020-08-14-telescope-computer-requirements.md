@@ -7,6 +7,7 @@ summary:  Details on computer systems that can be used to operate the horn spect
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Software Setup']
 order: 1
+keywords: ["Ubuntu", "Linux", "laptop", "Raspberry Pi"]
 meta_description: "Choose a computer and software for the DSPIRA horn spectrometer. Find setup guidance for laptops, desktop computers, and Raspberry Pi."
 equipment: "A computer for comparing installation routes. USB and Raspberry Pi routes require the additional storage and hardware described below."
 preparation: "Choose one route for your computer and receiver. Check the current software guide before using historical installation instructions."

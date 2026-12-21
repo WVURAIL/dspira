@@ -7,6 +7,7 @@ summary: Combine tones, draw a waveform and explore how Fourier harmonics change
 tags: ['School-Teachers', 'Students', 'Hobbyists']
 categories: ['Digital Signal Processing']
 order: 2
+keywords: ["Fourier transform", "sound", "harmonics", "high school", "Chromebook", "worksheet"]
 meta_description: "Build complex waves by adding sine and cosine signals. Use this classroom activity to explore Fourier series and how waveforms are formed."
 equipment: "Use a browser for the interactive exercise, GNU Radio for the flowgraph or the worksheet for the paper exercise. No receiver is needed."
 no_telescope: "Open the Fourier explorer in a browser and remove the third harmonic. Which peak disappears?"

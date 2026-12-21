@@ -7,6 +7,7 @@ usemathjax: true
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Digital Signal Processing']
 order: 8
+keywords: ["interferometer", "21 cm hydrogen line", "fringes", "Python"]
 permalink: /correlation-and-interferometry/
 meta_description: "Explore convolution, autocorrelation, and cross-correlation. Use GNU Radio labs to understand how two horn telescopes form an interferometer."
 equipment: "A computer with Jupyter, NumPy, SciPy, and Matplotlib to run the notebook. Simulations require no telescope."

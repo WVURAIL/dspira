@@ -1,0 +1,36 @@
+# Pages that are not lessons but answer common searches on /all/.
+# `words` are extra search words. `lab: true` marks a page outside /dspira/.
+- title: Telescope kits
+  url: /kits/
+  words: ["starter kit", "receiver", "amplifier", "request", "cost"]
+- title: Teacher downloads
+  url: /teaching-resources/
+  words: ["worksheets", "teacher notes", "answer key", "printable", "PDF", "Word", "PowerPoint", "slides", "editable", "handouts"]
+- title: Teaching guide
+  url: /teach/
+  words: ["lesson plan", "class", "classroom", "teacher", "students", "calculator", "browser"]
+- title: Where to start
+  url: /start/
+  words: ["beginner", "getting started", "first activity", "build a telescope", "cost", "budget"]
+- title: Software guide
+  url: /software/
+  words: ["GNU Radio", "Ubuntu", "Linux", "download", "compatibility"]
+- title: Wave explorer
+  url: /fourier/
+  words: ["Fourier", "harmonics", "sound", "tone", "browser", "phone", "Chromebook"]
+- title: Notebooks
+  url: /notebooks/
+  words: ["Python", "Jupyter", "data analysis", "pulsar", "drift scan", "interferometry", "velocity curve"]
+- title: Institute labs and drift scan
+  url: /institute/
+  words: ["drift scan", "Green Bank Telescope", "calculator", "CSV"]
+- title: Amplifier design files
+  url: /hardware/
+  words: ["schematic", "circuit board", "PCB", "Gerber", "Altium", "LNA"]
+- title: LightWork memos
+  url: /lightwork/
+  lab: true
+  words: ["technical guides", "memo", "construction", "measurement"]
+- title: Ask a question
+  url: /forum/
+  words: ["help", "forum", "community", "discussion"]

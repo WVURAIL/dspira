@@ -6,6 +6,7 @@ summary:  The astronomy lectures from the DSPIRA summer institute - six recordin
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Astronomy']
 order: 8
+keywords: ["dark matter", "rotation curves", "Doppler effect", "gravity", "light", "stars", "slides", "video", "university"]
 permalink: /Astronomy_Lecture_Recordings/
 meta_description: "Watch six astronomy lectures from the DSPIRA summer institute. Find the slides, speaker information, and resources for further study."
 equipment: "A browser for watching the lecture recordings. No telescope is needed."

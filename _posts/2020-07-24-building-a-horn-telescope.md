@@ -7,6 +7,7 @@ summary:  Overview of the different parts of a horn telescope
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Horn Construction']
 order: 1
+keywords: ["parts list", "Airspy", "amplifier", "21 cm hydrogen line", "antenna"]
 meta_description: "Plan a horn radio telescope with this guide to the antenna, amplifier, receiver, and computer. Find links to DSPIRA construction lessons."
 equipment: "A browser for the parts overview. The complete system includes a horn, amplifier, receiver, cables, and computer."
 preparation: "Review the complete system before ordering parts. Choose a horn design and check the receiver and software requirements."
