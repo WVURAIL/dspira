@@ -139,7 +139,7 @@ GNU Radio processes large datasets in real time using streams. This differs from
 
 ### 1.3.1. A cosine waveform generator
 
-First, generate a real cosine signal at 1000 Hz, the “Signal Source” default. Display it in both time and frequency domains. We start from a flowgraph which consists of a “Signal Source” connected to a “Throttle”. Double-click Signal Source to open its Properties. Under “Output Type”, change “Complex” to “Float”, as shown below. This makes the output real-valued. Then choose “QT” under “Instrumentation” (or just simply search for “QT GUI Sink”) and double-click on “QT GUI Sink”. This block displays the input waveform in both time and frequency domains. Change the data “Type” from “Complex” to “Float” and connect the input to the output of the “Throttle” block. Save the flowgraph, e.g., as ex01_1.grc
+First, generate a real cosine signal at 1000 Hz, the “Signal Source” default. Display it in both time and frequency domains. We start from a flowgraph which consists of a “Signal Source” connected to a “Throttle”. Double-click Signal Source to open its Properties. Under “Output Type”, change “Complex” to “Float”, as shown below. This makes the output real-valued. Then choose “QT” under “Instrumentation” (or just simply search for “QT GUI Sink”) and double-click on “QT GUI Sink”. This block displays the input waveform in both time and frequency domains. Change the data “Type” from “Complex” to “Float” and connect the input to the output of the “Throttle” block. Save the flowgraph, e.g., as ex01_1.grc.
 
 ![Example 1 Flowgraph]({{ site.baseurl }}/images/dsp-intro/example-1-flowgraph.png)
 

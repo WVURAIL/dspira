@@ -126,7 +126,7 @@ A chord is the sound produced by playing three  or more notes together. We can u
 
 ![audio to sink]({{ site.baseurl }}/images/digital-filters/audio-sink-flowgraph.png)
 
-Once ready, let's play the C major chord. It is the C (= 261.63Hz) , E (= 329.63Hz) and G (= 392Hz). Notice that the frequency spectrum shows more than just the three fundamental frequencies. They show the harmonics of the three frequencies mentioned above! The fundamental and its harmonics combine to form the musical note's waveform, as described by Fourier series. Different instruments produce different harmonic amplitudes for the same note. These waveform differences contribute to each instrument's "timbre".
+Once ready, let's play the C major chord. It is the C (= 261.63 Hz), E (= 329.63 Hz) and G (= 392 Hz). Notice that the frequency spectrum shows more than just the three fundamental frequencies. They show the harmonics of the three frequencies mentioned above! The fundamental and its harmonics combine to form the musical note's waveform, as described by Fourier series. Different instruments produce different harmonic amplitudes for the same note. These waveform differences contribute to each instrument's "timbre".
 
 Now let us extract just the fundamental frequencies by implementing low-pass filters to have:
 
@@ -139,7 +139,7 @@ The outputs of the filters in the frequency sink should look like this by zoomin
 
 You may want to save the filtered audio to disk. Look for the appropriate "sink" block to do so! You can try this with any other chord. Change the filters accordingly. [Click here](https://en.wikipedia.org/wiki/Piano_key_frequencies) for the frequency of every key on the piano. 
 
-Fun fact: With Fourier transforms and filtering, you can transcribe the chords in any piece of music. For example, [deciphering the "mystery" opening chord of the Beatles' *Hard Day's Night*](https://www.wired.com/2008/10/how-a-professor/)
+Fun fact: With Fourier transforms and filtering, you can transcribe the chords in any piece of music. For example, [deciphering the "mystery" opening chord of the Beatles' *Hard Day's Night*](https://www.wired.com/2008/10/how-a-professor/).
 
 [↑ Back to top](#)
 

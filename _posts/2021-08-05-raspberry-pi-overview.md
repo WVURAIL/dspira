@@ -90,7 +90,7 @@ This historical setup guide describes older GNU Radio versions. For the maintain
    2. Install an X server on your computer. [VcXsrv](https://sourceforge.net/projects/vcxsrv/){:target="_blank"} on Windows and [XQuartz](https://www.xquartz.org/){:target="_blank"} for macOS. 
    3. Power up the Raspberry Pi and connect your computer with an Ethernet cable.
    4. First, determine the IP address of the Raspberry Pi: [How to determine Raspberry Pi IP address](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address){:target="_blank"}
-   5. If the determined IP address is `<IP address>` then in the terminal type `ssh -Y pi@<IP address>`
+   5. If the determined IP address is `<IP address>` then, in the terminal, type `ssh -Y pi@<IP address>`
    6. More info on SSH [here](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh){:target="_blank"}
 3. Using PuTTY on Windows: 
    1. [Download PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/){:target="_blank"}.

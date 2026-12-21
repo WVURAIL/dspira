@@ -78,8 +78,7 @@ Download
 
 The complete OS is available in one large file: NsfSdr-20Sep18.img.xz
 
-Look in this shared folder for the latest version of the OS in directory: RasberryPiOS
-
+Look in this shared folder for the latest version of the OS in directory: RasberryPiOS.
 This file is a 2.8 GB compressed version of the full 9.5 GB OS.   The OS includes standard programs, GNU Radio 3.7.13.4, and radio astronomy software from West Virginia University.   (I hope to upgrade GNU Radio soon.)
 
 You will need a 16 GB, or larger, SD card to install the OS.
@@ -111,7 +110,7 @@ Use your mouse and keyboard to run various tutorials on the Raspberry Pi operati
 
 Changing the IP address is pretty easy, but requires the use of a text editor.  There are many editors in the Pi OS, including nano, vi and my favorite, emacs.  Nano is probably the easiest to start with.
 
-To change the IP address takes a couple of steps.  The first is to find out what IP address  your computer network uses.   To do this, check your home computer. On Windows, at the command prompt type:
+Changing the IP address takes a couple of steps.  The first is to find out what IP address  your computer network uses.   To do this, check your home computer. On Windows, at the command prompt type:
 ipconfig
 
 On a Mac or Linux system type: 

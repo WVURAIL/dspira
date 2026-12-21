@@ -70,7 +70,7 @@ Student activity: [Introduction to the Milky Way: What can we see? Student works
 
 ## 5. Introduction to the Milky Way: What can't we see?
 
-There is a lot that we can't see.  This activity looks at motion as "the thing we can't see" (without understanding the [Doppler effect](#video-h4OnBYrbCjY))
+There is a lot that we can't see.  This activity looks at motion as "the thing we can't see" (without understanding the [Doppler effect](#video-h4OnBYrbCjY)).
 
 <figure class="lesson-video" id="video-h4OnBYrbCjY">
 {% include youtube.html title="The Doppler Effect: what does motion do to waves?" url="https://www.youtube.com/watch?v=h4OnBYrbCjY" video="h4OnBYrbCjY" %}

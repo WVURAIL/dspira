@@ -20,7 +20,7 @@ preparation: "Choose an image and check computer boot support. Back up the selec
 
 2. Download the file [ubuntu_radio_astro08_2022_2.zip](https://drive.google.com/file/d/1qAk6Z-XyFaoyRFH1mHWrmuKy9UBirV1s/view?usp=sharing) on Windows 10 or 11, or on Ubuntu 22.04 or later. This file will create a self-contained persistent Ubuntu 22.04 computer environment.
 
-3. If you wish to create a self-contained persistent Ubuntu 24.04 computer environment, then download the file [ubuntu_radio_astro2025.zip](https://drive.google.com/file/d/1MsnEYCMAFJ5n6evtsGp7XBciwVclxbvA/view?usp=sharing)
+3. If you wish to create a self-contained persistent Ubuntu 24.04 computer environment, then download the file [ubuntu_radio_astro2025.zip](https://drive.google.com/file/d/1MsnEYCMAFJ5n6evtsGp7XBciwVclxbvA/view?usp=sharing).
 
 4. Unzip this file in a folder of your choice.
 

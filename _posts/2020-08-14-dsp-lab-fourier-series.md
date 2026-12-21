@@ -157,7 +157,7 @@ $$
 
 For periodic x(t) with a Fourier series, this integral extracts the expansion's sine and cosine components.  
 
-In more detail: For the complex representation of a Fourier series of a periodic function $$x(t)$$ :
+In more detail: For the complex representation of a Fourier series of a periodic function $$x(t)$$:
 
 $$
 x(t) = \sum_{-\infty}^{\infty} c_n e^{jn\omega t}
@@ -185,7 +185,7 @@ First use a ``signal source`` block to make a square wave and feed the signal in
 
 **The Frequency Sink takes the Fourier transform of the incoming signal and plots the result.**
 
-Add another ``QT Frequency Sink`` with one input per sinusoid in the Fourier series. Feed each sinusoid into its own input 
+Add another ``QT Frequency Sink`` with one input per sinusoid in the Fourier series. Feed each sinusoid into its own input.
 
 The output looks like this:
 
@@ -218,7 +218,7 @@ Let us explore Fourier transforms through their properties. Refer to this [Table
 2. Fourier transform of the sinusoid delayed by one sample
 3. The output of the Fourier transform of a constant source of the value 1 is a Dirac delta function. Find the FT of the Dirac delta function and the Dirac delta function time delayed.
 4. Fourier transform of $$ e^{j\omega_o t} $$
-5. Demonstrate convolution with a square wave. *Hint: Choose ``reverse`` in the ``Forward/Reverse`` option to perform an inverse Fourier transform. Hint: The output should be a triangle wave*
+5. Demonstrate convolution with a square wave. *Hint: Choose ``reverse`` in the ``Forward/Reverse`` option to perform an inverse Fourier transform. Hint: The output should be a triangle wave.*
 6. Fourier transform  a square pulse of different widths (i.e. tau *refer lab 1.3.1*)
 
 Try to implement other properties from the table as well.
