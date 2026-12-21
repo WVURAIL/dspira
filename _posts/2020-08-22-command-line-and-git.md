@@ -6,6 +6,7 @@ summary:  The handful of Linux commands and git steps the rest of these lessons 
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Software Setup']
 order: 3
+keywords: ["Linux", "Ubuntu", "terminal", "cheat sheet"]
 permalink: /CommandLine_and_Git/
 meta_description: "Learn the Linux terminal commands and Git steps used in DSPIRA lessons. Navigate files, update software, and manage local changes."
 equipment: "A computer with a terminal and Git for the commands. No telescope or radio receiver is needed."

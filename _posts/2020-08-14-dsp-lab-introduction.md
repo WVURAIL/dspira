@@ -7,6 +7,7 @@ usemathjax: true
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Digital Signal Processing']
 order: 3
+keywords: ["Python", "flowgraph", "sampling", "sine wave", "sound"]
 permalink: /dsplab-intro/
 meta_description: "Get started with GNU Radio flowgraphs. Build signal generators and explore sampling, sound, histograms, and Python in this DSPIRA lab."
 equipment: "A computer with GNU Radio and audio output. The GQRX radio section additionally requires a receiver, antenna, and drivers."

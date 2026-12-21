@@ -7,6 +7,7 @@ summary: Use I/Q signals, Fourier transforms, and window functions to build a ra
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Digital Signal Processing']
 order: 7
+keywords: ["Airspy", "FFT", "polyphase", "window", "Python"]
 permalink: /dsplab-fourier2/
 meta_title: "Fourier Analysis for Radio Astronomy"
 meta_description: "Apply Fourier analysis to radio astronomy. Explore I/Q signals, FFTs, window functions, and filter banks while building a spectrometer."
