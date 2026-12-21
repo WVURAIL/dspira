@@ -15,7 +15,9 @@
 # names that were hard to tell apart on the index (Telescope Hardware Setup,
 # Telescope Software Setup, Horn Operation, Telescope Operation). The old slugs
 # redirect; see categories/.
+# `group: telescope` puts a module in the numbered list on the home page.
 - category: Horn Construction
+  group: telescope
   equipment: "Parts list, hand tools, and a suitable workspace."
   preparation: "Review the complete parts overview before cutting or assembling."
   next_module: Receiver Electronics
@@ -26,6 +28,7 @@
   alt: A finished horn telescope on its wooden stand in a field.
 
 - category: Receiver Electronics
+  group: telescope
   equipment: "An amplifier, SDR receiver, cables, and a compatible computer as required by the selected guide."
   preparation: "Choose components before assembly. Soldering tasks require appropriate supervision."
   next_module: Software Setup
@@ -34,6 +37,7 @@
   alt: A soldering station set up for assembling the low-noise amplifier.
 
 - category: Software Setup
+  group: telescope
   equipment: "A computer with installation permissions; receiver hardware is needed for acquisition tests."
   preparation: "Check the software compatibility guide before changing your computer."
   next_module: Observing
@@ -42,6 +46,7 @@
   alt: A GNU Radio flowgraph for the DSPIRA spectrometer.
 
 - category: Observing
+  group: telescope
   equipment: "A working telescope and receiver for measurements; a computer for data analysis."
   preparation: "Complete receiver setup. Follow the calibration procedure before recording calibrated observations."
   next_module: Astronomy
