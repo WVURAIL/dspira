@@ -6,7 +6,7 @@ title: "Measuring the Earth's Speed around the Sun"
 summary:  This is a multi-activity lesson leading towards measuring the Speed of the Earth around the Sun
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Astronomy']
-order: 5
+order: 4
 meta_description: "Measure the speed of Earth around the Sun with radio telescope data. Use classroom models, Doppler shifts, and guided student activities."
 equipment: "Student worksheets, Stellarium, and the linked class spreadsheet. Supplied telescope data support the analysis without a telescope."
 no_telescope: "Compare a model of Earth’s motion with the supplied observations in a spreadsheet."
@@ -22,7 +22,7 @@ There are (up to) 6 activities to get to using the Horn Telescope
    1. How Fast Are We Moving?
    2. Modeling Earth's Motion Around the Sun
    3. Earth's Motion With Respect to Galactic Center
-   4. A teacher created Doppler Effect Lesson -(Currently, no DSPIRA Activity here)
+   4. Introduction to the Doppler Effect
    5. Analyzing DSPIRA Radio Horn Data
    6. Comparing Model to Data
    7. Getting your own data with your Radio Horn
@@ -63,7 +63,8 @@ Video [Stellarium Web vs Download version](#video-uWdVQG93MO4)
 </figure>
 
 ## 4. Introduction to Doppler Effect   
-There is not a DSPIRA generated activity for Doppler.  The next activity uses the Doppler equation provided in its instructions. Introduce the equation in a lecture first.  
+[The Doppler Effect student worksheet (view PDF)]({{ site.baseurl }}/assets/worksheets/electromagnetic-spectrum/doppler-effect.pdf) uses radio telescope data collected by DSPIRA teachers.
+The next activity uses the Doppler equation provided in its instructions. Introduce the equation in a lecture first.  
 This three-minute video introduces the Doppler shift. Its final minute explains how astronomers use the effect to detect motion. 
 [Popular Youtube Doppler Shift Video](#video-h4OnBYrbCjY)
 
@@ -91,7 +92,7 @@ Open the [Comparing the Earth Orbit Model to the actual Data Analysis student wo
 Students working independently will find slightly different differences between their model velocities and the measured data.
 Collect the class results and discuss them together.  Teachers can copy this spreadsheet and share it with students. Students can then enter their data together.  Their data on the spreadsheet has typically yielded a nice histogram.  Students and teachers can quickly compare individual results with the rest of the class.  There is an example worksheet (lower tabs) to look at once the spreadsheet is open.
 
-Click here [Class Data Spreadsheet](https://docs.google.com/spreadsheets/d/1mQxOA6Tcwsas5Y0UEpoiRx85zhIqMMff7jumb62Mfno/edit?usp=sharing) 
+[Class data spreadsheet (download Excel)]({{ site.baseurl }}/assets/worksheets/earth-orbit/class-data.xlsx){: download=""}, or [copy the Google Sheets version](https://docs.google.com/spreadsheets/d/1mQxOA6Tcwsas5Y0UEpoiRx85zhIqMMff7jumb62Mfno/edit?usp=sharing).
 
 ## 7. Students Gathering Data 
 

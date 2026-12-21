@@ -19,6 +19,6 @@ Options:
 
 + [DSPIRA LNA]({{ site.baseurl }}/DetailedLNAInstructions) - designed by Professor Kevin Bandura at WVU to operate in urban environments. The total cost to build this LNA circuit is approximately $60. Details on ordering the parts and instructions on how to solder the circuit can be found [the amplifier construction guide]({{ site.baseurl }}/DetailedLNAInstructions). The gerbers files for fabricating this circuit on your own can be found [the amplifier hardware repository](https://github.com/WVURAIL/dspira-hardware).
 
-+ [Nooelec SAWbird+ H1 - Premium SAW Filter & Cascaded Ultra-Low Noise Amplifier (LNA) Module for Hydrogen Line (21cm) Applications ($45)](https://www.nooelec.com/store/sdr/sdr-addons/sawbird-h1.html)
++ [Nooelec SAWbird+ H1 - Premium SAW Filter & Cascaded Ultra-Low Noise Amplifier (LNA) Module for Hydrogen Line (21cm) Applications ($49.95 in December 2026)](https://www.nooelec.com/store/sdr/sdr-addons/sawbird-h1.html)
 
-+ [Low Noise Amplifier Filtered Hydrogen Line 1420 MHz LNA *32 dB* Gain LNA with Bias Tee ($54)](https://gpio.com/products/hydrogen-line-lna-with-bias-tee)
++ [Low Noise Amplifier Filtered Hydrogen Line 1420 MHz LNA *32 dB* Gain LNA with Bias Tee ($90 in December 2026)](https://gpio.com/products/hydrogen-line-lna-with-bias-tee)

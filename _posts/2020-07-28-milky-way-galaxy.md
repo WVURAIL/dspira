@@ -6,7 +6,7 @@ title: "The Milky Way Galaxy"
 summary:  The Radio Horn works best with the Milky Way, so let's learn about it
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Astronomy']
-order: 1
+order: 5
 meta_description: "Explore the Milky Way with classroom models and student activities. Learn how a horn radio telescope detects hydrogen in our galaxy."
 equipment: "Student worksheets, model diagrams, a spreadsheet, and Stellarium. A telescope is needed only for the final observing activity."
 no_telescope: "Use Stellarium to find the Galactic center. Save the final observing activity for a telescope session."
@@ -83,7 +83,7 @@ This paper model helps students determine stars' relative radial speeds at diffe
 
 Click here for all 3 Student documents
 -----> [Modeling the Motion of the Milky Way student worksheet (view PDF)]({{ site.baseurl }}/assets/worksheets/milky-way/modeling-motion.pdf)
------> [Spreadsheet](https://docs.google.com/spreadsheets/d/1gwL3GSYX-_zK7E2O1va8yNV41vwuRpVm2QRopB4B5TM/edit?usp=sharing)
+-----> [Spreadsheet (download Excel)]({{ site.baseurl }}/assets/worksheets/milky-way/rotation-model-data.xlsx){: download=""}, or [copy the Google Sheets version](https://docs.google.com/spreadsheets/d/1gwL3GSYX-_zK7E2O1va8yNV41vwuRpVm2QRopB4B5TM/edit?usp=sharing)
 -----> [Model Diagram (view PDF)]({{ site.baseurl }}/assets/worksheets/milky-way/model-diagram.pdf)
 
 Here are 3 helpful video companions 

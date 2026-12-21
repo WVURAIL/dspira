@@ -40,7 +40,7 @@ Keep construction packets, slide decks, worksheets, and teacher planning sheets 
 | Folder | Contents |
 | --- | --- |
 | [simple-spectrometer](worksheets/simple-spectrometer/) | Five paired PDF and Word worksheets |
-| [fourier-series](worksheets/fourier-series/) | Paired PDF and Word Fourier activity |
+| [fourier-series](worksheets/fourier-series/) | Paired PDF and Word Fourier activity with graphs, masks and pulse sounds |
 | [electromagnetic-spectrum](worksheets/electromagnetic-spectrum/) | Paired PDF and Word activity and answer key; original JPEGs retained |
 | [velocity-curve](worksheets/velocity-curve/) | Observation sheets, introductory exercises, and companion answers |
 
@@ -104,7 +104,7 @@ Photo and diagram bytes remain unchanged when files move.
 
 - [dspira-software](https://github.com/WVURAIL/dspira-software): telescope applications, GNU Radio flowgraphs, and reusable observation-processing scripts.
 - [dspira-hardware](https://github.com/WVURAIL/dspira-hardware/tree/main/assembly): amplifier parts guides and component locations.
-- [LightWork](https://wvurail.org/lightwork/): technical memos.
+- [LightWork](https://rail.wvu.edu/lightwork/): technical memos.
 
 Link to those resources instead of committing another copy here.
 Keep original author credits, licenses, and editable files with their material.

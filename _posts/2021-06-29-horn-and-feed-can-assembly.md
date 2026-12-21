@@ -16,6 +16,7 @@ preparation: "Choose your horn design before gathering parts. Review the solderi
 
 The horn guides radio waves toward the copper probe inside the can.
 Follow these steps for the standard 2021 design.
+The 2021 drawings do not give a board thickness. The [2017 horn instructions (view PDF)]({{ '/assets/history/horn-assembly-2017.pdf' | relative_url }}) used ¾-inch foil-faced insulation board.
 The [can and antenna page]({{ '/assemblingcan' | relative_url }}) adds detailed soldering instructions and videos.
 
 On this page: [Materials](#horn-and-can-materials), [panel dimensions](#horn-and-can-cut-the-horn-panels),

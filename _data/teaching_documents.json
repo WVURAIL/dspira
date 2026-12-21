@@ -137,6 +137,12 @@
         "format": "Word"
       },
       {
+        "title": "Fourier transform activity graphs and masks",
+        "pdf": "/assets/worksheets/fourier-series/signal-graphs-and-masks.pdf",
+        "editable": "/assets/worksheets/fourier-series/signal-graphs-and-masks.docx",
+        "format": "Word"
+      },
+      {
         "title": "Making waves with Fourier series teacher notes",
         "pdf": "/assets/lessons/fourier-series/teacher-notes.pdf",
         "editable": "/assets/lessons/fourier-series/teacher-notes.docx",
@@ -589,7 +595,7 @@
     "title": "Radio astronomy slides",
     "documents": [
       {
-        "title": "Imaging and deconvolution \u2014 David J. Wilner, 2014",
+        "title": "Imaging and deconvolution — David J. Wilner, 2014",
         "pdf": "/assets/lessons/lectures/radio-astronomy/imaging-and-deconvolution-wilner-2014.pdf",
         "editable": "/assets/lessons/lectures/radio-astronomy/imaging-and-deconvolution-wilner-2014.pptx",
         "format": "PowerPoint"
