@@ -111,8 +111,8 @@ When writing or regenerating a table of contents, make its anchors **lowercase**
 
 Findings are split three ways:
 
-- **Broken**: confirmed dead, worth fixing.
-- **Needs a human**: could not be settled automatically. Google Drive, Google Docs, YouTube, and Mediasite may return "200 OK" for deleted or private content. Other sites reject automated requests.
+- **Broken**: confirmed dead, worth fixing. This includes deleted YouTube videos and playlists, which are looked up by ID.
+- **Needs a human**: could not be settled automatically. Google Drive, Google Docs, and Mediasite may return "200 OK" for deleted or private content. Other sites reject automated requests.
   These are listed separately.
 - **OK**: responded normally.
 

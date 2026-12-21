@@ -62,7 +62,7 @@ For the full DSPIRA telescope-building experience, consider learning the more ca
 Video: [Stellarium web or download version](#video-uWdVQG93MO4)
 
 <figure class="lesson-video" id="video-uWdVQG93MO4">
-{% include youtube.html title="Stellarium web version and download version (20.2)" url="https://www.youtube.com/watch?v=uWdVQG93MO4&amp;list=PLxSg3s3C3JCFns9MFgZ-1VWBV4Y346afq&amp;index=5&amp;t=0s" video="uWdVQG93MO4" %}
+{% include youtube.html title="Stellarium web version and download version (20.2)" url="https://www.youtube.com/watch?v=uWdVQG93MO4" video="uWdVQG93MO4" %}
 </figure>
 
 <div id="4-introduction-to-doppler-effect"></div>

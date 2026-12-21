@@ -8,9 +8,9 @@
 # change here, so this job checks them once a week with network access.
 #
 # It fails only on `broken` (links confirmed dead). The `needs a human` bucket
-# is reported and ignored: Google Drive, Docs, YouTube and Mediasite answer
-# 200 OK for deleted or private items, so failing on those would give constant
-# false alarms.
+# is reported and ignored: Google Drive, Docs and Mediasite answer 200 OK for
+# deleted or private items, so failing on those would give constant false
+# alarms. YouTube videos and playlists are looked up by name instead.
 name: External links
 
 on:
