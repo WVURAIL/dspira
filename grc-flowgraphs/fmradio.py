@@ -93,8 +93,8 @@ class fmradio(gr.top_block, Qt.QWidget):
         self._channel_slider_win = RangeWidget(self._channel_slider_range, self.set_channel_slider, 'Fine tuning', "slider", float)
         self.top_layout.addWidget(self._channel_slider_win)
         self.rational_resampler_xxx_0 = filter.rational_resampler_ccc(
-                interpolation=12,
-                decimation=5,
+                interpolation=24,
+                decimation=25,
                 taps=[],
                 fractional_bw=0,
         )
@@ -173,14 +173,14 @@ class fmradio(gr.top_block, Qt.QWidget):
         self.osmosdr_source_0.set_antenna('', 0)
         self.osmosdr_source_0.set_bandwidth(0, 0)
 
-        self.low_pass_filter_0 = filter.fir_filter_ccf(12, firdes.low_pass(
-        	1, samp_rate, 75e3, 25e3, window.WIN_HAMMING, 6.76))
+        self.low_pass_filter_0 = filter.fir_filter_ccf(10, firdes.low_pass(
+        	1, samp_rate, 100e3, 20e3, window.WIN_HAMMING, 6.76))
         self.blocks_multiply_xx_0 = blocks.multiply_vcc(1)
         self.blocks_multiply_const_vxx_0 = blocks.multiply_const_vff((volume_slider, ))
         self.audio_sink_0 = audio.sink(48000, '', True)
         self.analog_wfm_rcv_0 = analog.wfm_rcv(
-        	quad_rate=480,
-        	audio_decimation=10,
+        	quad_rate=240e3,
+        	audio_decimation=5,
         )
         self.analog_sig_source_x_0 = analog.sig_source_c(samp_rate, analog.GR_COS_WAVE, center_freq-channel_slider, 1, 0)
 
@@ -226,7 +226,7 @@ class fmradio(gr.top_block, Qt.QWidget):
         self.samp_rate = samp_rate
         self.qtgui_sink_x_0.set_frequency_range(self.center_freq, self.samp_rate)
         self.osmosdr_source_0.set_sample_rate(self.samp_rate)
-        self.low_pass_filter_0.set_taps(firdes.low_pass(1, self.samp_rate, 75e3, 25e3, window.WIN_HAMMING, 6.76))
+        self.low_pass_filter_0.set_taps(firdes.low_pass(1, self.samp_rate, 100e3, 20e3, window.WIN_HAMMING, 6.76))
         self.analog_sig_source_x_0.set_sampling_freq(self.samp_rate)
 
     def get_channel_width(self):
