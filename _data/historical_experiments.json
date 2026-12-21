@@ -1223,7 +1223,8 @@
           "history_url": "https://github.com/WVURAIL/gr-transient/blob/9879947ffeadffdeec73af11062d717155187558/jupyter/Pulsar%20SImulator_10MHz_PSRB0329%2B54_DMed.ipynb"
         }
       ],
-      "download_path": "/assets/history/radio-experiments/transients/early-pulsar-simulation-and-peak-search-notebook.ipynb"
+      "download_path": "/assets/history/radio-experiments/transients/early-pulsar-simulation-and-peak-search-notebook.ipynb",
+      "python3_copy_path": "/assets/history/python3-copies/early-pulsar-simulation-and-peak-search-notebook-python3.ipynb"
     },
     {
       "id": "earlier-pulse-simulation-samples",
