@@ -7,6 +7,7 @@ summary:  An overview of horn construction is described, with appropriate links
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Horn Construction']
 order: 2
+keywords: ["cost", "price", "parts", "Airspy", "amplifier", "receiver", "antenna", "stand"]
 meta_description: "Find plans and resources for building a DSPIRA horn telescope. Follow links to the antenna, amplifier, receiver, and computer setup guides."
 equipment: "The parts lists and drawings for the horn, can, and stand. Assembly requires the listed materials and tools."
 preparation: "Review dimensions, assembly steps, and current parts availability before purchasing or cutting materials."

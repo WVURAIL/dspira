@@ -8,7 +8,7 @@ tags: ['School-Teachers', 'Students', 'Hobbyists']
 categories: ['Astronomy']
 order: 3
 meta_description: "Calculate how fast Earth and the Sun move through space. Use a classroom activity to compare rotation, orbital motion, and galactic motion."
-keywords: ["orbital speed", "no telescope", "beginner", "classroom"]
+keywords: ["orbital speed", "no telescope", "beginner", "classroom", "middle school", "high school", "Chromebook", "worksheet", "Sun", "Earth rotation"]
 equipment: "Internet access, a calculator, and the selected worksheet. No telescope is needed."
 no_telescope: "Choose a worksheet and use a calculator to estimate Earth’s orbital speed."
 preparation: "Choose the basic, advanced, or physics version. Read the teacher notes and check the mathematics required by your selection."

@@ -7,6 +7,7 @@ summary: Recover the older combined package for an existing GNU Radio 3.8 enviro
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Software Setup']
 order: 8
+keywords: ["gr-radio_astro"]
 meta_description: "Recover a historical DSPIRA setup on Ubuntu 20.04 with GNU Radio 3.8. Use the preserved gr38 release for an existing telescope environment."
 optional: true
 equipment: "An Ubuntu 20.04 computer with GNU Radio 3.8 and the listed build dependencies."

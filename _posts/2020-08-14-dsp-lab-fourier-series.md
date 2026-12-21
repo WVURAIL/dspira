@@ -7,6 +7,7 @@ summary: Build signals from sine waves and explore their Fourier transforms.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Digital Signal Processing']
 order: 5
+keywords: ["FFT", "sine wave", "square wave"]
 permalink: /dsplab-fourier1/
 meta_description: "Explore Fourier series and transforms in GNU Radio. Build periodic waveforms and use transform pairs to connect time and frequency views."
 equipment: "A computer with GNU Radio for the waveform and transform exercises. No radio receiver is needed."

@@ -7,6 +7,7 @@ summary:  Description of the calibrated-spectrometer.grc program features
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Observing']
 order: 4
+keywords: ["flowgraph", "Airspy", "GNU Radio"]
 meta_description: "Explore the controls and displays in the DSPIRA horn spectrometer. Learn what the spectrum, calibration, and data recording settings do."
 equipment: "A browser for this controls reference. Following along requires the spectrometer application and a configured telescope receiver."
 preparation: "Complete software and receiver setup before using the controls. Read the separate calibration procedure before calibrating."

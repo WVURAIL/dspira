@@ -7,6 +7,7 @@ summary: Design digital filters and compare their effects on signals and noise.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Digital Signal Processing']
 order: 6
+keywords: ["low pass", "high pass", "band pass", "FIR"]
 permalink: /dsplab-filters/
 meta_description: "Build digital filters in GNU Radio. Explore moving averages, FIR and IIR filters, audio equalizers, and a guitar tuner in this DSPIRA lab."
 equipment: "GNU Radio and computer audio input and output. Applying filters to FM radio also requires the previous receiver setup."

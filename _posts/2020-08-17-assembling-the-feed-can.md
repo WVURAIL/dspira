@@ -6,6 +6,7 @@ summary: Prepare the metal can, solder the copper probe, and install the feedthr
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Horn Construction']
 order: 4
+keywords: ["solder", "SMA", "probe", "antenna"]
 permalink: "/assemblingcan"
 meta_description: "Build the can and feedthrough antenna for a DSPIRA horn telescope. Follow measured assembly steps and videos for cutting, drilling, and soldering."
 equipment: "A metal can, copper probe, SMA connector, soldering tools, drill, and the other listed assembly supplies."

@@ -7,6 +7,7 @@ summary:  Details for setting up Raspberry Pi for Radio Astronomy
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Software Setup']
 order: 10
+keywords: ["Ubuntu", "Linux"]
 meta_description: "Set up a Raspberry Pi for DSPIRA radio astronomy. Find supported devices, Ubuntu installation steps, remote access tips, and software links."
 optional: true
 equipment: "A Raspberry Pi, power supply, microSD card, and computer with a card reader. Desktop use also needs display and input devices."

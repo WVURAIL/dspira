@@ -7,6 +7,7 @@ summary:  The Radio Horn works best with the Milky Way, so let's learn about it
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Astronomy']
 order: 5
+keywords: ["high school", "galaxy rotation", "Stellarium", "spreadsheet", "Doppler effect"]
 meta_description: "Explore the Milky Way with classroom models and student activities. Learn how a horn radio telescope detects hydrogen in our galaxy."
 equipment: "Student worksheets, model diagrams, a spreadsheet, and Stellarium. A telescope is needed only for the final observing activity."
 no_telescope: "Use Stellarium to find the Galactic center. Save the final observing activity for a telescope session."

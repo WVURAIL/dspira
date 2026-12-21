@@ -7,6 +7,7 @@ summary:  Instructions on how to use the calibrated-spectrometer.grc program in 
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Observing']
 order: 5
+keywords: ["record data", "CSV", "spreadsheet", "drift scan", "flowgraph"]
 meta_description: "Run the DSPIRA spectrometer in GNU Radio. Follow the startup steps, choose the receiver settings, and begin viewing radio telescope data."
 equipment: "An assembled telescope, powered amplifier, configured receiver, and computer with the spectrometer application. Provide a writable data folder."
 preparation: "Complete telescope and software setup. Check receiver settings, output paths, and computer power settings before starting an observation."

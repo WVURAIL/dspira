@@ -7,6 +7,7 @@ summary:  A WVU undergraduate tested the DSPIRA design against published values 
 tags: ['School-Teachers', 'Students', 'Hobbyists']
 categories: ['Community Labs']
 order: 2
+keywords: ["undergraduate research", "poster"]
 meta_description: "Read about a WVU student project that tested the DSPIRA horn telescope against published measurements to assess its use outside the classroom."
 equipment: "A browser for the research report and video. Repeating the analysis requires calibrated observations and the comparison references."
 preparation: "Read this as an optional project example. Review calibration and hydrogen measurements before adapting the analysis."

@@ -8,7 +8,7 @@ tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Astronomy']
 order: 2
 meta_description: "Learn how celestial coordinates describe the sky. Use student activities, teacher notes, and short videos from the DSPIRA astronomy program."
-keywords: ["coordinates", "celestial sphere"]
+keywords: ["coordinates", "celestial sphere", "middle school", "high school", "altitude", "azimuth", "right ascension", "declination", "galactic longitude"]
 equipment: "The student worksheet and a computer for the supporting videos. No telescope is needed."
 no_telescope: "Use the student worksheet to compare two ways of describing a star’s position."
 preparation: "Read the teacher notes before introducing celestial coordinates. Select the video clips that support your worksheet discussion."

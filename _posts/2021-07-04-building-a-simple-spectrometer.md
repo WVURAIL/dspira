@@ -7,6 +7,7 @@ summary:  Introductory GNU Radio lessons are presented along with steps for buil
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Software Setup']
 order: 9
+keywords: ["flowgraph", "FFT", "GNU Radio"]
 meta_description: "Build a simple radio astronomy spectrometer in GNU Radio. Follow introductory lessons and connect the processing blocks into a flowgraph."
 equipment: "GNU Radio and the linked lesson PDFs. The waveform exercises need no receiver; live telescope input requires an SDR."
 no_telescope: "Use the first two GNU Radio worksheets to build and combine simulated waveforms."

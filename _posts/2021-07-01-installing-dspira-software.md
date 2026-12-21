@@ -7,6 +7,7 @@ permalink: /install-software/
 tags: ['School-Teachers', 'Students', 'Hobbyists']
 categories: ['Software Setup']
 order: 7
+keywords: ["GNU Radio", "Python", "blocks", "update"]
 meta_description: "Install DSPIRA telescope applications and processing blocks together. Follow the Ubuntu setup, checks, and update steps for GNU Radio 3.10."
 equipment: "An Ubuntu computer with internet access, installation permissions, and a receiver for live observations."
 preparation: "Review software compatibility and identify your receiver. Preserve existing settings and customized flowgraphs before updating."

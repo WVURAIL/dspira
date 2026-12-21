@@ -7,6 +7,7 @@ summary:  Links to building other horn designs
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Horn Construction']
 order: 6
+keywords: ["mini horn", "baby horn", "cone horn"]
 meta_description: "Explore alternative radio horn telescope designs. Find construction guides for a smaller DSPIRA horn, telescope bases, and cylindrical horns."
 optional: true
 equipment: "The selected design guide and its parts list. Materials and tools depend on which horn you build."

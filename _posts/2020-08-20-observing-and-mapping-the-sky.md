@@ -7,6 +7,7 @@ summary:  Reduce the data your telescope produces - a drift map of the sky, and 
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Observing']
 order: 7
+keywords: ["drift scan", "Python", "Jupyter", "notebook", "spreadsheet", "21 cm hydrogen line", "Doppler", "map"]
 permalink: /Observations/
 meta_description: "Reduce data from a horn radio telescope. Follow DSPIRA examples to map the radio sky and measure the rotation curve of the Milky Way."
 equipment: "Recorded telescope spectra and Python with Jupyter, NumPy, plotting tools, and h5py for the analysis examples."
