@@ -51,4 +51,17 @@ They are short clips from the second lecture given to the DSPIRA teachers in Jul
 {% include youtube.html title="Astronomy lecture 2.5: Misconceptions explained" url="https://www.youtube.com/watch?v=nfonuosoHUk" video="nfonuosoHUk" %}
 </figure>
 
+## Sky motion and latitude
 
+The next two clips come from the third astronomy lecture.
+The first shows how your latitude changes the paths of the stars.
+
+<figure class="lesson-video" id="video-i84pT1wV_cs">
+{% include youtube.html title="Astronomy lecture 3.1: Apparent celestial motions and latitude" url="https://www.youtube.com/watch?v=i84pT1wV_cs" video="i84pT1wV_cs" %}
+</figure>
+
+## The zodiac and the ecliptic
+
+<figure class="lesson-video" id="video-ayE57tFbUMM">
+{% include youtube.html title="Astronomy lecture 3.2: The zodiac and the ecliptic" url="https://www.youtube.com/watch?v=ayE57tFbUMM" video="ayE57tFbUMM" %}
+</figure>

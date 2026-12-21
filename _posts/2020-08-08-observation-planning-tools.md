@@ -33,6 +33,14 @@ This introductory activity asks students to research the full electromagnetic sp
 
 Student activity: [Intro to the EM spectrum (view PDF)]({{ site.baseurl }}/assets/worksheets/electromagnetic-spectrum/radiation-introduction.pdf)
 
+### Introductory video on the spectrum and radio astronomy
+
+John Clark explains the electromagnetic spectrum and why radio telescopes can observe the Milky Way in daylight.
+
+<figure class="lesson-video" id="video-YhjONvSEFl0">
+{% include youtube.html title="The electromagnetic spectrum and radio astronomy, with Dr. John Clark" url="https://www.youtube.com/watch?v=YhjONvSEFl0" video="YhjONvSEFl0" %}
+</figure>
+
 ### Introductory video on the importance of spectroscopy {#intro-video-to-the-importance-of-spectroscopy}
 _The main point starts at 7:13 in the video._
 
@@ -79,6 +87,7 @@ They are short clips from the second lecture given to the DSPIRA teachers in Jul
 {% include youtube.html title="Astronomy lecture 2.5: Misconceptions explained" url="https://www.youtube.com/watch?v=nfonuosoHUk" video="nfonuosoHUk" %}
 </figure>
 
+Two more clips, on latitude and the zodiac, are in [Understanding celestial coordinates]({{ site.baseurl }}/A2UnderstandingCeleCoords#sky-motion-and-latitude).
 
 ## 4. Observing celestial coordinates using Stellarium
 
@@ -101,6 +110,12 @@ MIT students created this [**Introduction video to radio astronomy**](#video--Ur
 
 <figure class="lesson-video" id="video--UrzmAa62ho">
 {% include youtube.html title="Mapping the galaxy with radio astronomy" url="https://www.youtube.com/watch?v=-UrzmAa62ho" video="-UrzmAa62ho" %}
+</figure>
+
+This short clip explains how small radio telescopes detect hydrogen in the Milky Way, and how to read a spectrum.
+
+<figure class="lesson-video" id="video-jeoaM_rI9w0">
+{% include youtube.html title="Astronomy lecture 1.1: Introduction to radio astronomy and hydrogen spectra" url="https://www.youtube.com/watch?v=jeoaM_rI9w0" video="jeoaM_rI9w0" %}
 </figure>
 
 Visit this website to learn about neutral hydrogen and the 21 cm radio waves it emits.  [**Essentials of Radio Astronomy**](https://physicsopenlab.org/2020/09/08/milky-way-structure-detected-with-the-21-cm-neutral-hydrogen-emission/)
