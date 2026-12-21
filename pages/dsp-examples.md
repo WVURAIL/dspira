@@ -25,7 +25,7 @@ See the [software compatibility report](https://github.com/WVURAIL/dspira-softwa
 - [Moving average demonstration (download GRC)](https://raw.githubusercontent.com/WVURAIL/dspira-software/main/examples/filters/moving-average-block.grc){: download="" data-download=""}
 - [Moving average comparison (download GRC)](https://raw.githubusercontent.com/WVURAIL/dspira-software/main/examples/filters/moving-average-comparison.grc){: download="" data-download=""}
 
-## Fourier Analysis
+## Fourier analysis
 
 - [Convolution (download GRC)](https://raw.githubusercontent.com/WVURAIL/dspira-software/main/examples/fourier-analysis/convolution.grc){: download="" data-download=""}
 - [Fourier series (download GRC)](https://raw.githubusercontent.com/WVURAIL/dspira-software/main/examples/fourier-analysis/fourier-series.grc){: download="" data-download=""}
@@ -51,7 +51,7 @@ See the [software compatibility report](https://github.com/WVURAIL/dspira-softwa
 - [Sampling (download GRC)](https://raw.githubusercontent.com/WVURAIL/dspira-software/main/examples/sampling/sampling.grc){: download="" data-download=""}
 - [Sampling demonstration (download GRC)](https://raw.githubusercontent.com/WVURAIL/dspira-software/main/examples/sampling/sampling-demo.grc){: download="" data-download=""}
 
-## Signal Basics
+## Signal basics
 
 - [Signal controls (download GRC)](https://raw.githubusercontent.com/WVURAIL/dspira-software/main/examples/signal-basics/signal-controls.grc){: download="" data-download=""}
 - [Custom noise generator (download GRC)](https://raw.githubusercontent.com/WVURAIL/dspira-software/main/examples/signal-basics/noise-generator.grc){: download="" data-download=""}

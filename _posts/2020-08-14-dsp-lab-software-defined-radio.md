@@ -2,10 +2,10 @@
 layout: post
 usemathjax: true
 date:   2020-08-14
-title: "Digital Signal Processing using GNU Radio - Software Defined Radio"
+title: "Digital signal processing using GNU Radio: Software-defined radio"
 summary: Connect a radio receiver and investigate amplitude modulation, frequency modulation, and FM reception.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Digital Signal Processing']
+categories: ['Digital signal processing']
 order: 4
 keywords: ["RTL-SDR", "Airspy", "AM", "FM radio", "modulation", "filter"]
 permalink: /dsplab-sdr/
@@ -14,50 +14,54 @@ equipment: "GNU Radio, GQRX, an SDR receiver with its driver, an antenna, and co
 preparation: "Complete the introductory lab first. Confirm receiver access in GQRX before building the FM radio flowgraph."
 ---
 
-## 2. Software Defined Radio - Hardware
+<div id="2-software-defined-radio---hardware"></div>
+
+## 2. Software-defined radio: Hardware
 
 In [Lab 1]({{ site.baseurl }}/dsplab-intro/) we learned how to work around GNU Radio Companion (GRC) and simulate signals and instruments. We shall now step into the real world with real signals. 
 
 <!-- TOC -->
 
-- [2. Software Defined Radio - Hardware](#2-software-defined-radio---hardware)
+- [2. Software-defined radio: Hardware](#2-software-defined-radio-hardware)
     - [2.1. Introduction](#21-introduction)
-    - [2.2 Frequency Correction of the SDR Dongle](#22-frequency-correction-of-the-sdr-dongle)
+    - [2.2. Frequency correction of the SDR dongle](#22-frequency-correction-of-the-sdr-dongle)
     - [2.3. GNU Radio FM](#23-gnu-radio-fm)
-        - [2.3.1  Signal Modulation](#231--signal-modulation)
-            - [2.3.1.1 Amplitude Modulation](#2311-amplitude-modulation)
-            - [2.3.1.2 Frequency Modulation](#2312-frequency-modulation)
-        - [2.3.2 Let's Make our FM Radio](#232-lets-make-our-fm-radio)
+        - [2.3.1. Signal modulation](#231-signal-modulation)
+            - [2.3.1.1. Amplitude modulation](#2311-amplitude-modulation)
+            - [2.3.1.2. Frequency modulation](#2312-frequency-modulation)
+        - [2.3.2. Let's make our FM radio](#232-lets-make-our-fm-radio)
     - [2.4. Fun SDR/GNU Radio things](#24-fun-sdrgnu-radio-things)
 
 <!-- /TOC -->
 
 ## 2.1. Introduction
 
-A "simplified" diagram of the device which we shall be using is shown below:
+A simplified diagram of the device is shown below:
 
 ![AIRSPY]({{ site.baseurl }}/images/software-defined-radio/airspy-receiver.png)
 
-Simplifying this further for a general SDR hardware including the energy conversions:
+Simplified further for general SDR hardware, with the energy conversions:
 
-(EM Waves)))) >-(Antenna)-->(Amplifier)--->(Local Oscillators + Filters)-->(Analog to Digital Convertor)-->(networking control: usually USB)--->[Computer]
+(EM waves)))) >-(Antenna)-->(Amplifier)--->(Local oscillators + filters)-->(Analog-to-digital converter)-->(Networking control: usually USB)--->[Computer]
 
-Radio Waves excite electrons in the antenna and induces a current. The frequencies the antenna is most sensitive to is determined by the geometry of the antenna's design. The electric current is then initially amplified a bit. Use a "Low Noise Amplifier" to minimize noise added by local electronics to the antenna signal. Processing at a fixed frequency improves receiver performance. A local oscillator (LO) enables this conversion. It is an electronic oscillator used with a mixer to change the frequency of a signal. This conversion is called heterodyning. It produces the sum and difference of the input and local oscillator frequencies. The desired frequency is then filtered out and if required amplified again. Finally, digitize the signal and send it to the computer. Our GNU Radio code can then process it.
+Radio waves excite electrons in the antenna and induce a current. The frequencies the antenna is most sensitive to are determined by the geometry of the antenna's design. The electric current is then initially amplified a bit. Use a low-noise amplifier to minimize noise added by local electronics to the antenna signal. Processing at a fixed frequency improves receiver performance. A local oscillator (LO) enables this conversion. It is an electronic oscillator used with a mixer to change the frequency of a signal. This conversion is called heterodyning. It produces the sum and difference of the input and local oscillator frequencies. The desired frequency is then filtered out and if required amplified again. Finally, digitize the signal and send it to the computer. Our GNU Radio code can then process it.
 
-[↑ Go to the Top of the Page](#)
-## 2.2 Frequency Correction of the SDR Dongle
+[↑ Back to top](#)
+## 2.2. Frequency correction of the SDR dongle
 
-The hardware is well made, but a precision clock is quite expensive. The frequency the "tuner" tunes to may be slightly off from the actual frequency it is tuning to. We can correct for that in the software.  For high-end SDR dongles this correction is virtually non existent but some low-end dongles have higher deviations!
+The hardware is well made, but a precision clock is quite expensive. The frequency the "tuner" tunes to may be slightly off from the actual frequency it is tuning to. We can correct for that in the software.  For high-end SDR dongles this correction is virtually nonexistent, but some low-end dongles have higher deviations!
 
-We can transmit a signal using a known and reliable tone. Then we use our receiver set up with gqrx to see the signal. If the incoming signal is exactly at the expected frequency then the internal clock is working well. Otherwise, open gqrx's ``input controls`` tab. Adjust ``freq. correction`` until the peak reaches the correct position.
+We can transmit a signal using a known and reliable tone. Then we use our receiver set up with GQRX to see the signal. If the incoming signal is exactly at the expected frequency then the internal clock is working well. Otherwise, open GQRX's ``input controls`` tab. Adjust ``freq. correction`` until the peak reaches the correct position.
  This value will be different for all dongles.  It also changes with the temperature of the dongle.  It is interesting to watch this change as the dongle warms up. Note your value for future purposes. 
 
-[↑ Go to the Top of the Page](#)
+[↑ Back to top](#)
 ## 2.3. GNU Radio FM
 
-We used gqrx in section 1.2 to listen to FM now we shall code our own radio using GRC!
+We used GQRX in Section 1.2 to listen to FM. Now we shall build our own radio in GRC!
 
-### 2.3.1  Signal Modulation
+<div id="231--signal-modulation"></div>
+
+### 2.3.1. Signal modulation
 
 Modulation is a process of mixing a signal with a sinusoid to produce a new signal. Consider a signal represented by the function: 
 
@@ -65,19 +69,19 @@ $$
 f(t) = A \sin(\omega t + \phi).
 $$
 
-This sinusoid has 3 variables that can be altered to change the function f(t). The first term, A, is called the magnitude, or amplitude of the sinusoid. The next term, $$\omega$$ is known as the frequency, and the last term, $$\phi$$ is known as the phase angle. We can encode our message in either of these three parameters.
+This sinusoid has 3 variables that can be altered to change the function f(t). The first term, A, is called the magnitude, or amplitude of the sinusoid. The next term, $$\omega$$ is known as the frequency, and the last term, $$\phi$$ is known as the phase angle. We can encode our message in any of these three parameters.
 
 The sinusoidal signal that is used in the modulation is known as the carrier signal, or simply "the carrier". The signal modulating the sinusoidal carrier is the "data signal" or "message signal".
 
 Some data signals are unsuitable for direct transmission. Modulation can produce a signal better suited to transmission.
 
-It follows  from above we encode in the above three variables. Consequently, we have 3 basic types of analog modulation:
+We can encode in any of these three variables. This gives three basic types of analog modulation:
 
-- Amplitude Modulation
-- Frequency Modulation
-- Phase Modulation
+- Amplitude modulation
+- Frequency modulation
+- Phase modulation
 
-#### 2.3.1.1 Amplitude Modulation
+#### 2.3.1.1. Amplitude modulation
 
 For our discussion of amplitude modulation consider a carrier wave of frequency $$f_c$$ and amplitude $$A$$ given by:
 
@@ -91,7 +95,7 @@ $$
 m(t) = M\cdot \cos(2 \pi f_m t + \phi), 
 $$
 
-where $$M$$ is the amplitude of the modulation. If $$M>1$$ then overmodulation occurs and reconstruction of message signal from the transmitted signal is more difficult. Amplitude modulation results when the carrier $$c(t)$$ is multiplied by the positive quantity  $$(1+m(t))$$:
+where $$M$$ is the amplitude of the modulation. If $$M>1$$ then overmodulation occurs and reconstruction of the message signal from the transmitted signal is more difficult. Amplitude modulation results when the carrier $$c(t)$$ is multiplied by the positive quantity  $$(1+m(t))$$:
 
 
 $$
@@ -107,9 +111,9 @@ $$
 
 The modulated signal has three components. The carrier $$c(t)$$ is unchanged. Two sine-wave sidebands lie just above and below the carrier frequency $$f_c$$.
 
-Demodulation or extracting the message from the carrier involves simply filtering out the carrier signal. We can build an AM receiver in GNU Radio. However, our SDR dongle tunes only from about 20 MHz to 1800 MHz. 
+Demodulation, or extracting the message from the carrier, means filtering out the carrier signal. We can build an AM receiver in GNU Radio. However, our SDR dongle tunes only from about 20 MHz to 1800 MHz. 
 
-#### 2.3.1.2 Frequency Modulation
+#### 2.3.1.2. Frequency modulation
 
 The message changes the carrier's instantaneous frequency:
 
@@ -122,7 +126,7 @@ $$
 y(t) = A_c \cos\left(2\pi f_c t + 2\pi f_\Delta\int_0^t x_m(u)\,du + \phi\right).
 $$
 
-### 2.3.2 Let's Make our FM Radio
+### 2.3.2. Let's make our FM radio
 
 An FM demodulator recovers the message from changes in phase.
 Writing the phase as \\(\theta(t)\\) gives
@@ -133,13 +137,13 @@ $$
 
 Subtract the carrier term and scale by \\(2\pi f_\Delta\\) to recover \\(x_m(t)\\).
 
-A similar operation can be achieved in GNU radio using the following flow:
+A similar operation can be achieved in GNU Radio using the following flow:
 
 FM ---> |Filter out the signal of interest| ---> |Resample Signal| ---> |Quadrature Demodulator|--->|Lowpass Filter| ---> Audio Signal
 
-The quadrature demodulator handles complex input, so it uses a method other than differentiation. Its output is still proportional to changes in input frequency. (That GNU Radio block actually has a good explanation of the math in the description. )   
+The quadrature demodulator handles complex input, so it uses a method other than differentiation. Its output is still proportional to changes in input frequency. (The GNU Radio block's description explains the math.)   
 
-**Settings for an Airspy R2:**
+**Settings for an Airspy R2**
 
 Close GQRX before opening the receiver in GNU Radio.
 Create `samp_rate = 2500000`, `quad_rate = 240000`, and `audio_rate = 48000`.
@@ -162,23 +166,23 @@ The [FM receiver example (view GRC source)](https://github.com/WVURAIL/dspira-so
 Its WBFM Receive block combines demodulation, audio filtering, and de-emphasis.
 Radio reception and audio playback still require compatible hardware.
 
-[↑ Go to the Top of the Page](#)
+[↑ Back to top](#)
 
 ## 2.4. Fun SDR/GNU Radio things
 
-1. AM Radio! (see above)
-2. Narrow Band FM ( same are FM but a narrower filter passband)
+1. AM radio (see above)
+2. Narrow-band FM (the same as FM, with a narrower filter passband)
 3. [Listen to and get airplane ADS-B data](http://www.rtl-sdr.com/adsb-aircraft-radar-with-rtl-sdr/)
-To check it out on your own get this software: [dump1090](https://github.com/MalcolmRobb/dump1090) 
-4. Listen to HAM radio chatter ( usually amplitude modulated )
-5. EMS and police and local services radio. [local scanners and frequencies](https://www.radioreference.com/apps/db/)
-6. WeatherFAX. Get latest images of weather data from naval bases! [http://www.rtl-sdr.com/receiving-weather-rtty-rtl-sdr/](http://www.rtl-sdr.com/receiving-weather-rtty-rtl-sdr/)  
+To try it yourself, get this software: [dump1090](https://github.com/MalcolmRobb/dump1090) 
+4. Listen to ham radio chatter (usually amplitude modulated)
+5. EMS, police, and local services radio: [local scanners and frequencies](https://www.radioreference.com/apps/db/)
+6. WeatherFAX. Get the latest images of weather data from naval bases: [http://www.rtl-sdr.com/receiving-weather-rtty-rtl-sdr/](http://www.rtl-sdr.com/receiving-weather-rtty-rtl-sdr/)  
 7. Explore satellite reception using a currently operating satellite and compatible equipment.
 The former NOAA-15, NOAA-18, and NOAA-19 APT examples no longer receive live images.
 [NOAA retired those satellites in 2025](https://ospo.noaa.gov/operations/poes/status.html).
 
-8. If transmitted nearby get a newspaper over the radio!
+8. Get a newspaper over the radio, if one is transmitted nearby
 9. [Decode high definition radio](https://github.com/theori-io/nrsc5) with `nrsc5`
-10. Build your own radio astronomy observatory! ( ok we are totally doing that!)
+10. Build your own radio astronomy observatory (we are doing that one)
 
-[↑ Go to the Top of the Page](#) ......[Next Lab]({{ site.baseurl }}/dsplab-fourier1/)
+[↑ Back to top](#) · [Next lab]({{ site.baseurl }}/dsplab-fourier1/)

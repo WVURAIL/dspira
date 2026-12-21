@@ -1,10 +1,10 @@
 ---
 layout: post
 date:   2020-08-22
-title: "The Command Line and Git"
-summary:  The handful of Linux commands and git steps the rest of these lessons assume you already know
+title: "The command line and Git"
+summary: The handful of Linux commands and git steps the rest of these lessons assume you already know.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Software Setup']
+categories: ['Software setup']
 order: 3
 keywords: ["Linux", "Ubuntu", "terminal", "cheat sheet"]
 permalink: /CommandLine_and_Git/
