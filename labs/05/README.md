@@ -163,13 +163,13 @@ The ``constant muliplier`` blocks are sections of the filter window as seen the 
 ```python
 np.arange(-np.pi*4/2.0, np.pi*4/2.0, np.pi/vec_length)
 ```
-- sinc
+- sinc_window
 ```python
 np.sinc(sinc_sample_locations/np.pi)
 ```
 - custom_window
 ```python
-sinc*np.hamming(4*vec_length)
+sinc_window*np.hamming(4*vec_length)
 ```
 Now ``custom_window`` are all the window co-efficients/taps you need to do the multiplications, your vector length samples at a time. The constants in the constant  multiplier blocks from the top to bottom are as follows:
 ```python
