@@ -7,6 +7,7 @@ order: 100
 # Add verified details; omit fields that are not known yet.
 equipment: "List the equipment needed for this activity."
 preparation: "Describe prerequisites and setup."
+# keywords: ["words people search for", "that are not in the title or summary"]
 # timing: "Confirmed class duration and preparation time."
 # tested_setup: "Software versions and receiver used."
 # tested_date: "YYYY-MM-DD"
