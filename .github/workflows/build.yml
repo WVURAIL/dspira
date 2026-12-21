@@ -227,7 +227,7 @@ jobs:
         if grep -q 'name="robots" content="noindex"' _site/index.html; then exit 1; fi
         grep -q 'href="/dspira/' _site/index.html
     - name: Set up Python for the interactive velocity notebook
-      uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+      uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
       with:
         python-version: '3.12'
     - name: Build and validate the browser workspace
@@ -249,7 +249,7 @@ jobs:
         retention-days: 7
     - name: Package the validated site
       if: ${{ inputs.pages_artifact }}
-      uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
       with:
         path: _site
     timeout-minutes: 30
