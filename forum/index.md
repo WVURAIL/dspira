@@ -1,10 +1,10 @@
 ---
 layout: page
-title: DSPIRA Forum
+title: DSPIRA forum
 permalink: /forum/
 lead: >-
   The forum uses GitHub Discussions. Anyone can read the threads, and anyone with a free GitHub account can post.
-meta_description: "DSPIRA Forum: ask questions and share radio astronomy projects on GitHub Discussions. Find the community room and related DSPIRA lessons."
+meta_description: "DSPIRA forum: ask questions and share radio astronomy projects on GitHub Discussions. Find the community room and related DSPIRA lessons."
 ---
 {%- comment -%}
 The rooms come from _data/forum.yml. Nothing forum-like may be served from the

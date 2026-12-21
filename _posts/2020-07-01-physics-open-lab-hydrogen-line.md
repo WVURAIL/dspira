@@ -3,9 +3,9 @@ permalink: /PhysicsOpenLabHydrogenLine
 layout: post
 date:   2020-07-01
 title: A hydrogen line project at PhysicsOpenLab
-summary:  An independent write-up of a 21 cm hydrogen line receiver, published as project documentation
+summary: An independent write-up of a 21 cm hydrogen line receiver, published as project documentation.
 tags: ['Students', 'Hobbyists']
-categories: ['Community Labs']
+categories: ['Community labs']
 order: 3
 keywords: ["21 cm hydrogen line"]
 meta_description: "Explore an independent PhysicsOpenLab project that receives the 21 cm hydrogen line. Find the project documentation and hardware context."

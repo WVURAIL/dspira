@@ -1,6 +1,6 @@
 ---
 layout: catpag
-category: Receiver Electronics
+category: Receiver electronics
 lead: "Everything between the antenna and the laptop: the amplifier, the SDR, and the settings that match them."
 meta_description: "Prepare the electronics for a DSPIRA horn telescope. Compare amplifiers and receivers, assemble the LNA, and connect the signal path."
 ---
@@ -13,5 +13,5 @@ The SDR matters less. Several SDRs work, each with different sample rates and ga
 source-block settings lesson is for.
 
 Read this module alongside
-[Software Setup]({{ '/categories/software-setup/' | relative_url }}), which
+[Software setup]({{ '/categories/software-setup/' | relative_url }}), which
 covers the programs the SDR feeds.

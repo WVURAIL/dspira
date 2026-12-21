@@ -2,10 +2,10 @@
 permalink: /Other_Horn_Designs
 layout: post
 date:   2021-07-29
-title: Other Horn Designs 
-summary:  Links to building other horn designs
+title: Other horn designs 
+summary: Links to building other horn designs.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Horn Construction']
+categories: ['Horn construction']
 order: 6
 keywords: ["mini horn", "baby horn", "cone horn"]
 meta_description: "Explore alternative radio horn telescope designs. Find construction guides for a smaller DSPIRA horn, telescope bases, and cylindrical horns."
@@ -20,9 +20,9 @@ preparation: "Choose one horn design. These alternatives are not additional requ
 {% include youtube.html title="Baby DSPIRA horn construction playlist" url="https://youtube.com/playlist?list=PLxSg3s3C3JCH2yBC_kHLGCpd0tqQ6gM1h" playlist="PLxSg3s3C3JCH2yBC_kHLGCpd0tqQ6gM1h" %}
 </figure>
 
-*  [Radio Telescope Base Construction Guide (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-021-r6.pdf) - Instructions for building a radio horn telescope similar in design to the DSPIRA horn.
+*  [Radio telescope base construction guide (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-021-r6.pdf) - Instructions for building a radio horn telescope similar in design to the DSPIRA horn.
 
-*  [Cone Horn Construction (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-022-r14.pdf) - Instructions for building a cylindrical radio horn with a cylindrical can.
+*  [Cone horn construction (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-022-r14.pdf) - Instructions for building a cylindrical radio horn with a cylindrical can.
 
 
 For software setup, use the [installation guide]({{ '/install-software/' | relative_url }}) or [bootable images]({{ '/Install_Ubuntu_spectrometer_onFlashdrive' | relative_url }}).

@@ -3,9 +3,9 @@ permalink: /GNURadio_Installation
 layout: post
 date:  2021-07-01
 title: Installing GNU Radio
-summary:  Details for installing GNU Radio
+summary: How to install GNU Radio.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Software Setup']
+categories: ['Software setup']
 order: 6
 keywords: ["Ubuntu", "Linux"]
 meta_description: "Install GNU Radio for a DSPIRA horn telescope. Follow the software setup steps and prepare your computer to run radio astronomy flowgraphs."

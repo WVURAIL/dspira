@@ -2,10 +2,10 @@
 permalink: /Horn_can
 layout: post
 date:   2020-07-27
-title: Horn and Can Assembly
+title: Horn and can assembly
 summary: Cut the horn panels, join the seams, and attach the can receiver.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Horn Construction']
+categories: ['Horn construction']
 order: 3
 keywords: ["insulation board", "foil", "flashing", "panel", "cut"]
 meta_description: "Build the horn and can antenna for a DSPIRA radio telescope. Find construction plans, materials, and links to other horn telescope designs."
@@ -17,7 +17,7 @@ preparation: "Choose your horn design before gathering parts. Review the solderi
 
 The horn guides radio waves toward the copper probe inside the can.
 Follow these steps for the standard 2021 design.
-The 2021 drawings do not give a board thickness. The [2017 horn instructions (view PDF)]({{ '/assets/history/horn-assembly-2017.pdf' | relative_url }}) used ¾-inch foil-faced insulation board.
+The 2021 drawings do not give a board thickness. The [2017 Horn instructions (view PDF)]({{ '/assets/history/horn-assembly-2017.pdf' | relative_url }}) used ¾-inch foil-faced insulation board.
 The [can and antenna page]({{ '/assemblingcan' | relative_url }}) adds detailed soldering instructions and videos.
 
 On this page: [Materials](#horn-and-can-materials), [panel dimensions](#horn-and-can-cut-the-horn-panels),
@@ -28,9 +28,9 @@ and [attaching the can](#horn-and-can-attach-the-can-to-the-horn).
 
 Next, [build the cradle and stand]({{ '/cradle-and-stand/' | relative_url }}) to support the completed antenna.
 
-## Other Horn Designs
+## Other horn designs
 
-**Baby DSPIRA Horn** is a smaller design with its own stand.
+**The Baby DSPIRA horn** is a smaller design with its own stand.
 It uses the same components and software as the standard horn.
 Use the [mini-horn construction guide (view PDF)]({{ site.baseurl }}/assets/lessons/horn-construction/mini-horn-construction.pdf) and the demonstration videos below.
 

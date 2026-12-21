@@ -2,10 +2,10 @@
 permalink: /gr_radio_astro_Installation_Ubuntu20
 layout: post
 date: 2023-06-27
-title: Historical GNU Radio 3.8 Setup on Ubuntu 20.04
+title: Historical GNU Radio 3.8 setup on Ubuntu 20.04
 summary: Recover the older combined package for an existing GNU Radio 3.8 environment.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Software Setup']
+categories: ['Software setup']
 order: 8
 keywords: ["gr-radio_astro"]
 meta_description: "Recover a historical DSPIRA setup on Ubuntu 20.04 with GNU Radio 3.8. Use the preserved gr38 release for an existing telescope environment."
@@ -43,7 +43,7 @@ Complete the following steps:
       sudo make
       sudo make install
       ```
-**Additional Steps for setting the proper Python environment:**
+**Additional steps for setting the proper Python environment**
 
    8. Open a terminal window.
    
@@ -58,7 +58,7 @@ Complete the following steps:
        2.  For Python 3.8, type `cd /usr/local/lib/python3.8/dist-packages`. For Python 3.9, use `cd /usr/local/lib/python3.9/dist-packages`. 
        3.  Type `ln -s /usr/local/lib/python3/dist-packages/radio_astro`   
  
-**Check that the Installation was Successful**
+**Check that the installation was successful**
 
    1.  *Restart your terminal window*. Run the program in GNU Radio:
          - In a terminal window type `gnuradio-companion`

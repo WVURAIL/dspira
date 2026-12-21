@@ -11,7 +11,7 @@ These lessons are free to use without notifying us. This list includes only the 
 [say so in the forum]({{ '/forum/' | relative_url }}) or email
 [{{ site.email }}](mailto:{{ site.email }}).
 
-Groups that published results from their hardware appear in [Community Labs]({{ '/categories/community-labs/' | relative_url }}).
+Groups that published results from their hardware appear in [Community labs]({{ '/categories/community-labs/' | relative_url }}).
 
 ## Taught with
 
@@ -37,7 +37,7 @@ Poster, 2023 Spring Meeting of the APS Eastern Great Lakes Section. A former stu
 
 **[Testing the Effectiveness of the DSPIRA Radio Telescope for Public Use](https://undergraduateresearch.wvu.edu/symposia/summer-2021/-poster-presentations/physical-sciences-poster-presentations-99-117/past-symposia/testing-the-effectiveness-of-the-dspira-radio-telescope-for-public-use)**.
 Victoria Blanton, WVU Summer Undergraduate Research Experience 2021. The
-[write-up is in Community Labs]({{ site.baseurl }}/TestingForPublicUse).
+[write-up is in Community labs]({{ site.baseurl }}/TestingForPublicUse).
 
 ## Written about
 
@@ -49,9 +49,9 @@ started it, before the first cohort arrived.
 
 **[PhysicsOpenLab](https://physicsopenlab.org/)** publishes independent
 hydrogen line work; theirs is
-[in Community Labs]({{ site.baseurl }}/PhysicsOpenLabHydrogenLine).
+[in Community labs]({{ site.baseurl }}/PhysicsOpenLabHydrogenLine).
 
-**[WISRD](https://www.wisrd.org/)** runs radio telescopes beside a cosmic-ray detector. Its full name is the Wildwood Institute for STEM Research and Development. See [their work in Community Labs]({{ site.baseurl }}/WISRDUpdate).
+**[WISRD](https://www.wisrd.org/)** runs radio telescopes beside a cosmic-ray detector. Its full name is the Wildwood Institute for STEM Research and Development. See [their work in Community labs]({{ site.baseurl }}/WISRDUpdate).
 
-**[LightWork Memos]({{ site.lab_url }}/lightwork/)**: the numbered memo series
+**[LightWork memos]({{ site.lab_url }}/lightwork/)**: the numbered memo series
 on citizen science with radio telescopes, several of which use this hardware.

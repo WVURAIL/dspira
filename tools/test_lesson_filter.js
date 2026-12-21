@@ -5,7 +5,7 @@ const { join } = require('node:path');
 const vm = require('node:vm');
 
 const LESSONS = ['How to Calibrate the Horn Telescope Observing browser',
-  'Installing GNU Radio Software Setup', 'Fourier Analysis Digital Signal Processing browser worksheet'];
+  'Installing GNU Radio Software setup', 'Fourier analysis Digital signal processing browser worksheet'];
 const PAGES = ['Telescope kits starter kit receiver', 'Teacher downloads PowerPoint slides'];
 
 function fixture(query = '', browser = {}, lessons = LESSONS, otherPages = PAGES) {

@@ -6,4 +6,4 @@
     allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowfullscreen></iframe>
 </div>
-<figcaption><a href="{{ include.url | escape_once }}">{{ include.title | escape }}</a>.</figcaption>
+<figcaption><a href="{{ include.url | escape_once }}">{{ include.title | escape }}</a>{% assign last_character = include.title | slice: -1 %}{% unless last_character == '?' or last_character == '!' %}.{% endunless %}</figcaption>

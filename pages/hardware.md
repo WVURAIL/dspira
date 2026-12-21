@@ -9,8 +9,8 @@ lead: Choose your parts, follow the construction guides, or find the design file
 ## Build your first telescope
 
 Start with [the complete parts overview]({{ '/BuildingHornTelescope_Overview' | relative_url }}).
-The [Horn Construction module]({{ '/categories/horn-construction/' | relative_url }}) covers the antenna and stand.
-[Receiver Electronics]({{ '/categories/receiver-electronics/' | relative_url }}) connects the amplifier, receiver, and computer.
+The [Horn construction module]({{ '/categories/horn-construction/' | relative_url }}) covers the antenna and stand.
+[Receiver electronics]({{ '/categories/receiver-electronics/' | relative_url }}) connects the amplifier, receiver, and computer.
 
 ## Choose an amplifier
 
@@ -40,7 +40,7 @@ These institute documents explain earlier choices. Component values, bias settin
 
 - [Amplifier assembly notes (view PDF)]({{ '/assets/hardware/assembly/reference/assembly-notes.pdf' | relative_url }})
 - [June 2018 assembly guide (view PDF)]({{ '/assets/hardware/assembly/reference/assembly-guide-2018-06-22.pdf' | relative_url }})
-- [2017 design and measurements (view PDF)]({{ '/assets/hardware/docs/amplifier-design-2017.pdf' | relative_url }})
+- [2017 Design and measurements (view PDF)]({{ '/assets/hardware/docs/amplifier-design-2017.pdf' | relative_url }})
 
 Use the current construction lesson for classroom assembly.
 </details>

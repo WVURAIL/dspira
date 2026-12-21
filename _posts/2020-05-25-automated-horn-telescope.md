@@ -3,9 +3,9 @@ permalink: /AutomatedHornTelescope
 layout: post
 date:   2020-05-25
 title: Somebody motorized a horn telescope
-summary:  An independent Instructables build that borrowed the DSPIRA horn design and put it on a motorized mount
+summary: An independent Instructables build that borrowed the DSPIRA horn design and put it on a motorized mount.
 tags: ['Students', 'Hobbyists']
-categories: ['Community Labs']
+categories: ['Community labs']
 order: 4
 keywords: ["motor", "motorized mount"]
 meta_description: "See an independent project that added a motorized mount to a DSPIRA horn telescope. Follow the build notes and links to its design."

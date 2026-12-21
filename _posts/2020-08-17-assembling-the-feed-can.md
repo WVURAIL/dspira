@@ -1,10 +1,10 @@
 ---
 layout: post
 date:   2020-08-17
-title: Assemble the Can and Antenna
+title: Assemble the can and antenna
 summary: Prepare the metal can, solder the copper probe, and install the feedthrough connector.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Horn Construction']
+categories: ['Horn construction']
 order: 4
 keywords: ["solder", "SMA", "probe", "antenna"]
 permalink: "/assemblingcan"
@@ -32,7 +32,7 @@ You will also need:
 On this page: [Make the probe](#making-the-feedthrough-antenna), [prepare the can](#preparing-the-can),
 and [attach the antenna](#attaching-the-feedthrough-antenna).
 
-## Making the Feedthrough Antenna
+## Making the feedthrough antenna
 
 The demonstration uses 4-gauge copper wire. The printable 2021 guide allows 4- or 6-gauge wire, cut to 5.25 cm.
 
@@ -44,10 +44,10 @@ The demonstration uses 4-gauge copper wire. The printable 2021 guide allows 4- o
 Watch the soldering demonstration:
 
 <figure class="lesson-video" id="video-lt63VYeqB38">
-{% include youtube.html title="Building a Radio Horn Telescope - CAN - Soldering the Antenna to SMA connector." url="https://youtu.be/lt63VYeqB38" video="lt63VYeqB38" %}
+{% include youtube.html title="Soldering the antenna to the SMA connector" url="https://youtu.be/lt63VYeqB38" video="lt63VYeqB38" %}
 </figure>
 
-## Preparing the Can
+## Preparing the can
 
 Prepare the can in four steps:
 
@@ -56,7 +56,7 @@ Prepare the can in four steps:
 3. Cover the spout with foil tape.
 4. Attach the antenna.
 
-### Removing the Bottom of the Paint Thinner Can
+### Removing the bottom of the paint thinner can
 
 Use a smooth-edge can opener with a top turning knob. The original instructions specify the OXO Smooth Edge Can Opener, model 2128100.
 It cuts along the outside edge and leaves a smooth rim.
@@ -65,10 +65,10 @@ A side turning knob can hit the can wall. A regular opener may not reach the inn
 Remove the bottom as shown in the demonstration:
 
 <figure class="lesson-video" id="video-IFm9_-f6lvQ">
-{% include youtube.html title="Building a Radio Horn Telescope- CAN - Cutting the Can" url="https://youtu.be/IFm9_-f6lvQ" video="IFm9_-f6lvQ" %}
+{% include youtube.html title="Cutting the can" url="https://youtu.be/IFm9_-f6lvQ" video="IFm9_-f6lvQ" %}
 </figure>
 
-### Drilling the Feedthrough Hole
+### Drilling the feedthrough hole
 
 1. Mark the centerline on the can's broad side. On the demonstrated can, this is 3.25 inches from the side edge.
 2. Mark the drilling point 5.25 cm from the uncut, capped end.
@@ -79,10 +79,10 @@ Remove the bottom as shown in the demonstration:
 Watch the drilling demonstration:
 
 <figure class="lesson-video" id="video-nOl8OJEHZHQ">
-{% include youtube.html title="Building a Radio Horn Telescope - CAN - Drilling the Hole in the Can" url="https://youtu.be/nOl8OJEHZHQ" video="nOl8OJEHZHQ" %}
+{% include youtube.html title="Drilling the hole in the can" url="https://youtu.be/nOl8OJEHZHQ" video="nOl8OJEHZHQ" %}
 </figure>
 
-### Taping the Spout
+### Taping the spout
 
 Cover the spout before attaching the antenna.
 Cut two 2-inch lengths of 1.5-inch-wide aluminum tape.
@@ -91,10 +91,10 @@ Cover the inside and outside of the spout opening. Keep the tape smooth and flus
 Watch the taping demonstration:
 
 <figure class="lesson-video" id="video-t-MNZw7UhMI">
-{% include youtube.html title="Building a Radio Horn Telescope - CAN - Taping the Can Spout" url="https://youtu.be/t-MNZw7UhMI" video="t-MNZw7UhMI" %}
+{% include youtube.html title="Taping the can spout" url="https://youtu.be/t-MNZw7UhMI" video="t-MNZw7UhMI" %}
 </figure>
 
-### Attaching the Feedthrough Antenna
+### Attaching the feedthrough antenna
 
 1. Melt solder around the 1/4-inch hole using the soldering iron or hot air gun.
 2. Make the solder pool as wide as the connector's base, then let it cool.
@@ -106,7 +106,7 @@ Watch the taping demonstration:
 Watch the attachment demonstration:
 
 <figure class="lesson-video" id="video-dH5D2EP3ODM">
-{% include youtube.html title="Building a Radio Horn Telescope - CAN - Soldering the Antenna to the Can" url="https://youtu.be/dH5D2EP3ODM" video="dH5D2EP3ODM" %}
+{% include youtube.html title="Soldering the antenna to the can" url="https://youtu.be/dH5D2EP3ODM" video="dH5D2EP3ODM" %}
 </figure>
 
 Next, [attach the can to the horn]({{ '/Horn_can#horn-and-can-attach-the-can-to-the-horn' | relative_url }}).

@@ -2,8 +2,8 @@
 permalink: /Telescope_Setup
 layout: post
 date:   2020-07-27
-title: Setting up the Telescope 
-summary:  Details on setting up the telescope for use
+title: Setting up the telescope 
+summary: How to set up the telescope for use.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Observing']
 order: 3
@@ -31,5 +31,5 @@ This video covers telescope setup and initial spectrometer settings.
 Older videos call the program `spectrometer_w_cal.grc`; the current application is `calibrated-spectrometer.grc`.
 
 <figure class="lesson-video" id="video-Oo28QCEZe_g">
-{% include youtube.html title="Horn Operation: Setting Up a Horn" url="https://youtu.be/Oo28QCEZe_g" video="Oo28QCEZe_g" %}
+{% include youtube.html title="Setting up a horn" url="https://youtu.be/Oo28QCEZe_g" video="Oo28QCEZe_g" %}
 </figure>

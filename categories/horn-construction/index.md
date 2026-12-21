@@ -1,6 +1,6 @@
 ---
 layout: catpag
-category: Horn Construction
+category: Horn construction
 lead: The antenna itself, built from insulation board, lumber, and a can from the paint aisle.
 meta_description: "Build a DSPIRA horn antenna and stand. Follow the construction sequence, assemble the can antenna, and explore alternative telescope designs."
 ---
@@ -12,7 +12,7 @@ set. Bolt it to a base of your choosing. The wooden stand described here is stur
 
 These lessons take it from a flat sheet to a finished, mounted instrument. The
 electronics that go behind it are in the
-[Receiver Electronics]({{ '/categories/receiver-electronics/' | relative_url }})
+[Receiver electronics]({{ '/categories/receiver-electronics/' | relative_url }})
 module.
 
 The [cradle and stand lesson]({{ '/cradle-and-stand/' | relative_url }}) includes materials, drawings, assembly steps, and a demonstration video.

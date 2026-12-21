@@ -2,10 +2,10 @@
 permalink: /Simple_Spectrometer
 layout: post
 date:   2021-07-04
-title:  Build a Simple Spectrometer
-summary:  Introductory GNU Radio lessons are presented along with steps for building a simple spectrometer
+title:  Build a simple spectrometer
+summary: Introductory GNU Radio lessons and steps for building a simple spectrometer.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Software Setup']
+categories: ['Software setup']
 order: 9
 keywords: ["flowgraph", "FFT", "GNU Radio"]
 meta_description: "Build a simple radio astronomy spectrometer in GNU Radio. Follow introductory lessons and connect the processing blocks into a flowgraph."
@@ -15,14 +15,14 @@ preparation: "Begin with the introductory waveform lessons. Review FFTs and filt
 ---
 
 
-+ Introductory Lessons on Using GNU Radio and Some Basic DSP
++ Introductory lessons on using GNU Radio and some basic DSP
     - [Lesson 1 (view PDF)]({{ site.baseurl }}/assets/worksheets/simple-spectrometer/01-simple-waveform.pdf) - Introduction to GNU Radio basics.
     - [Lesson 2 (view PDF)]({{ site.baseurl }}/assets/worksheets/simple-spectrometer/02-multiple-sources.pdf) - Learning more GNU Radio tools building a multiple waveform source.
     - [Lesson 3 (view PDF)]({{ site.baseurl }}/assets/worksheets/simple-spectrometer/03-fourier-series.pdf) - Demonstration of Fourier series.
     - [Lesson 4 (view PDF)]({{ site.baseurl }}/assets/worksheets/simple-spectrometer/04-fft.pdf) - Demonstration of how an FFT block works.
     - [Lesson 5 (view PDF)]({{ site.baseurl }}/assets/worksheets/simple-spectrometer/05-filters.pdf) - Filter basics.
 
-+ [Build a Simple Spectrometer (view PDF)]({{ site.baseurl }}/assets/lessons/simple-spectrometer/build-a-spectrometer.pdf) - Directions on building a simple spectrometer for a horn telescope, with detailed explanations of the blocks.
++ [Build a simple spectrometer (view PDF)]({{ site.baseurl }}/assets/lessons/simple-spectrometer/build-a-spectrometer.pdf) - Directions on building a simple spectrometer for a horn telescope, with detailed explanations of the blocks.
 
 Teachers can download [editable Word versions of all five worksheets]({{ '/teaching-resources/#editable-gnu-radio-worksheets' | relative_url }}).
 

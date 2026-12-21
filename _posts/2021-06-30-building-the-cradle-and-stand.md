@@ -2,10 +2,10 @@
 permalink: /cradle-and-stand/
 layout: post
 date: 2021-06-30
-title: Build the Cradle and Stand
+title: Build the cradle and stand
 summary: Build the wooden cradle and base that support the horn telescope.
 tags: ['School-Teachers', 'Students', 'Hobbyists']
-categories: ['Horn Construction']
+categories: ['Horn construction']
 order: 5
 keywords: ["lumber", "wood", "cradle assembly"]
 meta_description: "Build a cradle and stand for the DSPIRA horn telescope. Follow materials lists, measured drawings, and assembly steps, with printable instructions."
@@ -38,5 +38,5 @@ Watch how the [horn]({{ '/Horn_can' | relative_url }}), [can and antenna]({{ '/a
 cradle, and stand fit together.
 
 <figure class="lesson-video" id="video-LT0h3Frd-_k">
-{% include youtube.html title="Horn Assembly" url="https://youtu.be/LT0h3Frd-_k" video="LT0h3Frd-_k" %}
+{% include youtube.html title="Horn assembly" url="https://youtu.be/LT0h3Frd-_k" video="LT0h3Frd-_k" %}
 </figure>

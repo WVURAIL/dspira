@@ -2,10 +2,10 @@
 permalink: /HornOperation_computerSystems
 layout: post
 date:   2020-08-14
-title: Computer and Software Needs for the Horn Telescope Spectrometer
-summary:  Details on computer systems that can be used to operate the horn spectrometer
+title: Computer and software needs for the horn telescope spectrometer
+summary: Details on computer systems that can be used to operate the horn spectrometer.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Software Setup']
+categories: ['Software setup']
 order: 1
 keywords: ["Ubuntu", "Linux", "laptop", "Raspberry Pi"]
 meta_description: "Choose a computer and software for the DSPIRA horn spectrometer. Find setup guidance for laptops, desktop computers, and Raspberry Pi."

@@ -3,9 +3,9 @@ permalink: /RaspberryPi
 layout: post
 date:  2021-07-01
 title: Raspberry Pi
-summary:  Details for setting up Raspberry Pi for Radio Astronomy
+summary: How to set up a Raspberry Pi for radio astronomy.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Software Setup']
+categories: ['Software setup']
 order: 10
 keywords: ["Ubuntu", "Linux"]
 meta_description: "Set up a Raspberry Pi for DSPIRA radio astronomy. Find supported devices, Ubuntu installation steps, remote access tips, and software links."
@@ -17,18 +17,18 @@ preparation: "Choose an image or manual installation. Check device and image req
 Raspberry Pis are inexpensive. Newer models can handle the GNU Radio signal processing needed for radio astronomy. 
 
 
-  - [Supported Raspberry Pi Devices](#supported-raspberry-pi-devices)
+  - [Supported Raspberry Pi devices](#supported-raspberry-pi-devices)
   - [Installing Ubuntu image with radio astronomy preinstalled on a Raspberry Pi](#installing-ubuntu-image-with-radio-astronomy-preinstalled-on-a-raspberry-pi)
   - [Setting OS and installing software from scratch](#setting-os-and-installing-software-from-scratch)
     - [Operating system requirement](#operating-system-requirement)
     - [Installing Ubuntu on Raspberry Pi](#installing-ubuntu-on-raspberry-pi)
       - [Prerequisites](#prerequisites)
-    - [Post OS Installation actions](#post-os-installation-actions)
+    - [After installing the OS](#post-os-installation-actions)
       - [Interacting with the Raspberry Pi](#interacting-with-the-raspberry-pi)
       - [Installing DSPIRA software](#installing-dspira-software)
 
 
-## Supported Raspberry Pi Devices
+## Supported Raspberry Pi devices
 
 These historical examples use at least 4 GB of RAM. The [Raspberry Pi 400](https://www.raspberrypi.com/products/raspberry-pi-400-unit/) has 4 GB.
 Check the selected operating system's requirements. The current DSPIRA release still needs a Raspberry Pi hardware test.
@@ -56,12 +56,12 @@ This image requires a minimum of 16GB of space on the SD card.
 </figure>
 
 
-## Setting OS and installing software from scratch.
+## Setting up the OS and installing software from scratch {#setting-os-and-installing-software-from-scratch}
 
 Use the sections below to choose an operating system, install Ubuntu, and set up the radio astronomy software.
 ### Operating system requirement
 
-1. Ubuntu for Raspberry Pi [Click here for more Info](https://ubuntu.com/raspberry-pi)
+1. Ubuntu for Raspberry Pi [More about Ubuntu on the Raspberry Pi](https://ubuntu.com/raspberry-pi)
 
 This historical setup guide describes older GNU Radio versions. For the maintained library and classroom applications, use the [software guide]({{ '/software/' | relative_url }}).
 
@@ -80,16 +80,16 @@ This historical setup guide describes older GNU Radio versions. For the maintain
 
 _NOTE_: Firstly, for Ubuntu desktop a monitor and mouse and keyboard is required. For command-line access without Ubuntu's desktop interface, install Ubuntu Server. See [instruction for Ubuntu server installation here](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#1-overview){:target="_blank"}. Secondly, Raspberry Pi is built on an ARM based architecture  any version of Ubuntu will not work. The OS has to specific to the Pi.
 
-### Post OS Installation actions: 
+### After installing the OS {#post-os-installation-actions}
 
 #### Interacting with the Raspberry Pi
 
-1. Using a monitor and mouse and keyboard like any other desktop. 
+1. Using a monitor and mouse and keyboard like any other desktop.
 2. Using SSH:
    1. This method can be used on any machine with ssh server enabled.
-   2. Install X server on your computer. [VcXsrv](https://sourceforge.net/projects/vcxsrv/){:target="_blank"} on windows and [XQuartz](https://www.xquartz.org/){:target="_blank"} for macOS. 
+   2. Install X server on your computer. [VcXsrv](https://sourceforge.net/projects/vcxsrv/){:target="_blank"} on Windows and [XQuartz](https://www.xquartz.org/){:target="_blank"} for macOS. 
    3. Power up the Raspberry Pi and connect your computer via ethernet cable
-   4. First we need to determine the IP address of the raspberry PI: [How to determine Raspberry PI IP address](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address){:target="_blank"}
+   4. First we need to determine the IP address of the Raspberry Pi: [How to determine Raspberry Pi IP address](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address){:target="_blank"}
    5. If the determined IP address is `<IP address>` then in the terminal type `ssh -Y pi@<IP address>`
    6. More info on SSH [here](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh){:target="_blank"}
 3. Using PuTTY on Windows: 

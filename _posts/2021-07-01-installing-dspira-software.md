@@ -1,11 +1,11 @@
 ---
 layout: post
 date: 2021-07-01
-title: Installing DSPIRA Software
+title: Installing DSPIRA software
 summary: Install the telescope applications and their processing blocks together.
 permalink: /install-software/
 tags: ['School-Teachers', 'Students', 'Hobbyists']
-categories: ['Software Setup']
+categories: ['Software setup']
 order: 7
 keywords: ["GNU Radio", "Python", "blocks", "update"]
 meta_description: "Install DSPIRA telescope applications and processing blocks together. Follow the Ubuntu setup, checks, and update steps for GNU Radio 3.10."

@@ -45,7 +45,7 @@ Open the file in a spreadsheet, or use the [terminal reference (plain text)]({{ 
 
 <details>
 <summary>Check the sample</summary>
-<p>There are seven data rows. The first column is Galactic longitude in degrees.
+<p>There are seven data rows. The first column is galactic longitude in degrees.
 The largest velocity in this sample is 66.1 km/s at 120°.
 A fitted curve may peak between measured points.</p>
 </details>

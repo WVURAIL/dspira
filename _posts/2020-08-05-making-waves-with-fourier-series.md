@@ -2,10 +2,10 @@
 permalink: /MakingWavesFourier
 layout: post
 date:   2020-08-05
-title: Making Waves with Fourier Series
+title: Making waves with Fourier series
 summary: Combine tones, draw a waveform and explore how Fourier harmonics change its shape.
 tags: ['School-Teachers', 'Students', 'Hobbyists']
-categories: ['Digital Signal Processing']
+categories: ['Digital signal processing']
 order: 2
 keywords: ["Fourier transform", "sound", "harmonics", "high school", "Chromebook", "worksheet"]
 meta_description: "Build complex waves by adding sine and cosine signals. Use this classroom activity to explore Fourier series and how waveforms are formed."
@@ -20,11 +20,11 @@ Try the two tones first. Predict which peak disappears when you move the highest
 
 ## Classroom materials
 
-[Making Waves with Fourier Series (view PDF)]({{ site.baseurl }}/assets/lessons/fourier-series/teacher-notes.pdf){: .btn .btn-wvu-blue}
+[Making waves with Fourier series (view PDF)]({{ site.baseurl }}/assets/lessons/fourier-series/teacher-notes.pdf){: .btn .btn-wvu-blue}
 
 A related paper exercise finds hidden periods in noisy graphs. It needs no software:
 
-[Fourier Transform Activity (view PDF)]({{ site.baseurl }}/assets/worksheets/fourier-series/worksheet.pdf){: .btn .btn-wvu-blue}
+[Fourier transform activity (view PDF)]({{ site.baseurl }}/assets/worksheets/fourier-series/worksheet.pdf){: .btn .btn-wvu-blue}
 [Graphs and masks to print (view PDF)]({{ site.baseurl }}/assets/worksheets/fourier-series/signal-graphs-and-masks.pdf){: .btn .btn-wvu-blue}
 
 Print the graphs and masks at 100% so that they match in size. The first page has the answers.
@@ -42,4 +42,4 @@ To change the pulse and noise levels, use the [2018 pulse flowgraph for GNU Radi
 Download the original GNU Radio 3.7 flowgraph below, then open it in GNU Radio Companion.
 Review compatibility before using it with a newer installation. The software repository retains its source and revision notes.
 
-[GNU Radio .grc file for Fourier Activity (download GRC)](https://raw.githubusercontent.com/WVURAIL/dspira-software/main/examples/fourier-analysis/wave-explorer.grc){: .btn .btn-wvu-blue download="" data-download=""}
+[GNU Radio file for the Fourier activity (download GRC)](https://raw.githubusercontent.com/WVURAIL/dspira-software/main/examples/fourier-analysis/wave-explorer.grc){: .btn .btn-wvu-blue download="" data-download=""}

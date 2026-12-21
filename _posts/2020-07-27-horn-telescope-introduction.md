@@ -2,8 +2,8 @@
 permalink: /HornTelescope_IntroVideo
 layout: post
 date:   2020-07-27
-title: What is a Horn Telescope? 
-summary:  Overview of what makes up a horn telescope and what it detects
+title: What is a horn telescope? 
+summary: Overview of what makes up a horn telescope and what it detects.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Observing']
 order: 1
@@ -14,5 +14,5 @@ preparation: "Preview the video before class. Use it to introduce the telescope 
 ---
 
 <figure class="lesson-video" id="video-uzYvv4nwndM">
-{% include youtube.html title="Introduction to a Horn Telescope" url="https://youtu.be/uzYvv4nwndM" video="uzYvv4nwndM" %}
+{% include youtube.html title="Introduction to a horn telescope" url="https://youtu.be/uzYvv4nwndM" video="uzYvv4nwndM" %}
 </figure>

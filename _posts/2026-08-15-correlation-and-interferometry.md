@@ -1,11 +1,11 @@
 ---
 layout: post
 date:   2026-08-15
-title: Correlation and the Two-Element Interferometer
-summary:  Convolution, autocorrelation and cross-correlation, and why two horns see what one cannot
+title: Correlation and the two-element interferometer
+summary: Convolution, autocorrelation and cross-correlation, and why two horns see what one cannot.
 usemathjax: true
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Digital Signal Processing']
+categories: ['Digital signal processing']
 order: 8
 keywords: ["interferometer", "21 cm hydrogen line", "fringes", "Python"]
 permalink: /correlation-and-interferometry/
@@ -55,7 +55,7 @@ $$
 $$
 \begin{align}
 (f * g)(x_1,\ldots,x_n ) \,&=\, (f * g)({\bf x})\\
-\,&=\, \int_{-\infty}^{+\infty} \ldots \int_{-\infty}^{+\infty} f(x_1-t_1, \ldots , x_n-t_n)\,g(t_1, \ldots, t_n) \,d^nt\\
+\,&=\, \int_{-\infty}^{+\infty} \ldots \int_{-\infty}^{+\infty} f(x_1-t_1, \ldots, x_n-t_n)\,g(t_1, \ldots, t_n) \,d^nt\\
 \,&=\, \int_{-\infty}^{+\infty} f({\bf x}-{\bf t})\,g({\bf t}) \,d^nt\end{align}
 $$
 
@@ -86,7 +86,7 @@ Two sources closer together than the beam merge into one bump. No amount of
 integration time separates them; the information is gone at the moment of
 measurement. That single fact is the whole motivation for interferometry.
 
-[↑ Go to the Top of the Page](#)
+[↑ Back to top](#)
 
 ## Cross-correlation and autocorrelation
 
@@ -105,7 +105,7 @@ $$
 \begin{align}
 (f\star g)(x_1,\ldots,x_n ) \,&=\, (f\star g)({\bf x})\\
 &=\, ({f_-}^*\circ g)(x)\\
-&=\, \int_{-\infty}^{+\infty} \ldots \int_{-\infty}^{+\infty} f^*(t_1-x_1, \ldots , t_n-x_n)\,g(t_1, \ldots, t_n) \,d^nt\\
+&=\, \int_{-\infty}^{+\infty} \ldots \int_{-\infty}^{+\infty} f^*(t_1-x_1, \ldots, t_n-x_n)\,g(t_1, \ldots, t_n) \,d^nt\\
 \end{align}
 $$
 
@@ -131,7 +131,7 @@ invisible in the raw trace. Its autocorrelation still reveals the period. The no
 This is exactly what the
 spectrometer does. [`calibrated-spectrometer.grc`]({{ site.baseurl }}/HornOperation_runningSpectrometer) displays a power spectrum. This is the Fourier transform of the horn voltage's autocorrelation. The Wiener–Khinchin theorem establishes this equivalence. It explains how the hydrogen line emerges from a much larger noise floor.
 
-[↑ Go to the Top of the Page](#)
+[↑ Back to top](#)
 
 ## Why interferometry
 
@@ -158,7 +158,7 @@ The last row illustrates the enormous aperture needed at 21 cm. That diameter is
 The way out is to stop trying to fill the aperture and instead sample it at a
 few points. Two horns separated by \\( b \\) resolve detail on the scale \\( \lambda / b \\). They match that large dish's resolution, but not its collecting area.
 
-[↑ Go to the Top of the Page](#)
+[↑ Back to top](#)
 
 ## The two-element interferometer
 
@@ -208,7 +208,7 @@ two paths arrive in phase.
 
 ![Fringe pattern of a two-element interferometer]({{ site.baseurl }}/images/interferometry/fringes.png)
 
-[↑ Go to the Top of the Page](#)
+[↑ Back to top](#)
 
 ## The effect of bandwidth
 
@@ -219,7 +219,7 @@ This is **bandwidth decorrelation**. A broadband interferometer sees clearly onl
 
 DSPIRA's two-horn setup produces its sharpest fringes for sources transiting near the phase center. Narrowing the band preserves fringes across a wider region, at the cost of sensitivity.
 
-[↑ Go to the Top of the Page](#)
+[↑ Back to top](#)
 
 ## Where to go next
 
@@ -229,12 +229,12 @@ See [**Fundamentals of Radio Interferometry**](https://github.com/ratt-ru/foi-co
 
 Related material, best read in this order:
 
-* [Additive Interferometry Using Two DSPIRA Radio Horn Telescopes (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-031.pdf): LightWork Memo 31. It measures the fringe pattern above with real horns. A solar transit on a 5.0 m baseline produced 0.043 rad spacing, compared with 0.042 rad predicted.
-* [Setting up a 2 Horn Interferometer]({{ site.baseurl }}/SettingUp2HornInterferometer): building one and running it
+* [Additive interferometry using two DSPIRA radio horn telescopes (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-031.pdf): LightWork Memo 31. It measures the fringe pattern above with real horns. A solar transit on a 5.0 m baseline produced 0.043 rad spacing, compared with 0.042 rad predicted.
+* [Setting up a two-horn interferometer]({{ site.baseurl }}/SettingUp2HornInterferometer): building one and running it
 * [Interferometry]({{ site.baseurl }}/Interferometry): the rest of the interferometry material on this site
-* [Fourier Analysis]({{ site.baseurl }}/dsplab-fourier1/) and [Expert Mode]({{ site.baseurl }}/dsplab-fourier2/): the transforms this page uses
+* [Fourier analysis]({{ site.baseurl }}/dsplab-fourier1/) and [Expert mode]({{ site.baseurl }}/dsplab-fourier2/): the transforms this page uses
 
-[↑ Go to the Top of the Page](#)
+[↑ Back to top](#)
 
 ## Credits
 

@@ -200,6 +200,10 @@ jobs:
       run: node --test tools/test_lesson_filter.js
     - name: Software downloads
       run: node --test tools/test_file_downloads.js
+    - name: Titles and headings follow one style
+      run: |
+        python3 tools/check_headings.py --self-test
+        python3 tools/check_headings.py
     - name: Heading anchors resolve
       run: python3 tools/check_links.py --offline --fail-on anchors
     - name: The link checker itself still works

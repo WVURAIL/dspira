@@ -2,10 +2,10 @@
 permalink: /RaspberryPi-OsInstall
 layout: post
 date:   2020-11-12
-title: Download and Install WVURAIL Radio Astronomy OS for Raspberry Pi
-summary:  Step by Step instructions for downloading and installing Radio Astronomy Operating System for Raspberry Pis.
+title: Download and install WVURAIL radio astronomy OS for Raspberry Pi
+summary: Step-by-step instructions for installing the radio astronomy operating system on a Raspberry Pi.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Software Setup']
+categories: ['Software setup']
 order: 11
 keywords: ["Airspy", "SD card", "Mac", "Linux", "GNU Radio", "calibration"]
 meta_description: "Download and install the WVU RAIL radio astronomy operating system for Raspberry Pi. Prepare a compact computer to run a horn telescope."
@@ -14,7 +14,7 @@ equipment: "A Raspberry Pi 4, power supply, and SD card of at least 16 GB. Also 
 preparation: "This is an optional historical setup route. Review image compatibility, remote access, and the software guide before writing the card."
 ---
 
-## Radio Astronomy with Raspberry Operating System
+## Radio astronomy with the Raspberry Pi operating system {#radio-astronomy-with-raspberry-operating-system}
 ### Glen Langston,  2020 October 21
 
 **Historical setup:** The 2020 guide is retained below, but its original download link for `NsfSdr-20Aug31.img.xz` now returns "not found." For maintained installation options and compatibility information, start with the [software guide]({{ '/software/' | relative_url }}).
@@ -22,7 +22,7 @@ preparation: "This is an optional historical setup route. Review image compatibi
 [Download the illustrated guide (view PDF)]({{ site.baseurl }}/assets/lessons/software-setup/raspberry-pi-guide-2020.pdf){: .btn .btn-wvu-blue}
 
 ***
-*The text of the pdf is below*
+*The text of the PDF is below.*
 
 This document describes our Raspberry Pi operating system for Science Aficionado Radio Astronomy.    The operating system (OS) draws on many volunteers' work. Contributors include the Raspberry Pi Foundation, Ubuntu, GNU Radio, and SDRplay.  The GNU Radio Collaboration made home radio astronomy possible, thanks to their free software for digital signal processing.   These volunteers created an enjoyable package for learning modern communications fundamentals.    SDRplay assembled the base OS package, including GNU Radio. Their goal was to simplify testing RSP1A devices across applications.
 
@@ -38,7 +38,7 @@ After you accomplish your first observations, the universe is yours to explore. 
 
 System Components
 
-A simple metal structure funnels radio signals from the sky into the first low noise amplifier (LNA).  The first amplifier increases the faint signal by a factor of about a million. A Software Defined Radio (SDR) then receives the amplified signal.  These devices range in price from about $30 to $200.  The more expensive ones have many unique capabilities.   The estimated telescope cost is $350 to $500. Your telescope's size and choice of SDR affect the total.
+A simple metal structure funnels radio signals from the sky into the first low-noise amplifier (LNA).  The first amplifier increases the faint signal by a factor of about a million. A Software Defined Radio (SDR) then receives the amplified signal.  These devices range in price from about $30 to $200.  The more expensive ones have many unique capabilities.   The estimated telescope cost is $350 to $500. Your telescope's size and choice of SDR affect the total.
 
 All the SDR devices plug into computers via USB.   A computer is needed to gather the data into a format for display.   You can use your own laptop. However, installing its software can take more work than building the telescope.  We recommend a dedicated Raspberry Pi 4 with power supply, case, and SD card. The estimated cost is $90. (For the full introductory kit, the cost is a little more).
 
@@ -102,11 +102,11 @@ Each PI automatically starts a passwordless VNC session.  You probably want to g
 
 The PI also starts a protected “ssh” server, allowing direct login, without the graphical interface.   To login, the special word is “H1!drogen”, without the quotes.
 
-Use your mouse and keyboard to run various tutorials on the Raspberry pi operating system and configuration.   The top line of the PI has a web browser and a terminal.  
+Use your mouse and keyboard to run various tutorials on the Raspberry Pi operating system and configuration.   The top line of the PI has a web browser and a terminal.  
 Changing the IP address
 Changing the IP address is pretty easy, but requires the use of a text editor.  There are many editors in the Pi OS, including nano, vi and my favorite, emacs.  Nano is probably the easiest to start with.
 
-To change the IP address requires a couple steps.  The first is to find out what IP address  your computer network uses.   To do this, check your home computer. On windows, at the command prompt type:
+To change the IP address requires a couple steps.  The first is to find out what IP address  your computer network uses.   To do this, check your home computer. On Windows, at the command prompt type:
 ipconfig
 
 On a mac or linux system type: 
@@ -194,7 +194,7 @@ Thanks to Katherine LaFleur for pointing the telescope at the Milky Way!
 Appendix 1: The complete amplifier and computer system
 The complete system for full time observations has several components.   My goal was to let every student, teacher, hobbyist, and aficionado contribute sky observations and transient-event detections.   To achieve this, the computers need to be in weather proof boxes.   
 
-The system also needs lots of gain from low noise amplifiers.   Accurate timing is needed for precise event detection.   We’re still working on getting the event detection time precision to better than a millionth of a second. 
+The system also needs lots of gain from low-noise amplifiers.   Accurate timing is needed for precise event detection.   We’re still working on getting the event detection time precision to better than a millionth of a second. 
 
 The system below places all computing components in a watertight box beneath the horn telescope. This system has two GPIO Labs Neutral Hydrogen amplifiers, an AIRSPY mini, and a GPS hat. It also includes a Power Over Ethernet splitter, bias-tee, and Raspberry Pi case with a fan.   The assembly of these components is described elsewhere. 
 

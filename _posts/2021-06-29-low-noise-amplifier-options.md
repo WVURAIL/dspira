@@ -2,10 +2,10 @@
 permalink: /LNA
 layout: post
 date:   2020-07-27
-title: Low Noise Amplifier (LNA) Options 
-summary:  Options for obtaining an LNA
+title: Low-noise amplifier (LNA) options 
+summary: Options for obtaining an LNA.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Receiver Electronics']
+categories: ['Receiver electronics']
 order: 1
 keywords: ["cost", "price", "SAWbird", "Nooelec", "bias tee", "filter", "21 cm hydrogen line", "solder"]
 meta_description: "Compare low-noise amplifier options for a DSPIRA horn telescope. Find ready-made hardware and instructions for building the DSPIRA amplifier."
@@ -14,7 +14,7 @@ preparation: "Choose a ready-made amplifier or the construction route. Check pow
 ---
 
 
-The low noise amplifier (LNA) boosts the extremely weak radio signals detected by the antenna. It is a critical telescope component. Place this component as close to the antenna probe as possible. This reduces amplification of noise picked up along the signal path. It connects to the antenna probe at the can through a standard SMA connector.
+The low-noise amplifier (LNA) boosts the extremely weak radio signals detected by the antenna. It is a critical telescope component. Place this component as close to the antenna probe as possible. This reduces amplification of noise picked up along the signal path. It connects to the antenna probe at the can through a standard SMA connector.
 
 Options:
 
