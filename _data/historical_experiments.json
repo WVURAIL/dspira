@@ -523,6 +523,7 @@
         }
       ],
       "download_path": "/assets/history/radio-experiments/transients/observed-pulsar-detection-pipeline.ipynb",
+      "python3_copy_path": "/assets/history/python3-copies/observed-pulsar-detection-pipeline-python3.ipynb",
       "recovery_issue_url": "https://github.com/WVURAIL/radio-research-software/issues/1"
     },
     {
@@ -547,7 +548,8 @@
           "history_url": "https://github.com/WVURAIL/radio-research-software/blob/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Simulation_Detection.ipynb"
         }
       ],
-      "download_path": "/assets/history/radio-experiments/transients/pulse-simulation-and-detection-pipeline.ipynb"
+      "download_path": "/assets/history/radio-experiments/transients/pulse-simulation-and-detection-pipeline.ipynb",
+      "python3_copy_path": "/assets/history/python3-copies/pulse-simulation-and-detection-pipeline-python3.ipynb"
     },
     {
       "id": "40-foot-telescope-pulsar-experiment",
@@ -572,6 +574,7 @@
         }
       ],
       "download_path": "/assets/history/radio-experiments/transients/40-foot-telescope-pulsar-experiment.ipynb",
+      "python3_copy_path": "/assets/history/python3-copies/40-foot-telescope-pulsar-experiment-python3.ipynb",
       "recovery_issue_url": "https://github.com/WVURAIL/radio-research-software/issues/2"
     },
     {
