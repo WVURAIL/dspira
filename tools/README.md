@@ -111,9 +111,8 @@ When writing or regenerating a table of contents, make its anchors **lowercase**
 
 Findings are split three ways:
 
-- **Broken**: confirmed dead, worth fixing.
+- **Broken**: confirmed dead, worth fixing. This includes deleted YouTube videos and playlists, which are looked up by ID.
 - **Needs a human**: could not be settled automatically. Google Drive, Google Docs, and Mediasite may return "200 OK" for deleted or private content. Other sites reject automated requests.
-- **YouTube**: each video and playlist is looked up by its ID, including those in the lesson player. A deleted one counts as broken.
   These are listed separately.
 - **OK**: responded normally.
 
