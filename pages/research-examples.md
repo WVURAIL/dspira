@@ -47,5 +47,7 @@ Read the [format and provenance notes](https://github.com/WVURAIL/radio-research
 - [Full detection diagram (PNG)](https://raw.githubusercontent.com/WVURAIL/radio-research-software/main/docs/images/transients/bench/dual-stream-detection.png)
 - [Research notes and limitations](https://github.com/WVURAIL/radio-research-software/tree/main/examples/transients)
 
-The flowgraph references retired GNU Radio 3.7 blocks and needs porting before use.
+The flowgraph opens and runs in GNU Radio 3.10.
+It reads the reference samples by relative path, so download the whole [repository](https://github.com/WVURAIL/radio-research-software) to run it.
+The diagram shows the 2019 version. The [bench guide](https://github.com/WVURAIL/radio-research-software/tree/main/examples/transients/bench) lists the other graphs and the changes.
 For classroom telescope work, start with the [DSPIRA software guide]({{ '/software/' | relative_url }}).
