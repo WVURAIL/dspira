@@ -14,9 +14,9 @@ if __name__ == '__main__':
             x11 = ctypes.cdll.LoadLibrary('libX11.so')
             x11.XInitThreads()
         except:
-            print "Warning: failed to XInitThreads()"
+            print("Warning: failed to XInitThreads()")
 
-from PyQt4 import Qt
+from PyQt5 import Qt
 from datetime import datetime
 from gnuradio import blocks
 from gnuradio import eng_notation
@@ -29,7 +29,7 @@ from gnuradio.filter import firdes
 from optparse import OptionParser
 import numpy as np
 import osmosdr
-import radio_astro
+from gnuradio import radio_astro
 import sip
 import sys
 import time
@@ -58,7 +58,10 @@ class spectrometer(gr.top_block, Qt.QWidget):
         self.top_layout.addLayout(self.top_grid_layout)
 
         self.settings = Qt.QSettings("GNU Radio", "spectrometer")
-        self.restoreGeometry(self.settings.value("geometry").toByteArray())
+        try:
+            self.restoreGeometry(self.settings.value("geometry"))
+        except TypeError:
+            pass
 
         ##################################################
         # Variables
@@ -78,7 +81,7 @@ class spectrometer(gr.top_block, Qt.QWidget):
         ##################################################
         # Blocks
         ##################################################
-        self.radio_astro_hdf5_sink_0 = radio_astro.hdf5_sink(vec_length, recfile, 'AZ: 180, EL: 30', freq - samp_rate/2, samp_rate/vec_length, 'testing az el etc')
+        self.radio_astro_hdf5_sink_0 = radio_astro.hdf5_sink(float, 1, vec_length, 'True', recfile, 'AZ: 180, EL: 30', freq - samp_rate/2, samp_rate/vec_length, 'testing az el etc')
         self.qtgui_vector_sink_f_0 = qtgui.vector_sink_f(
             vec_length,
             freq - samp_rate/2,
@@ -104,7 +107,7 @@ class spectrometer(gr.top_block, Qt.QWidget):
                   "magenta", "yellow", "dark red", "dark green", "dark blue"]
         alphas = [1.0, 1.0, 1.0, 1.0, 1.0,
                   1.0, 1.0, 1.0, 1.0, 1.0]
-        for i in xrange(1):
+        for i in range(1):
             if len(labels[i]) == 0:
                 self.qtgui_vector_sink_f_0.set_line_label(i, "Data {0}".format(i))
             else:
@@ -113,7 +116,7 @@ class spectrometer(gr.top_block, Qt.QWidget):
             self.qtgui_vector_sink_f_0.set_line_color(i, colors[i])
             self.qtgui_vector_sink_f_0.set_line_alpha(i, alphas[i])
         
-        self._qtgui_vector_sink_f_0_win = sip.wrapinstance(self.qtgui_vector_sink_f_0.pyqwidget(), Qt.QWidget)
+        self._qtgui_vector_sink_f_0_win = sip.wrapinstance(self.qtgui_vector_sink_f_0.qwidget(), Qt.QWidget)
         self.top_layout.addWidget(self._qtgui_vector_sink_f_0_win)
         self.qtgui_time_sink_x_0 = qtgui.time_sink_f(
         	vec_length, #size
@@ -126,7 +129,7 @@ class spectrometer(gr.top_block, Qt.QWidget):
         
         self.qtgui_time_sink_x_0.set_y_label('Amplitude', "")
         
-        self.qtgui_time_sink_x_0.enable_tags(-1, True)
+        self.qtgui_time_sink_x_0.enable_tags(True)
         self.qtgui_time_sink_x_0.set_trigger_mode(qtgui.TRIG_MODE_FREE, qtgui.TRIG_SLOPE_POS, 0.0, 0, 0, "")
         self.qtgui_time_sink_x_0.enable_autoscale(True)
         self.qtgui_time_sink_x_0.enable_grid(False)
@@ -149,7 +152,7 @@ class spectrometer(gr.top_block, Qt.QWidget):
         alphas = [1.0, 1.0, 1.0, 1.0, 1.0,
                   1.0, 1.0, 1.0, 1.0, 1.0]
         
-        for i in xrange(1):
+        for i in range(1):
             if len(labels[i]) == 0:
                 self.qtgui_time_sink_x_0.set_line_label(i, "Data {0}".format(i))
             else:
@@ -160,7 +163,7 @@ class spectrometer(gr.top_block, Qt.QWidget):
             self.qtgui_time_sink_x_0.set_line_marker(i, markers[i])
             self.qtgui_time_sink_x_0.set_line_alpha(i, alphas[i])
         
-        self._qtgui_time_sink_x_0_win = sip.wrapinstance(self.qtgui_time_sink_x_0.pyqwidget(), Qt.QWidget)
+        self._qtgui_time_sink_x_0_win = sip.wrapinstance(self.qtgui_time_sink_x_0.qwidget(), Qt.QWidget)
         self.top_layout.addWidget(self._qtgui_time_sink_x_0_win)
         self.osmosdr_source_0 = osmosdr.source( args="numchan=" + str(1) + " " + 'airspy=0,bias=0,pack=0' )
         self.osmosdr_source_0.set_sample_rate(samp_rate)
@@ -190,7 +193,7 @@ class spectrometer(gr.top_block, Qt.QWidget):
         self.blocks_multiply_conjugate_cc_0 = blocks.multiply_conjugate_cc(vec_length)
         self.blocks_message_debug_0 = blocks.message_debug()
         self.blocks_integrate_xx_0_0 = blocks.integrate_ff(int(display_integration*samp_rate/vec_length), vec_length)
-        self.blocks_integrate_xx_0 = blocks.integrate_ff(int((integration_time)*samp_rate/vec_length)/int(display_integration*samp_rate/vec_length), vec_length)
+        self.blocks_integrate_xx_0 = blocks.integrate_ff(int((integration_time)*samp_rate/vec_length)//int(display_integration*samp_rate/vec_length), vec_length)
         self.blocks_delay_0_0_0_0 = blocks.delay(gr.sizeof_gr_complex*1, 3*vec_length)
         self.blocks_delay_0_0_0 = blocks.delay(gr.sizeof_gr_complex*1, 2*vec_length)
         self.blocks_delay_0_0 = blocks.delay(gr.sizeof_gr_complex*1, vec_length)
@@ -327,8 +330,8 @@ class spectrometer(gr.top_block, Qt.QWidget):
 
 def main(top_block_cls=spectrometer, options=None):
 
-    from distutils.version import StrictVersion
-    if StrictVersion(Qt.qVersion()) >= StrictVersion("4.5.0"):
+    from packaging.version import Version as StrictVersion
+    if StrictVersion("4.5.0") <= StrictVersion(Qt.qVersion()) < StrictVersion("5.0.0"):
         style = gr.prefs().get_string('qtgui', 'style', 'raster')
         Qt.QApplication.setGraphicsSystem(style)
     qapp = Qt.QApplication(sys.argv)
@@ -340,7 +343,7 @@ def main(top_block_cls=spectrometer, options=None):
     def quitting():
         tb.stop()
         tb.wait()
-    qapp.connect(qapp, Qt.SIGNAL("aboutToQuit()"), quitting)
+    qapp.aboutToQuit.connect(quitting)
     qapp.exec_()
 
 
