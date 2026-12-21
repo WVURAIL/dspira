@@ -228,7 +228,7 @@ See [**Fundamentals of Radio Interferometry**](https://github.com/ratt-ru/foi-co
 
 Related material, best read in this order:
 
-* [Additive Interferometry Using Two DSPIRA Radio Horn Telescopes (view PDF)](https://github.com/WVURAIL/lightwork/blob/main/memos/memo-031.pdf): LightWork Memo 31. It measures the fringe pattern above with real horns. A solar transit on a 5.0 m baseline produced 0.043 rad spacing, compared with 0.042 rad predicted.
+* [Additive Interferometry Using Two DSPIRA Radio Horn Telescopes (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-031.pdf): LightWork Memo 31. It measures the fringe pattern above with real horns. A solar transit on a 5.0 m baseline produced 0.043 rad spacing, compared with 0.042 rad predicted.
 * [Setting up a 2 Horn Interferometer]({{ site.baseurl }}/SettingUp2HornInterferometer): building one and running it
 * [Interferometry]({{ site.baseurl }}/Interferometry): the rest of the interferometry material on this site
 * [Fourier Analysis]({{ site.baseurl }}/dsplab-fourier1/) and [Expert Mode]({{ site.baseurl }}/dsplab-fourier2/): the transforms this page uses
