@@ -94,3 +94,6 @@ exclude:
   # Written at the top of the checkout by tools/check_links.py. It is
   # gitignored, but a build after a local run would otherwise publish it.
   - link-report.md
+
+# A page whose front matter is not valid YAML stops the build (quote any value that holds a colon).
+strict_front_matter: true
