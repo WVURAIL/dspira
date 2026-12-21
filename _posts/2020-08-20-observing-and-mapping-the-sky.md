@@ -2,8 +2,8 @@
 layout: post
 usemathjax: true
 date:   2020-08-20
-title: "Observations - Mapping the Sky and Measuring the Rotation Curve"
-summary:  Reduce the data your telescope produces - a drift map of the sky, and the rotation curve of the Milky Way
+title: "Observations: Mapping the sky and measuring the rotation curve"
+summary: Reduce the data your telescope produces - a drift map of the sky, and the rotation curve of the Milky Way.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Observing']
 order: 7
@@ -20,7 +20,7 @@ Use this lab once the spectrometer works. It shows how to extract scientific res
 summer workshop, and it is the command-line route through the data.
 
 > Looking for the classroom version? The
-> [Velocity Curve of the Milky Way]({{ site.baseurl }}/Astronomy_VelocityCurve_Overview) lesson covers the same measurement.
+> [Velocity curve of the Milky Way]({{ site.baseurl }}/Astronomy_VelocityCurve_Overview) lesson covers the same measurement.
 > It uses student handouts and a spreadsheet instead of Python. Same physics, different audience. Read that one
 > if you are teaching this to a class; read this one if you want the pipeline.
 
@@ -193,7 +193,7 @@ python3 map_from_csv.py -d ~/my_observation_map/
 ```
 
 That draws the map in galactic coordinates and saves `gal_map.pdf`. Put several
-observations' csv files, with distinct names, in the same directory and
+observations' CSV files, with distinct names, in the same directory and
 they are combined into one map.
 
 A warning about dividing by zero is expected. Pixels you have not looked at yet
@@ -236,25 +236,25 @@ What we want is how fast hydrogen orbits the galactic center, as a function of
 how far out it is. What we measure is its speed along one line of sight.
 
 For this classroom model, use the original lab values of 8 kpc and 200 km/s.
-These are the Sun's distance from the Galactic center and the assumed circular speed there.
+These are the Sun's distance from the galactic center and the assumed circular speed there.
 Call them \\(R_0\\) and \\(V_0\\), respectively.
 The diagram labels the same quantities \\(R_e\\) and \\(V_e\\).
 
 ![The tangent point method]({{ site.baseurl }}/images/astronomy/galactic-rotation.png)
 
-Use the **tangent point method** in the Galactic plane, assuming circular motion.
+Use the **tangent point method** in the galactic plane, assuming circular motion.
 Use radial velocities relative to the local standard of rest (LSR).
 The Doppler conversion above gives an observer-frame velocity.
 Apply the LSR correction for your time and pointing once, unless the spectrum already uses that frame.
 
-Write longitude \\(l\\) as a signed angle about the Galactic center.
+Write longitude \\(l\\) as a signed angle about the galactic center.
 For example, 330° is −30°.
 Use only directions with \\(0 < |l| < 90^\circ\\).
 Choose the terminal velocity \\(v_{\rm t}\\) on the hydrogen emission profile.
 Use the positive edge in quadrant I and the negative edge in quadrant IV.
 
 At the tangent point the sightline is perpendicular to the radius.
-The right triangle in the diagram gives the **distance** from the Galactic center in either quadrant.
+The right triangle in the diagram gives the **distance** from the galactic center in either quadrant.
 
 $$
 R_l = R_0 |\sin l|
@@ -281,7 +281,7 @@ its mass in the visible disk would give you.**
 
 ---
 
-## A worked example: the Green Bank Telescope
+## A worked example: The Green Bank Telescope
 
 The 2017 DSPIRA cohort used a GNU Radio spectrometer at the **Green Bank Telescope**.
 The 19,280 integrations span about 10.70 hours from the first integration timestamp to the last.
@@ -299,9 +299,9 @@ The original lab had three empty sections: beam pattern measurement, horn improv
 
 Two of the three are covered elsewhere on this site:
 
-* Combining horns: [Setting up a 2 Horn Interferometer]({{ site.baseurl }}/SettingUp2HornInterferometer)
+* Combining horns: [Setting up a two-horn interferometer]({{ site.baseurl }}/SettingUp2HornInterferometer)
   and [Interferometry]({{ site.baseurl }}/Interferometry)
-* Horn variations: [Other Horn Designs]({{ site.baseurl }}/Other_Horn_Designs)
+* Horn variations: [Other horn designs]({{ site.baseurl }}/Other_Horn_Designs)
 
 Beam pattern measurement is genuinely missing. If you have measured one, that
 would be a good thing to contribute.

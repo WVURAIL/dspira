@@ -34,6 +34,8 @@ system images need a separate download location, linked from the lesson page.
    Use lowercase filenames with hyphens.
 6. Use `{{ '/assets/worksheets/<lesson-slug>/worksheet.pdf' | relative_url }}` for worksheet links.
 7. Start section headings at `##`. The layout supplies the page's main heading.
+   Write titles and headings in sentence case, with no closing period or colon.
+   End summaries and descriptions with a period.
 8. Describe images with useful alt text. Keep prose sentences at 20 words or fewer.
 9. Include author credit and source information. Preserve existing licenses and quoted material.
 10. Open a pull request against `main` and describe the classroom testing performed.

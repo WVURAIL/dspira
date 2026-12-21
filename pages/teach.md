@@ -11,7 +11,7 @@ lead: Choose an activity, review its materials, and prepare it for your class.
 | Your class has | Start here | Prepare first |
 |---|---|---|
 | A web browser | [Build a wave from harmonics]({{ '/fourier/' | relative_url }}) | Try removing a tone and drawing a wave. Audio is optional. |
-| Internet access and a calculator | [How Fast Are We Moving?]({{ '/HowFastAreWeMoving' | relative_url }}) | Choose a worksheet level and read the teacher notes. |
+| Internet access and a calculator | [How fast are we moving?]({{ '/HowFastAreWeMoving' | relative_url }}) | Choose a worksheet level and read the teacher notes. |
 | Computers with GNU Radio | [Signals and sound lab]({{ '/dsplab-intro/' | relative_url }}) | Follow the [current software guide]({{ '/software/' | relative_url }}) and test the first flowgraph. |
 | Time and workspace for construction | [Build a telescope]({{ '/start/#build' | relative_url }}) | Review parts, costs, tools, and software compatibility. |
 | A working horn telescope | [Observe the radio sky]({{ '/categories/observing/' | relative_url }}) | Check setup, calibration, and data storage. |

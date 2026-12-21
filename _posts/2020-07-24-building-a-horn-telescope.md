@@ -2,10 +2,10 @@
 permalink: /BuildingHornTelescope_Overview
 layout: post
 date:  2020-07-25
-title: What is Needed to Build a Horn Radio Telescope
-summary:  Overview of the different parts of a horn telescope
+title: What is needed to build a horn radio telescope
+summary: Overview of the different parts of a horn telescope.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Horn Construction']
+categories: ['Horn construction']
 order: 1
 keywords: ["parts list", "Airspy", "amplifier", "21 cm hydrogen line", "antenna"]
 meta_description: "Plan a horn radio telescope with this guide to the antenna, amplifier, receiver, and computer. Find links to DSPIRA construction lessons."
@@ -14,24 +14,24 @@ preparation: "Review the complete system before ordering parts. Choose a horn de
 ---
 A list of the components that are needed to build and operate a horn radio telescope system is presented below. Links to documentation and instructional videos are provided where applicable.
 
-Why does the horn have these dimensions? How do they relate to observing the 21 cm line? See [Horn Telescope Design (view PDF)]({{ site.baseurl }}/assets/lessons/horn-construction/horn-design.pdf){: .btn .btn-wvu-blue}
+Why does the horn have these dimensions? How do they relate to observing the 21 cm line? See [Horn telescope design (view PDF)]({{ site.baseurl }}/assets/lessons/horn-construction/horn-design.pdf){: .btn .btn-wvu-blue}
 
-## What's Needed for a Complete Horn Radio Telescope System
+## What's needed for a complete horn radio telescope system
    - the horn and antenna assembly
 
       * [Build the horn]({{ '/Horn_can' | relative_url }}) - the front end that collects radio waves.
       * [Assemble the can and antenna]({{ '/assemblingcan' | relative_url }}) - the back end containing the copper probe.
       * [Build the cradle and stand]({{ '/cradle-and-stand/' | relative_url }}) - the support for the complete antenna.
 
-   - a low noise amplifier (LNA)
+   - a low-noise amplifier (LNA)
    
-       All of the following work fine for use with the horn telescope. The DSPIRA LNA is the most stable and long lasting.
+       All of the following work fine for use with the horn telescope. The DSPIRA LNA is the most stable and long-lasting.
 
-      * Best option: the DSPIRA LNA – click on the [Detailed Information and Instructions Link]({{ site.baseurl }}/DetailedLNAInstructions)
+      * Best option: the DSPIRA LNA – click on the [Detailed information and instructions]({{ site.baseurl }}/DetailedLNAInstructions)
       * Next best option: [Low Noise Amplifier Filtered Hydrogen Line 1420 MHz LNA *32 dB* Gain LNA with Bias Tee](https://gpio.com/products/hydrogen-line-lna-with-bias-tee) 
-      * Next best option: [Nooelec SAWbird+ H1](https://www.nooelec.com/store/sdr/sdr-addons/sawbird-h1.html). This module combines a SAW filter and cascaded low-noise amplifiers for hydrogen line observations
+      * Next best option: [Nooelec SAWbird+ H1](https://www.nooelec.com/store/sdr/sdr-addons/sawbird-h1.html). This module combines a SAW filter and cascaded low-noise amplifiers for hydrogen line observations.
 
-   - an Airspy Software Defined Radio: [Airspy R2](https://airspy.com/airspy-r2) 
+   - an Airspy software-defined radio: [Airspy R2](https://airspy.com/airspy-r2) 
 
    - A coaxial cable (SMA male to SMA male, such as LMR-240) is needed to connect the LNA to the SDR.
 

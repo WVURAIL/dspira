@@ -2,10 +2,10 @@
 permalink: /Spectrometer_sourceblock_settings
 layout: post
 date:   2020-07-27
-title: Spectrometer Source Block Settings 
-summary:  Settings in spectrometer for different SDR's
+title: Spectrometer source block settings
+summary: Spectrometer settings for different SDRs.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Receiver Electronics']
+categories: ['Receiver electronics']
 order: 5
 keywords: ["RTL-SDR", "Airspy", "PlutoSDR", "LimeSDR", "gain", "bias tee", "sample rate"]
 meta_description: "Configure the source block in the DSPIRA spectrometer for your receiver. Find the device settings needed to collect radio astronomy data."
@@ -14,7 +14,7 @@ preparation: "Identify your receiver model first. Apply both sample-rate and fre
 ---
 
 
-The default source block settings in the `calibrated-spectrometer.grc` GNU Radio program are for the [Airspy R2](https://airspy.com/airspy-r2) SDR. A different SDR may require changes to the source and `samp_rate Variable` blocks. Sometimes the `freq Variable` block also needs changes. The settings for some common SDR's used with the horn telescopes are described below.
+The default source block settings in the `calibrated-spectrometer.grc` GNU Radio program are for the [Airspy R2](https://airspy.com/airspy-r2) SDR. A different SDR may require changes to the source and `samp_rate Variable` blocks. Sometimes the `freq Variable` block also needs changes. The settings for some common SDRs used with the horn telescopes are described below.
 
 > **Why `freq` sometimes has to change too.** The program records a band
 > `samp_rate` wide, centered on `freq`. The defaults are `freq` 1419 MHz and `samp_rate` 10e6.
@@ -58,7 +58,7 @@ Options:
 
     - An RTL-SDR has two limitations at this sample rate. Neither can be fixed in the flowgraph:
 
-        - The band covers only about ±230 km/s, clipping the line's faint wings. No region is guaranteed free of Galactic hydrogen for baseline fitting. Maps are good for seeing where the
+        - The band covers only about ±230 km/s, clipping the line's faint wings. No region is guaranteed free of galactic hydrogen for baseline fitting. Maps are good for seeing where the
           Milky Way is; treat the intensity numbers as indicative.
         - These SDRs produce a spurious tone at the band's exact center. At this tuning, it sits 0.1 MHz from the line. `map_hydrogen_drift.py` blanks a 120 kHz strip around it. The strip's proximity to the line costs roughly one quarter of the measured intensity. The comment on `DC_MASK_HALFWIDTH_HZ` in that
           script has the measured figures and the two ways to improve it.
@@ -120,4 +120,4 @@ Options:
         Use an [SMA female to female connector/adapter](https://www.data-alliance.net/sma-female-to-sma-female-adapter-coupler-gender-changer/) between the bias-T and LNA cable. Follow the diagram above.
 
 
-**Cable Hardware:** A coaxial cable (SMA male to SMA male, such as LMR-240) is needed to connect the LNA to the SDR. Typically a 10 ft length is adequate, but any length up to 25 ft should work fine.
+**Cable hardware:** A coaxial cable (SMA male to SMA male, such as LMR-240) is needed to connect the LNA to the SDR. Typically a 10 ft length is adequate, but any length up to 25 ft should work fine.

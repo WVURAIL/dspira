@@ -3,9 +3,9 @@ permalink: /TestingForPublicUse
 layout: post
 date:   2021-07-01
 title: Is the telescope good enough for the public?
-summary:  A WVU undergraduate tested the DSPIRA design against published values to see whether it holds up outside a classroom
+summary: A WVU undergraduate tested the DSPIRA design against published values to see whether it holds up outside a classroom.
 tags: ['School-Teachers', 'Students', 'Hobbyists']
-categories: ['Community Labs']
+categories: ['Community labs']
 order: 2
 keywords: ["undergraduate research", "poster"]
 meta_description: "Read about a WVU student project that tested the DSPIRA horn telescope against published measurements to assess its use outside the classroom."
@@ -24,7 +24,7 @@ either the sky is odd or the telescope is, and it is worth knowing which.
 [Study report (view PDF)]({{ site.baseurl }}/assets/lessons/telescope-research/public-use-report.pdf){: .btn .btn-wvu-blue}
 
 <figure class="lesson-video" id="video-LJhsqkWALcc">
-{% include youtube.html title="WVU SURE Symposium -- Testing the Effectiveness of the DSPIRA Radio Telescope for Public Use" url="https://www.youtube.com/watch?v=LJhsqkWALcc" video="LJhsqkWALcc" %}
+{% include youtube.html title="WVU SURE symposium: Testing the effectiveness of the DSPIRA radio telescope for public use" url="https://www.youtube.com/watch?v=LJhsqkWALcc" video="LJhsqkWALcc" %}
 </figure>
 
 Use this comparison to check your spectra while working through the [Observing]({{ '/categories/observing/' | relative_url }}) module.

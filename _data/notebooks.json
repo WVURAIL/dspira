@@ -1,7 +1,7 @@
 [
   {
     "id": "iq-quadrature-sampling",
-    "title": "I/Q Quadrature Sampling",
+    "title": "I/Q quadrature sampling",
     "url": "/iq/",
     "source": "lesson-examples/iq/iq-quadrature-sampling.ipynb",
     "summary": "Simulate mixing, filtering, and receiver imbalance.",
@@ -15,7 +15,7 @@
   },
   {
     "id": "interferometry",
-    "title": "Correlation and Interferometry",
+    "title": "Correlation and interferometry",
     "url": "/notebooks/interferometry/",
     "source": "lesson-examples/interferometry/interferometry.ipynb",
     "summary": "Explore convolution, autocorrelation, telescope beams, and interferometer fringes.",
@@ -29,7 +29,7 @@
   },
   {
     "id": "velocity-curve",
-    "title": "Galactic Velocity Curve Fit",
+    "title": "Galactic velocity curve fit",
     "url": "/notebooks/velocity-curve/",
     "source": "lesson-examples/velocity-curve/galactic_plane_sine_fit.ipynb",
     "summary": "Fit a sine curve to measured velocities and galactic longitudes.",
@@ -44,7 +44,7 @@
   },
   {
     "id": "gbt-drift",
-    "title": "Green Bank Telescope Drift Scan",
+    "title": "Green Bank Telescope drift scan",
     "url": "/notebooks/gbt-drift/",
     "source": "lesson-examples/gbt-drift/gbt_drift_scan.ipynb",
     "summary": "Read the 2017 observation and its ten preserved plots.",
@@ -60,7 +60,7 @@
   },
   {
     "id": "pulsar-simulation",
-    "title": "Pulsar Simulation",
+    "title": "Pulsar simulation",
     "url": "/notebooks/pulsar-simulation/",
     "repository": "WVURAIL/radio-research-software",
     "source": "examples/transients/pulsar-simulation.ipynb",
@@ -76,7 +76,7 @@
   },
   {
     "id": "pulsar-background-comparison",
-    "title": "Pulsar Background Comparison",
+    "title": "Pulsar background comparison",
     "url": "/notebooks/pulsar-background-comparison/",
     "repository": "WVURAIL/radio-research-software",
     "source": "examples/transients/pulsar-background-comparison.ipynb",
@@ -92,7 +92,7 @@
   },
   {
     "id": "pulsar-search-development",
-    "title": "Pulsar Search Development",
+    "title": "Pulsar search development",
     "url": "/notebooks/pulsar-search-development/",
     "repository": "WVURAIL/radio-research-software",
     "source": "examples/transients/pulsar-search-development.ipynb",
@@ -108,7 +108,7 @@
   },
   {
     "id": "bench-development",
-    "title": "Bench Data Comparison",
+    "title": "Bench data comparison",
     "url": "/notebooks/bench-development/",
     "repository": "WVURAIL/radio-research-software",
     "source": "examples/transients/bench/bench-development.ipynb",

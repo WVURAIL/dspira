@@ -2,8 +2,8 @@
 permalink: /HornOperation_runningSpectrometer
 layout: post
 date: 2020-07-25
-title: Running the Calibrated Spectrometer
-summary:  Instructions on how to use the calibrated-spectrometer.grc program in GNU Radio
+title: Running the calibrated spectrometer
+summary: Instructions on how to use the calibrated-spectrometer.grc program in GNU Radio.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Observing']
 order: 5
@@ -18,15 +18,15 @@ Current software uses `applications/spectrometry/calibrated-spectrometer.grc`. O
 The video shown [here](#video-50B2Uv-SoDY) explains the features in this program.
 
 <figure class="lesson-video" id="video-50B2Uv-SoDY">
-{% include youtube.html title="Radio Horn Operation - The DSPIRA Horn Spectrometer Environment" url="https://youtu.be/50B2Uv-SoDY" video="50B2Uv-SoDY" %}
+{% include youtube.html title="The DSPIRA horn spectrometer environment" url="https://youtu.be/50B2Uv-SoDY" video="50B2Uv-SoDY" %}
 </figure>
 
-## Before Starting The Program
+## Before starting the program
 
-The video [here](#video-Oo28QCEZe_g) explains how set up the horn and make adjustments to the user-defined settings referred to below.
+The video [here](#video-Oo28QCEZe_g) explains how to set up the horn and make adjustments to the user-defined settings referred to below.
 
 <figure class="lesson-video" id="video-Oo28QCEZe_g">
-{% include youtube.html title="Horn Operation: Setting Up a Horn" url="https://youtu.be/Oo28QCEZe_g" video="Oo28QCEZe_g" %}
+{% include youtube.html title="Setting up a horn" url="https://youtu.be/Oo28QCEZe_g" video="Oo28QCEZe_g" %}
 </figure>
 
    * Check the user-defined settings illustrated below. These are the `Variable` blocks in the upper right corner of the GNU Radio canvas.
@@ -52,7 +52,7 @@ The video [here](#video-Oo28QCEZe_g) explains how set up the horn and make adjus
    * CAUTION: Plug your laptop into power. Otherwise, it may enter sleep mode and stop the program during a long run. Change the power settings on your computer so that it never suspends or goes to sleep.
 
 
-## After Starting The Program
+## After starting the program
 
    * The first screen that appears looks like the following:
 
@@ -66,27 +66,27 @@ The video [here](#video-Oo28QCEZe_g) explains how set up the horn and make adjus
 
       - **NOTE: Press ENTER after each value so the program records it.**
 
-      - These parameters are included in the title, as described in the *Saving a Spectrum to a Data File* section below. This is also demonstrated in [this video.](#video-dWX0rRU99Z8).
+      - These parameters are included in the title, as described in the *Saving a spectrum to a data file* section below. This is also demonstrated in [this video.](#video-dWX0rRU99Z8).
 
 <figure class="lesson-video" id="video-dWX0rRU99Z8">
-{% include youtube.html title="Horn Operation: Saving Data with the DSPIRA Spectrometer" url="https://youtu.be/dWX0rRU99Z8" video="dWX0rRU99Z8" %}
+{% include youtube.html title="Saving data with the DSPIRA spectrometer" url="https://youtu.be/dWX0rRU99Z8" video="dWX0rRU99Z8" %}
 </figure>
 
    * The `Short Integration` option is good for quick observations and demonstrations. Once the pointing is settled, switch to `Long Integration` for a longer run with smoother data.
 
-   * The `Clipped Spectrum` is the better selection for most viewings. The `Full Spectrum` is good for demonstrating how the signal processing affects the spectrum. It also might be useful for the expert user who wants the full spectrum for some reason.
+   * The `Clipped Spectrum` is the better selection for most viewings. The `Full Spectrum` is good for demonstrating how the signal processing affects the spectrum. It also might be useful for the expert user who wants the full spectrum.
 
-## Saving a Spectrum to a Data File
+## Saving a spectrum to a data file
 
-   * [Video](#video-dWX0rRU99Z8) - describes how to save data
+   * [Video](#video-dWX0rRU99Z8) - describes how to save data.
 
    * Click `Capture Current Spectrum` to save the displayed spectrum as a .csv data file. The data file is written to the folder under the path in the `prefix` Variable box.
 
-   * Select `Writing to file` under `Write to csv File`. The program then creates a new file in the data folder after each integration period. For instance, if Long Integration is selected and is 10 s, then every 10 s a new file is written. So for a 20 minute run, a total of 120 files will be written to the data folder.
+   * Select `Writing to file` under `Write to csv File`. The program then creates a new file in the data folder after each integration period. For instance, if Long Integration is selected and set to 10 s, a new file is written every 10 s. So for a 20-minute run, a total of 120 files will be written to the data folder.
 
    Use this option for drift scans or unattended observations scheduled for later.
 
-   * Data File Format:
+   * Data file format:
       - The .csv format is a .txt data file that can be opened in any spreadsheet.
 
       - When opened in a spreadsheet, the data will appear in 2 columns. The first column contains frequency in MHz. The recorded band depends on your receiver settings. The second column is the signal.

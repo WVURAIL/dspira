@@ -3,9 +3,9 @@ permalink: /Ubuntu_Installation
 layout: post
 date:  2023-06-27
 title: Installing Ubuntu
-summary:  Details for partitioning a hard drive and installing Ubuntu OS on a Windows computer
+summary: How to partition a hard drive and install Ubuntu on a Windows computer.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Software Setup']
+categories: ['Software setup']
 order: 4
 keywords: ["Linux", "dual boot", "Windows", "partition"]
 meta_description: "Prepare a Windows computer to run Ubuntu for radio astronomy. Follow the DSPIRA guide to partitioning the drive and installing the system."
@@ -20,16 +20,16 @@ Use [Ubuntu's current installation guide](https://ubuntu.com/tutorials/install-u
 
 Installing Ubuntu on a Windows computer requires three steps. Partition the hard drive, create a bootable Ubuntu flash drive, and install Ubuntu on the partition:
 
-**A. Partition a Hard Drive** - Before installing Ubuntu on the hard disk, you need to partition the hard disk in Windows.
+**A. Partition a hard drive.** Before installing Ubuntu, partition the hard disk in Windows.
 
    NOTE: A hard drive with at least 250 GB is recommended.
    
-   Before proceeding, check that Device Encryption is OFF. (This is also known as Bitlocker.) For most Windows systems, this can be done as follows:
+   Before proceeding, check that Device Encryption is OFF. (This is also known as BitLocker.) For most Windows systems, this can be done as follows:
    * Boot up the computer in Windows.
    * Open the *Start* menu.
       * In the search box type "encryption".
-      * In the menu that pops up, click on *Manage Bitlocker*.
-      * Verify that it is off and turn off if needed.
+      * In the menu that pops up, click on *Manage BitLocker*.
+      * Verify that it is off, and turn it off if needed.
       * If you disable encryption, wait for Windows to finish decrypting the drive before proceeding. This could take some time.
 
    Now you are ready to partition the hard drive.
@@ -47,21 +47,21 @@ Installing Ubuntu on a Windows computer requires three steps. Partition the hard
       
    After the shrink process completes, a new unallocated space will be present in your drive. We’ll use this free space to install Ubuntu alongside Windows, as described below. 
 
-**B. Download Ubuntu 22.04 onto a Bootable Flashdrive**
+**B. Download Ubuntu 22.04 onto a bootable flash drive**
 
    1. You need to [download Ubuntu Desktop 22.04 ISO](http://releases.ubuntu.com/22.04/){:target="_blank"} onto the hard drive in Windows. You want to choose the Desktop version. It will take some time to download this file.
       
-   2. Download [BalenaEtcher](https://etcher.balena.io/){:target="_blank"} for Windows and install it if you don’t already have it.
+   2. Download [balenaEtcher](https://etcher.balena.io/){:target="_blank"} for Windows and install it if you don’t already have it.
 
-   3. Install a 32 GB or larger flash drive in the usb port.
+   3. Insert a 32 GB or larger flash drive in the USB port.
    
-   4. Run *BalenaEtcher*. Choose the Ubuntu 22.04.iso file as the image and the flash drive as the target. It will take some time for this to run.
+   4. Run *balenaEtcher*. Choose the Ubuntu 22.04 ISO file as the image and the flash drive as the target. It will take some time for this to run.
      
-**C. Install Ubuntu 22.04 Alongside Windows**
+**C. Install Ubuntu 22.04 alongside Windows**
 
    1. Turn off the computer. Place the bootable flash drive in the USB port. Turn on the computer, holding down the bootable key (F12) in order to boot from the Ubuntu USB bootable image.
 
-   2. On the first installation screen, select *Install Ubuntu* and hit Enter to start the installation process. Complete the prompts as needed.
+   2. On the first installation screen, select *Install Ubuntu* and press Enter to start the installation process. Complete the prompts as needed.
 
    3. After the installation is complete, you will restart the computer. Choose the Ubuntu option from the menu that appears.
 
@@ -71,6 +71,6 @@ Installing Ubuntu on a Windows computer requires three steps. Partition the hard
 
       **NOTE:** Most of the commands we use are entered in a *Terminal* window. We recommend adding the *Terminal* to your Favorites to be accessed easily.
    
-   6. With the time being correct, in a *Terminal* window type and enter `sudo apt update`. Then type and enter `sudo apt upgrade`. This will bring the Ubuntu installation up to date. 
+   6. Once the time is correct, open a *Terminal* window. Type and enter `sudo apt update`. Then type and enter `sudo apt upgrade`. This will bring the Ubuntu installation up to date. 
 
  The Ubuntu OS is now ready to use.

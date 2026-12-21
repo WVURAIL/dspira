@@ -8,7 +8,7 @@ lead: Choose a route that fits your equipment and interests.
 
 ## Try an activity {#try}
 
-[How Fast Are We Moving?]({{ '/HowFastAreWeMoving' | relative_url }}) explores orbital motion.
+[How fast are we moving?]({{ '/HowFastAreWeMoving' | relative_url }}) explores orbital motion.
 Choose the basic, advanced, or physics worksheet. You need internet access and a calculator.
 
 [Build a wave from harmonics]({{ '/fourier/' | relative_url }}) runs in a browser. Draw a waveform, change its frequency content and compare the result. Audio is optional.
@@ -26,8 +26,8 @@ Budget for several hundred dollars in parts. Prices vary; confirm current costs 
 The [starter kit]({{ '/kits/' | relative_url }}) supplies only the receiver and amplifier, subject to availability.
 
 1. Review [the complete parts overview]({{ '/BuildingHornTelescope_Overview' | relative_url }}).
-2. Build the antenna using [Horn Construction]({{ '/categories/horn-construction/' | relative_url }}).
-3. Choose the amplifier and receiver in [Receiver Electronics]({{ '/categories/receiver-electronics/' | relative_url }}).
+2. Build the antenna using [Horn construction]({{ '/categories/horn-construction/' | relative_url }}).
+3. Choose the amplifier and receiver in [Receiver electronics]({{ '/categories/receiver-electronics/' | relative_url }}).
 4. Check [software compatibility]({{ '/software/' | relative_url }}) before preparing your computer.
 5. Continue to [Observing]({{ '/categories/observing/' | relative_url }}) when the system is ready.
 

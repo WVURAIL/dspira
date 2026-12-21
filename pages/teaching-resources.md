@@ -44,7 +44,7 @@ Word comments and PowerPoint speaker notes include additional guidance.
 
 ## Plan a class
 
-Use the [Velocity Curve unit]({{ '/Astronomy_VelocityCurve_Overview' | relative_url }}) for a complete classroom sequence.
+Use the [Velocity curve unit]({{ '/Astronomy_VelocityCurve_Overview' | relative_url }}) for a complete classroom sequence.
 The [astronomy recordings]({{ '/Astronomy_Lecture_Recordings/' | relative_url }}) include thirteen slide decks.
 The [DSP recordings]({{ '/dsp' | relative_url }}) connect theory with laboratory exercises.
 

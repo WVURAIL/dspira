@@ -3,9 +3,9 @@ permalink: /WISRDUpdate
 layout: post
 date:   2020-12-17
 title: Cosmic rays and radio, at the WISRD lab
-summary:  A student group running the horn telescopes alongside a cosmic ray detector, looking for radio from air showers
+summary: A student group running the horn telescopes alongside a cosmic ray detector, looking for radio from air showers.
 tags: ['School-Teachers', 'Students', 'Hobbyists']
-categories: ['Community Labs']
+categories: ['Community labs']
 order: 1
 keywords: ["students", "detector"]
 meta_description: "See how the WISRD student lab uses horn telescopes with a cosmic ray detector. Explore its search for radio signals from air showers."

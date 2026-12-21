@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Notebook Examples
+title: Notebook examples
 permalink: /notebooks/
 eyebrow: Worked examples
 lead: Read Python examples, explore their plots, and download notebooks to try yourself.

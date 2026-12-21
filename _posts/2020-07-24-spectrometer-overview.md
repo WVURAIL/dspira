@@ -2,8 +2,8 @@
 permalink: /HornOperation_spectrometer_description
 layout: post
 date:   2020-07-24
-title: Horn Telescope Spectrometer Description
-summary:  Description of the calibrated-spectrometer.grc program features
+title: Horn telescope spectrometer description
+summary: Description of the calibrated-spectrometer.grc program features.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Observing']
 order: 4
@@ -19,24 +19,24 @@ Set up the horn. Cable the LNA to the Airspy, then connect the Airspy to the com
 [This video shows how to set up a horn and start the program.](#video-Oo28QCEZe_g)
 
 <figure class="lesson-video" id="video-Oo28QCEZe_g">
-{% include youtube.html title="Horn Operation: Setting Up a Horn" url="https://youtu.be/Oo28QCEZe_g" video="Oo28QCEZe_g" %}
+{% include youtube.html title="Setting up a horn" url="https://youtu.be/Oo28QCEZe_g" video="Oo28QCEZe_g" %}
 </figure>
 
 You can also watch [this video](#video-50B2Uv-SoDY), which describes these user interface features in detail.
 
 <figure class="lesson-video" id="video-50B2Uv-SoDY">
-{% include youtube.html title="Radio Horn Operation - The DSPIRA Horn Spectrometer Environment" url="https://youtu.be/50B2Uv-SoDY" video="50B2Uv-SoDY" %}
+{% include youtube.html title="The DSPIRA horn spectrometer environment" url="https://youtu.be/50B2Uv-SoDY" video="50B2Uv-SoDY" %}
 </figure>
 
-## **1.	Features of the *Spectrum* Tab**
+## 1. Features of the *Spectrum* tab
 
 ![spectrometer screen]({{ site.baseurl }}/images/observing/uncalibrated-spectrum.png)
 
-   * **Graphical Display** Boxes:
+   * **Graphical Display** boxes:
 
         - **Spectrum** graph – shows the signal vs. frequency spectrum, which is the primary focus of our investigations with a radio telescope.
 
-        - **System Heartbeat** – This is actually a histogram of signals being detected. During normal, this display should continuously jump up and down during a run. As long as its “beating,” things are good. If this graph looks frozen, then the program has probably stopped running, and you will need to restart the program.
+        - **System Heartbeat** – This is actually a histogram of signals being detected. During normal operation, this display should continuously jump up and down during a run. As long as it is “beating,” things are good. If this graph looks frozen, then the program has probably stopped running, and you will need to restart the program.
 
 
 
@@ -64,7 +64,7 @@ You can also watch [this video](#video-50B2Uv-SoDY), which describes these user 
            + The default setting for the shorter integration time is 0.4 s. 
 
         - **Long Integration**
-           + This is useful for when smoother data is desired. Usually the user will use the longer setting for targeted pointings where “good” data is needed.
+           + This is useful when you want smoother data. Use the longer setting for targeted pointings that need good data.
 
            + The default setting for the longer integration time is 10 s. 
 
@@ -72,10 +72,10 @@ You can also watch [this video](#video-50B2Uv-SoDY), which describes these user 
 
    * **Full or Clipped Spectrum**
 
-       - **Clipped spectrum** removes both ends of the spectrum: 1414 to 1415 MHz and 1423 to 1424 MHz. This removes distracting background features. See *The System Background Signal* in [What Can a Horn Telescope Measure?]({{ site.baseurl }}/HornOperation_Intro).
+       - **Clipped spectrum** removes both ends of the spectrum: 1414 to 1415 MHz and 1423 to 1424 MHz. This removes distracting background features. See *The system background signal* in [What can a horn telescope measure?]({{ site.baseurl }}/HornOperation_Intro).
 
 
-      - **Full spectrum** – This is self explanatory.
+      - **Full spectrum** – This keeps the whole recorded band.
 
    * **Capture Current Spectrum** button
 
@@ -85,14 +85,14 @@ You can also watch [this video](#video-50B2Uv-SoDY), which describes these user 
 
        - This option saves the spectrum to a new file after each integration period. It supports unattended data collection.
 
-       - See the video [Saving Data Using the *spectrometer_w_cal.grc* Program](#video-dWX0rRU99Z8).
+       - See the video [Saving data using the *spectrometer_w_cal.grc* program](#video-dWX0rRU99Z8).
 
 <figure class="lesson-video" id="video-dWX0rRU99Z8">
-{% include youtube.html title="Horn Operation: Saving Data with the DSPIRA Spectrometer" url="https://youtu.be/dWX0rRU99Z8" video="dWX0rRU99Z8" %}
+{% include youtube.html title="Saving data with the DSPIRA spectrometer" url="https://youtu.be/dWX0rRU99Z8" video="dWX0rRU99Z8" %}
 </figure>
 
 
-## **2.	Features of the *System Temp/Gain* Tab**
+## 2. Features of the *System Temp/Gain* tab
 
    ![System Temp/Gain screen]({{ site.baseurl }}/images/observing/system-temperature-and-gain.png)
 

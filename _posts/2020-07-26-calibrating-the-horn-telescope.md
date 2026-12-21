@@ -2,8 +2,8 @@
 permalink: /HornOperation_Calibration
 layout: post
 date:   2020-07-26
-title: How to Calibrate the Horn Telescope
-summary:  The procedure for calibrating the telescope using the calibrated spectrometer is outlined.
+title: How to calibrate the horn telescope
+summary: How to calibrate the telescope with the calibrated spectrometer.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Observing']
 order: 6
@@ -17,19 +17,19 @@ preparation: "Complete telescope setup and read the spectrometer controls. Warm 
 [Instructional video](#video-r8iYuaiFOd8) - Demonstrates steps for calibrating the horn telescope.
 
 <figure class="lesson-video" id="video-r8iYuaiFOd8">
-{% include youtube.html title="How to Calibrate a Horn Telescope" url="https://youtu.be/r8iYuaiFOd8" video="r8iYuaiFOd8" %}
+{% include youtube.html title="How to calibrate a horn telescope" url="https://youtu.be/r8iYuaiFOd8" video="r8iYuaiFOd8" %}
 </figure>
 
 Use the written procedure below as the current reference beside the video.
 Software checks confirm the reference-saving behavior described here. The full procedure still needs a recorded hardware check.
 
-## Some preliminary pointers: 
+## Some preliminary pointers
 
    * For the best results, after starting the program, allow the system to warm up for approximately 20 minutes before calibrating.
 
-   * Re-calibrations can be done any time during a viewing session. 
+   * You can recalibrate at any time during a viewing session. 
 
-   * For consistency, it is recommended to re-calibrate occasionally during a viewing session.
+   * For consistency, recalibrate occasionally during a viewing session.
 
 ## Procedure 
 
@@ -52,7 +52,7 @@ Software checks confirm the reference-saving behavior described here. The full p
 `Hot Calibration` and `Cold Calibration` continuously replace their respective references while selected.
 `Spectrum with Calibration` uses those saved references without replacing them.
 
-## Some More Things to Note: 
+## Some more things to note
 
    * After completing a calibration, the signal is in units of Kelvin (K). This sounds odd, but it is how radio astronomers quantify radio signals. (For most amateur applications, it is not necessary to get bogged down trying to understand why the units are Kelvin.)
 

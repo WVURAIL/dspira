@@ -196,6 +196,17 @@ with its reason.
 
 It only looks for horizontal overflow. It cannot assess appearance or detect overlapping text, poor contrast, or distorted images.
 
+## check_headings.py
+
+Checks that titles and headings use sentence case and have no closing period or colon.
+
+```bash
+python3 tools/check_headings.py               # a fraction of a second
+python3 tools/check_headings.py --self-test   # check the rules themselves
+```
+
+If it flags a real name, add the name to `tools/heading_names.txt`.
+
 ## check_math.py
 
 Checks that displayed equations render as displayed equations.

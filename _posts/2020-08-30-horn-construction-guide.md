@@ -2,10 +2,10 @@
 permalink: /Horn_Construction_Information
 layout: post
 date:   2020-08-30
-title: Horn Construction Information
-summary:  An overview of horn construction is described, with appropriate links
+title: Horn construction information
+summary: An overview of horn construction, with links to each step.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Horn Construction']
+categories: ['Horn construction']
 order: 2
 keywords: ["cost", "price", "parts", "Airspy", "amplifier", "receiver", "antenna", "stand"]
 meta_description: "Find plans and resources for building a DSPIRA horn telescope. Follow links to the antenna, amplifier, receiver, and computer setup guides."
@@ -21,19 +21,19 @@ A horn telescope consists of 3 major parts: the antenna, the support stand, and 
 
 The descriptions below link to purchasing information and assembly instructions for each part.
 
-## The Antenna
+## The antenna
     
-The antenna consists of the horn panels, a metal can, the wire probe, and a low noise amplifier.
+The antenna consists of the horn panels, a metal can, the wire probe, and a low-noise amplifier.
 
 The **horn panels and metal can** are assembled as a single unit.
 Follow the [horn assembly instructions]({{ '/Horn_can' | relative_url }})
 and the [can and antenna instructions]({{ '/assemblingcan' | relative_url }}).
 
-The **low noise amplifier** (LNA) connects to the antenna probe through an SMA connector. This connector belongs to the can assembly. (See above.) 
+The **low-noise amplifier** (LNA) connects to the antenna probe through an SMA connector. This connector belongs to the can assembly. (See above.) 
     
-Some options for obtaining a low noise amplifier include the following. All of these will work with the DSPIRA horn telescope and software.
+Some options for obtaining a low-noise amplifier include the following. All of these will work with the DSPIRA horn telescope and software.
 
-+ Best option: the DSPIRA LNA. WVU Professor Kevin Bandura designed this amplifier for a 1420 MHz radio telescope. This option requires ordering the circuit board and components, and then assembling the components by soldering. Details on ordering the parts and instructions on how to solder the circuit are provided [here.]({{ site.baseurl }}/DetailedLNAInstructions)
++ Best option: the DSPIRA LNA. WVU Professor Kevin Bandura designed this amplifier for a 1420 MHz radio telescope. This option requires ordering the circuit board and components, and then assembling the components by soldering. Details on ordering the parts and instructions on how to solder the circuit are provided [here]({{ site.baseurl }}/DetailedLNAInstructions).
 
     The parts for this circuit cost approximately $60.
 
@@ -42,7 +42,7 @@ Some options for obtaining a low noise amplifier include the following. All of t
 
 
 
-## The Support Stand 
+## The support stand
 
 The support stand described here is intended to be simple and affordable to anyone. It can be constructed out of standard lumber that can be found at any home improvement store.
 
@@ -53,9 +53,9 @@ Printable guides are available on that page.
 
 The cost of the parts is under $50.
   
-## The Back-end Electronics
+## The back-end electronics
 
-A **software defined radio** (SDR) digitizes the horn's radio signals. Digital signal processing software then processes those samples.
+A **software-defined radio** (SDR) digitizes the horn's radio signals. Digital signal processing software then processes those samples.
 
 The SDR we prefer is the [Airspy R2](https://airspy.com/airspy-r2), $169. This operates with a 10 MHz bandwidth and is the SDR that the DSPIRA software is coded for.
 
@@ -63,4 +63,4 @@ A less expensive option is the [Airspy Mini](https://airspy.com/airspy-mini/), $
 
 A coaxial cable (SMA male to SMA male, such as LMR-240) is needed to connect the LNA to the SDR. Refer to the diagram above. Typically a 10 ft length is adequate, but any length up to 25 ft should work fine.
 
-The SDR comes with a cable for plugging it into a USB port on the computer. The spectrometer program on the computer is run on GNU Radio, which is a free and open source software program. Information about setting up the computer with the necessary software can be found [here.]({{ site.baseurl }}/HornOperation_computerSystems)
+The SDR comes with a cable for plugging it into a USB port on the computer. The spectrometer program on the computer is run on GNU Radio, which is free and open-source software. Information about setting up the computer with the necessary software can be found [here]({{ site.baseurl }}/HornOperation_computerSystems).

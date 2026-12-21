@@ -2,10 +2,10 @@
 permalink: /PlutoSDR_installation
 layout: post
 date:   2021-08-04
-title: PlutoSDR software Installation 
-summary:  Steps for installing the PlutoSDR software on your computer
+title: Installing PlutoSDR software 
+summary: Steps for installing the PlutoSDR software on your computer.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Receiver Electronics']
+categories: ['Receiver electronics']
 order: 4
 keywords: ["Pluto SDR"]
 meta_description: "Install the software needed to use PlutoSDR with a DSPIRA telescope. Follow the setup steps to connect the receiver to your computer."

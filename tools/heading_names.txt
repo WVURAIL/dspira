@@ -1,0 +1,22 @@
+# Names that keep their capitals in titles and headings, one per line.
+C major
+Doppler
+Earth
+Fourier
+GNU Radio
+GNU Radio Companion
+Galaxy
+Gaussian
+Git
+Glen Langston
+Green Bank Telescope
+Loren Anderson
+Milky Way
+October
+Python
+Raspberry Pi
+Spectrum tab
+Stellarium
+Sun
+System Temp/Gain tab
+Ubuntu

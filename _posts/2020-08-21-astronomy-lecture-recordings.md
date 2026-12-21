@@ -1,8 +1,8 @@
 ---
 layout: post
 date:   2020-08-21
-title: "Astronomy Lecture Recordings"
-summary:  The astronomy lectures from the DSPIRA summer institute - six recordings and the slides - and where to read further
+title: "Astronomy lecture recordings"
+summary: The astronomy lectures from the DSPIRA summer institute - six recordings and the slides - and where to read further.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Astronomy']
 order: 8
@@ -19,13 +19,13 @@ institute, recorded. These university lectures were given to high school teacher
 They run in order and build on each other, but each stands on its own if you only
 want one.
 
-* [Astronomy Lecture 1](https://wvu.mediasite.com/Mediasite/Play/03a2e48acc71480d8671fe86e49fc8291d){: .btn .btn-wvu-blue}
-* [Astronomy Lecture 2](https://wvu.mediasite.com/Mediasite/Play/9a78180f099e42cb83f3e7dcc5ecaa901d){: .btn .btn-wvu-blue}
-* [Astronomy Lecture 3](https://wvu.mediasite.com/Mediasite/Play/1f5b8658b1e04f4e9aef71c9bf8d4d121d){: .btn .btn-wvu-blue}
-* **Astronomy Lecture 4**: a planetarium session, not recorded
-* [Astronomy Lecture 5](https://wvu.mediasite.com/Mediasite/Play/d474f6f0d1714acf9b89d1b884d30c551d){: .btn .btn-wvu-blue}
-* [Astronomy Lecture 6](https://wvu.mediasite.com/Mediasite/Play/720042133bd34738af0d92c296f562e31d){: .btn .btn-wvu-blue}
-* [Astronomy Lecture 7](https://wvu.mediasite.com/Mediasite/Play/751df502867e4704880ba31de01d026c1d){: .btn .btn-wvu-blue}
+* [Astronomy lecture 1](https://wvu.mediasite.com/Mediasite/Play/03a2e48acc71480d8671fe86e49fc8291d){: .btn .btn-wvu-blue}
+* [Astronomy lecture 2](https://wvu.mediasite.com/Mediasite/Play/9a78180f099e42cb83f3e7dcc5ecaa901d){: .btn .btn-wvu-blue}
+* [Astronomy lecture 3](https://wvu.mediasite.com/Mediasite/Play/1f5b8658b1e04f4e9aef71c9bf8d4d121d){: .btn .btn-wvu-blue}
+* **Astronomy lecture 4**: a planetarium session, not recorded
+* [Astronomy lecture 5](https://wvu.mediasite.com/Mediasite/Play/d474f6f0d1714acf9b89d1b884d30c551d){: .btn .btn-wvu-blue}
+* [Astronomy lecture 6](https://wvu.mediasite.com/Mediasite/Play/720042133bd34738af0d92c296f562e31d){: .btn .btn-wvu-blue}
+* [Astronomy lecture 7](https://wvu.mediasite.com/Mediasite/Play/751df502867e4704880ba31de01d026c1d){: .btn .btn-wvu-blue}
 
 The [DSP lecture recordings]({{ site.baseurl }}/dsp) are the other half of the
 institute, covering sampling, Fourier analysis and filters.
@@ -44,26 +44,26 @@ All thirteen, in the order they were given.
 
 ## Dr. Loren Anderson
 
-* [Units and Scales (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/units-and-scales.pdf){: .btn .btn-wvu-blue}
-* [Motion of the Sky (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/motion-of-the-sky.pdf){: .btn .btn-wvu-blue}
-* [Time and Planning Observations (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/time-and-planning-observations.pdf){: .btn .btn-wvu-blue}
+* [Units and scales (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/units-and-scales.pdf){: .btn .btn-wvu-blue}
+* [Motion of the sky (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/motion-of-the-sky.pdf){: .btn .btn-wvu-blue}
+* [Time and planning observations (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/time-and-planning-observations.pdf){: .btn .btn-wvu-blue}
 * [Gravity (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/gravity.pdf){: .btn .btn-wvu-blue}
-* [Dark Matter (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/dark-matter.pdf){: .btn .btn-wvu-blue}
-* [Galactic Rotation Curves (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/rotation-curves.pdf){: .btn .btn-wvu-blue}
+* [Dark matter (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/dark-matter.pdf){: .btn .btn-wvu-blue}
+* [Galactic rotation curves (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/rotation-curves.pdf){: .btn .btn-wvu-blue}
 
-Gravity, Dark Matter and Rotation Curves are the three that the
-[Velocity Curve unit]({{ site.baseurl }}/Astronomy_VelocityCurve_Overview) builds
+Gravity, dark matter, and rotation curves are the three that the
+[Velocity curve unit]({{ site.baseurl }}/Astronomy_VelocityCurve_Overview) builds
 toward. Start there if you teach that unit and want more physics background than the student handouts provide.
 
 ## Dr. D. J. Pisano
 
-* [Light and Telescopes (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/light-and-telescopes.pdf){: .btn .btn-wvu-blue}
-* [Doppler Effect and Telescopes (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/doppler-effect-and-telescopes.pdf){: .btn .btn-wvu-blue}
+* [Light and telescopes (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/light-and-telescopes.pdf){: .btn .btn-wvu-blue}
+* [Doppler effect and telescopes (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/doppler-effect-and-telescopes.pdf){: .btn .btn-wvu-blue}
 * [Stars (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/stars.pdf){: .btn .btn-wvu-blue}
-* [Stellar Evolution (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/stellar-evolution.pdf){: .btn .btn-wvu-blue}
+* [Stellar evolution (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/stellar-evolution.pdf){: .btn .btn-wvu-blue}
 * [Discovery of the Milky Way (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/discovery-of-the-milky-way.pdf){: .btn .btn-wvu-blue}
-* [All Galaxies Great and Small (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/all-galaxies-great-and-small.pdf){: .btn .btn-wvu-blue}
-* [Galaxy Interactions and Dark Matter (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/galaxy-interactions-and-dark-matter.pdf){: .btn .btn-wvu-blue}
+* [All galaxies great and small (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/all-galaxies-great-and-small.pdf){: .btn .btn-wvu-blue}
+* [Galaxy interactions and dark matter (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/galaxy-interactions-and-dark-matter.pdf){: .btn .btn-wvu-blue}
 
 ## Interactive activities
 

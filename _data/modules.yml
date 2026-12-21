@@ -13,30 +13,30 @@
 # Eleven modules became seven in August 2026. Four of the old ones existed only
 # to hold two lessons that were each filed under two names, and four more had
 # names that were hard to tell apart on the index (Telescope Hardware Setup,
-# Telescope Software Setup, Horn Operation, Telescope Operation). The old slugs
+# Telescope Software setup, Horn Operation, Telescope Operation). The old slugs
 # redirect; see categories/.
 # `group: telescope` puts a module in the numbered list on the home page.
-- category: Horn Construction
+- category: Horn construction
   group: telescope
   equipment: "Parts list, hand tools, and a suitable workspace."
   preparation: "Review the complete parts overview before cutting or assembling."
-  next_module: Receiver Electronics
+  next_module: Receiver electronics
   blurb: >-
     Foil-faced insulation board, aluminum tape, dimensional lumber, and a
     paint-thinner can for the throat. The finished stand is 75 cm across, so it
     fits through a classroom door.
   alt: A finished horn telescope on its wooden stand in a field.
 
-- category: Receiver Electronics
+- category: Receiver electronics
   group: telescope
   equipment: "An amplifier, SDR receiver, cables, and a compatible computer as required by the selected guide."
   preparation: "Choose components before assembly. Soldering tasks require appropriate supervision."
-  next_module: Software Setup
+  next_module: Software setup
   blurb: >-
     The amplifier affects telescope sensitivity. Take time to choose and assemble it carefully. Compare the DSPIRA board with ready-made options before ordering parts.
   alt: A soldering station set up for assembling the low-noise amplifier.
 
-- category: Software Setup
+- category: Software setup
   group: telescope
   equipment: "A computer with installation permissions; receiver hardware is needed for acquisition tests."
   preparation: "Check the software compatibility guide before changing your computer."
@@ -54,7 +54,7 @@
     Set up and calibrate your telescope, record spectra, and analyze observations of the Milky Way.
   alt: Two observers running a horn telescope from camp chairs in a field.
 
-- category: Digital Signal Processing
+- category: Digital signal processing
   equipment: "A computer with GNU Radio for labs; receiver exercises also need an SDR."
   preparation: "Start with the introductory lab before the later signal-processing exercises."
   next_module: Astronomy
@@ -69,7 +69,7 @@
     The part it is all for. Learn where to point and how hydrogen appears at 21 cm. Use a rotation curve to investigate dark matter.
   alt: Horn telescopes and a lit tent under a field of stars at Green Bank.
 
-- category: Community Labs
+- category: Community labs
   equipment: "Requirements vary by the linked project."
   preparation: "Read the project documentation before choosing equipment."
   blurb: >-

@@ -2,8 +2,8 @@
 permalink: /HowFastAreWeMoving
 layout: post
 date: 2020-07-24
-title: "How Fast Are We Moving?"
-summary:  Exploring how fast we are moving in the Milky Way Galaxy
+title: "How fast are we moving?"
+summary: Exploring how fast we are moving in the Milky Way Galaxy.
 tags: ['School-Teachers', 'Students', 'Hobbyists']
 categories: ['Astronomy']
 order: 3
@@ -13,21 +13,21 @@ equipment: "Internet access, a calculator, and the selected worksheet. No telesc
 no_telescope: "Choose a worksheet and use a calculator to estimate Earth’s orbital speed."
 preparation: "Choose the basic, advanced, or physics version. Read the teacher notes and check the mathematics required by your selection."
 ---
-This lesson is designed at three different levels.  Each is mainly after the students being able to determine the speed of the Earth around the Sun.  
+This lesson is designed at three different levels.  In each, students determine the speed of the Earth around the Sun.  
 
-[Basic Version (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-motion/basic.pdf){: .btn .btn-wvu-blue}
+[Basic version (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-motion/basic.pdf){: .btn .btn-wvu-blue}
 The basic version introduces the task directly. Students find some information online.
 
-[Advanced Version (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-motion/advanced.pdf){: .btn .btn-wvu-blue}
+[Advanced version (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-motion/advanced.pdf){: .btn .btn-wvu-blue}
 The advanced version asks students to reason through the problem before searching online. The outcome is the same.
 
-[Physics Version (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-motion/physics.pdf){: .btn .btn-wvu-blue}
+[Physics version (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-motion/physics.pdf){: .btn .btn-wvu-blue}
 This version suits students familiar with universal gravitation and circular motion.
 
-[Teacher Notes (view PDF)]({{ site.baseurl }}/assets/lessons/earth-motion/teacher-notes.pdf){: .btn .btn-wvu-blue}
+[Teacher notes (view PDF)]({{ site.baseurl }}/assets/lessons/earth-motion/teacher-notes.pdf){: .btn .btn-wvu-blue}
 
 <figure class="lesson-video" id="video-uZ9iNsjyw7k">
-{% include youtube.html title="How Fast Are We Moving - Things to expect from students" url="https://www.youtube.com/watch?v=uZ9iNsjyw7k&amp;feature=youtu.be" video="uZ9iNsjyw7k" %}
+{% include youtube.html title="How fast are we moving? Things to expect from students" url="https://www.youtube.com/watch?v=uZ9iNsjyw7k&amp;feature=youtu.be" video="uZ9iNsjyw7k" %}
 </figure>
 
-This video discusses common difficulties experienced during this activity in the past.
+This video discusses common difficulties with this activity.

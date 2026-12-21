@@ -3,9 +3,9 @@ permalink: /RaspberryPi
 layout: post
 date:  2021-07-01
 title: Raspberry Pi
-summary:  Details for setting up Raspberry Pi for Radio Astronomy
+summary: How to set up a Raspberry Pi for radio astronomy.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
-categories: ['Software Setup']
+categories: ['Software setup']
 order: 10
 keywords: ["Ubuntu", "Linux"]
 meta_description: "Set up a Raspberry Pi for DSPIRA radio astronomy. Find supported devices, Ubuntu installation steps, remote access tips, and software links."
@@ -17,18 +17,18 @@ preparation: "Choose an image or manual installation. Check device and image req
 Raspberry Pis are inexpensive. Newer models can handle the GNU Radio signal processing needed for radio astronomy. 
 
 
-  - [Supported Raspberry Pi Devices](#supported-raspberry-pi-devices)
+  - [Supported Raspberry Pi devices](#supported-raspberry-pi-devices)
   - [Installing Ubuntu image with radio astronomy preinstalled on a Raspberry Pi](#installing-ubuntu-image-with-radio-astronomy-preinstalled-on-a-raspberry-pi)
   - [Setting OS and installing software from scratch](#setting-os-and-installing-software-from-scratch)
     - [Operating system requirement](#operating-system-requirement)
     - [Installing Ubuntu on Raspberry Pi](#installing-ubuntu-on-raspberry-pi)
       - [Prerequisites](#prerequisites)
-    - [Post OS Installation actions](#post-os-installation-actions)
+    - [After installing the OS](#post-os-installation-actions)
       - [Interacting with the Raspberry Pi](#interacting-with-the-raspberry-pi)
       - [Installing DSPIRA software](#installing-dspira-software)
 
 
-## Supported Raspberry Pi Devices
+## Supported Raspberry Pi devices
 
 These historical examples use at least 4 GB of RAM. The [Raspberry Pi 400](https://www.raspberrypi.com/products/raspberry-pi-400-unit/) has 4 GB.
 Check the selected operating system's requirements. The current DSPIRA release still needs a Raspberry Pi hardware test.
@@ -37,18 +37,18 @@ Check the selected operating system's requirements. The current DSPIRA release s
 
 
 ## Installing Ubuntu image with radio astronomy preinstalled on a Raspberry Pi
-This image requires a minimum of 16GB of space on the SD card. 
+This image requires a minimum of 16 GB of space on the SD card. 
 1. Download the image [here](https://drive.google.com/file/d/1KzfgMEwgwTTZUaCeNR5kRgLj9MfMKyAh/view?usp=sharing)
 2. Unzip the `.zip` file.
 3. Use [Raspberry Pi Imager](https://www.raspberrypi.com/software/) to install this image.
-   1. Insert SD card into your card reader on your computer
-   2. Open Raspberry Pi imager.
+   1. Insert the SD card into your computer's card reader.
+   2. Open Raspberry Pi Imager.
    3. Click `Choose OS`, and choose `Use Custom`. 
-   4. Select the correct image file downloaded in step 1 and 2 from your system.
+   4. Select the correct image file from steps 1 and 2.
    5. Click `Choose storage` and select your inserted SD card.
-   6. Click write. 
+   6. Click `Write`. 
    7. More info [here](https://www.raspberrypi.com/documentation/computers/getting-started.html) and a [video](#video-ntaXWS8Lk34)
-4. Insert SD card to Raspberry Pi and power it up.
+4. Insert the SD card into the Raspberry Pi and power it up.
 5. The default user name is `pi`, with password `raspberry`. Change the password after first boot. 
 
 <figure class="lesson-video" id="video-ntaXWS8Lk34">
@@ -56,41 +56,41 @@ This image requires a minimum of 16GB of space on the SD card.
 </figure>
 
 
-## Setting OS and installing software from scratch.
+## Setting up the OS and installing software from scratch {#setting-os-and-installing-software-from-scratch}
 
 Use the sections below to choose an operating system, install Ubuntu, and set up the radio astronomy software.
 ### Operating system requirement
 
-1. Ubuntu for Raspberry Pi [Click here for more Info](https://ubuntu.com/raspberry-pi)
+1. Ubuntu for Raspberry Pi [More about Ubuntu on the Raspberry Pi](https://ubuntu.com/raspberry-pi)
 
 This historical setup guide describes older GNU Radio versions. For the maintained library and classroom applications, use the [software guide]({{ '/software/' | relative_url }}).
 
 ### Installing Ubuntu on Raspberry Pi
 #### Prerequisites
 
-1. Support Raspberry Pi
-2. A microSD card (9GB minimum, 16GB recommended)
+1. A supported Raspberry Pi
+2. A microSD card (9 GB minimum, 16 GB recommended)
 3. A computer with a microSD card drive
 4. A USB-C power supply suitable for your Raspberry Pi
-5. A monitor with an HDMI interface (Optionally for installing Ubuntu Server)
-6. A micro HDMI cable (Optionally for installing Ubuntu Server)
-7. A USB keyboard and mouse (Optionally for installing Ubuntu Server)
+5. A monitor with an HDMI interface (optional, for installing Ubuntu Server)
+6. A micro HDMI cable (optional, for installing Ubuntu Server)
+7. A USB keyboard and mouse (optional, for installing Ubuntu Server)
 
 [Instructions from Ubuntu to install the OS on the Raspberry Pi 4](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#1-overview){:target="_blank"}
 
-_NOTE_: Firstly, for Ubuntu desktop a monitor and mouse and keyboard is required. For command-line access without Ubuntu's desktop interface, install Ubuntu Server. See [instruction for Ubuntu server installation here](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#1-overview){:target="_blank"}. Secondly, Raspberry Pi is built on an ARM based architecture  any version of Ubuntu will not work. The OS has to specific to the Pi.
+**Note:** Ubuntu Desktop needs a monitor, mouse, and keyboard. For command-line access without Ubuntu's desktop interface, install Ubuntu Server. See the [Ubuntu Server installation instructions](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#1-overview){:target="_blank"}. The Raspberry Pi uses an ARM processor, so use a version of Ubuntu made for the Pi.
 
-### Post OS Installation actions: 
+### After installing the OS {#post-os-installation-actions}
 
 #### Interacting with the Raspberry Pi
 
-1. Using a monitor and mouse and keyboard like any other desktop. 
+1. Use a monitor, mouse, and keyboard, like any other desktop.
 2. Using SSH:
-   1. This method can be used on any machine with ssh server enabled.
-   2. Install X server on your computer. [VcXsrv](https://sourceforge.net/projects/vcxsrv/){:target="_blank"} on windows and [XQuartz](https://www.xquartz.org/){:target="_blank"} for macOS. 
-   3. Power up the Raspberry Pi and connect your computer via ethernet cable
-   4. First we need to determine the IP address of the raspberry PI: [How to determine Raspberry PI IP address](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address){:target="_blank"}
-   5. If the determined IP address is `<IP address>` then in the terminal type `ssh -Y pi@<IP address>`
+   1. This method can be used on any machine with an SSH server enabled.
+   2. Install an X server on your computer. [VcXsrv](https://sourceforge.net/projects/vcxsrv/){:target="_blank"} on Windows and [XQuartz](https://www.xquartz.org/){:target="_blank"} for macOS. 
+   3. Power up the Raspberry Pi and connect your computer with an Ethernet cable.
+   4. First, determine the IP address of the Raspberry Pi: [How to determine Raspberry Pi IP address](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address){:target="_blank"}
+   5. If the determined IP address is `<IP address>` then, in the terminal, type `ssh -Y pi@<IP address>`
    6. More info on SSH [here](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh){:target="_blank"}
 3. Using PuTTY on Windows: 
    1. [Download PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/){:target="_blank"}.

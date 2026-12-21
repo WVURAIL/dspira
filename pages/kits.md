@@ -27,5 +27,5 @@ Review [the complete parts overview]({{ '/BuildingHornTelescope_Overview' | rela
 The lab will confirm availability, eligibility, any costs, shipping arrangements, and expected timing by email.
 Please wait for confirmation before relying on a kit for a scheduled class.
 
-If kits are unavailable, [Receiver Electronics]({{ '/categories/receiver-electronics/' | relative_url }}) lists parts and suppliers.
+If kits are unavailable, [Receiver electronics]({{ '/categories/receiver-electronics/' | relative_url }}) lists parts and suppliers.
 [Start a telescope build]({{ '/start/#build' | relative_url }}) when your parts and software plan are ready.

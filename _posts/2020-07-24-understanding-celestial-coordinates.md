@@ -2,8 +2,8 @@
 permalink: /A2UnderstandingCeleCoords
 layout: post
 date: 2020-07-23
-title: "Astronomy Activity : Understanding Celestial Coordinate Systems"
-summary:  A quick introduction to different coordinate systems used in astronomy
+title: "Understanding celestial coordinate systems"
+summary: A quick introduction to different coordinate systems used in astronomy.
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Astronomy']
 order: 2
@@ -14,41 +14,41 @@ no_telescope: "Use the student worksheet to compare two ways of describing a sta
 preparation: "Read the teacher notes before introducing celestial coordinates. Select the video clips that support your worksheet discussion."
 ---
 
-[Student Activity Document (view PDF)]({{ site.baseurl }}/assets/worksheets/observation-planning/coordinate-systems.pdf){: .btn .btn-wvu-blue}
+[Student activity document (view PDF)]({{ site.baseurl }}/assets/worksheets/observation-planning/coordinate-systems.pdf){: .btn .btn-wvu-blue}
 
-[Teacher Notes (view PDF)]({{ site.baseurl }}/assets/lessons/observation-planning/coordinate-systems-teacher-notes.pdf){: .btn .btn-wvu-blue}
+[Teacher notes (view PDF)]({{ site.baseurl }}/assets/lessons/observation-planning/coordinate-systems-teacher-notes.pdf){: .btn .btn-wvu-blue}
 
-The following are videos from Dr. Loren Anderson AT West Virginia University's Astronomy department.  
-They are short clips from the his 2nd lecture given to the DSPIRA Teachers during July 2019.
+The following are videos from Dr. Loren Anderson at West Virginia University's Department of Physics and Astronomy.  
+They are short clips from the second lecture given to the DSPIRA teachers in July 2019.
 
-## Intro to Motion in the Sky
+## Intro to motion in the sky
 
 <figure class="lesson-video" id="video-wUNDoUoDrCg">
-{% include youtube.html title="DSPIRA Astro Lect2.1 Intro to Earth's Motion" url="https://www.youtube.com/watch?v=wUNDoUoDrCg" video="wUNDoUoDrCg" %}
+{% include youtube.html title="Astronomy lecture 2.1: Introduction to Earth's motion" url="https://www.youtube.com/watch?v=wUNDoUoDrCg" video="wUNDoUoDrCg" %}
 </figure>
 
-## The Celestial Sphere
+## The celestial sphere
 
 <figure class="lesson-video" id="video-d8BcwK5nlos">
-{% include youtube.html title="DSPIRA Astro Lect 2.2 The Celestial Sphere" url="https://www.youtube.com/watch?v=d8BcwK5nlos" video="d8BcwK5nlos" %}
+{% include youtube.html title="Astronomy lecture 2.2: The celestial sphere" url="https://www.youtube.com/watch?v=d8BcwK5nlos" video="d8BcwK5nlos" %}
 </figure>
 
-## Earth's Motion and Star Trails
+## Earth's motion and star trails
 
 <figure class="lesson-video" id="video-_L1R1VnMeD4">
-{% include youtube.html title="DSPIRA Astro Lect2.3 Earth's Motion" url="https://www.youtube.com/watch?v=_L1R1VnMeD4" video="_L1R1VnMeD4" %}
+{% include youtube.html title="Astronomy lecture 2.3: Earth's motion" url="https://www.youtube.com/watch?v=_L1R1VnMeD4" video="_L1R1VnMeD4" %}
 </figure>
 
-## More Celestial Sphere
+## More on the celestial sphere {#more-celestial-sphere}
 
 <figure class="lesson-video" id="video-UpYt7238p5g">
-{% include youtube.html title="DSPIRA Astro Lect2.4 Celestial Sphere and Star Paths" url="https://www.youtube.com/watch?v=UpYt7238p5g" video="UpYt7238p5g" %}
+{% include youtube.html title="Astronomy lecture 2.4: Celestial sphere and star paths" url="https://www.youtube.com/watch?v=UpYt7238p5g" video="UpYt7238p5g" %}
 </figure>
 
-## Discussion of Common Misconceptions
+## Discussion of common misconceptions
 
 <figure class="lesson-video" id="video-nfonuosoHUk">
-{% include youtube.html title="DSPIRA Astro Lect2.5 Misconceptions Explained" url="https://www.youtube.com/watch?v=nfonuosoHUk" video="nfonuosoHUk" %}
+{% include youtube.html title="Astronomy lecture 2.5: Misconceptions explained" url="https://www.youtube.com/watch?v=nfonuosoHUk" video="nfonuosoHUk" %}
 </figure>
 
 
