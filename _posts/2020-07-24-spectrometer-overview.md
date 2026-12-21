@@ -28,6 +28,12 @@ You can also watch [this video](#video-50B2Uv-SoDY), which describes these user 
 {% include youtube.html title="The DSPIRA horn spectrometer environment" url="https://youtu.be/50B2Uv-SoDY" video="50B2Uv-SoDY" %}
 </figure>
 
+For a shorter introduction to the display, watch this video.
+
+<figure class="lesson-video" id="video-zY9FtLCVhnY">
+{% include youtube.html title="Introduction to the spectrometer display" url="https://www.youtube.com/watch?v=zY9FtLCVhnY" video="zY9FtLCVhnY" %}
+</figure>
+
 ## 1. Features of the *Spectrum* tab
 
 ![spectrometer screen]({{ site.baseurl }}/images/observing/uncalibrated-spectrum.png)

@@ -31,3 +31,15 @@ This version suits students familiar with universal gravitation and circular mot
 </figure>
 
 This video discusses common difficulties with this activity.
+
+## Going further
+
+Earth's orbit is only part of our motion. These clips look at the Sun's motion through the Milky Way and our galaxy's motion through space.
+
+<figure class="lesson-video" id="video-tNKDSRlVfG4">
+{% include youtube.html title="Astronomy lecture 1.6: Age of the universe and cosmic motion" url="https://www.youtube.com/watch?v=tNKDSRlVfG4" video="tNKDSRlVfG4" %}
+</figure>
+
+<figure class="lesson-video" id="video-CwH5WihhmKs">
+{% include youtube.html title="Astronomy lecture 1.7: The Sun's extra motion" url="https://www.youtube.com/watch?v=CwH5WihhmKs" video="CwH5WihhmKs" %}
+</figure>

@@ -33,3 +33,13 @@ Older videos call the program `spectrometer_w_cal.grc`; the current application 
 <figure class="lesson-video" id="video-Oo28QCEZe_g">
 {% include youtube.html title="Setting up a horn" url="https://youtu.be/Oo28QCEZe_g" video="Oo28QCEZe_g" %}
 </figure>
+
+## Find north and south
+
+You need a north-south line to know where the telescope is pointing.
+This video finds one with the Sun and the shadow of a plumb line.
+A compass also works if you correct it for magnetic declination.
+
+<figure class="lesson-video" id="video-GIz4Kjw8G8Q">
+{% include youtube.html title="Finding a north-south line on a sunny day" url="https://www.youtube.com/watch?v=GIz4Kjw8G8Q" video="GIz4Kjw8G8Q" %}
+</figure>

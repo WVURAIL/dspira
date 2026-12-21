@@ -30,6 +30,27 @@ want one.
 The [DSP lecture recordings]({{ site.baseurl }}/dsp) are the other half of the
 institute, covering sampling, Fourier analysis and filters.
 
+## Short clips for class
+
+The DSPIRA channel has seven clips from the first astronomy lecture, each under ten minutes. The player runs them in order.
+
+<figure class="lesson-video" id="video-astronomy-lecture-1">
+{% include youtube.html title="Astronomy lecture 1, in seven clips" url="https://www.youtube.com/watch?v=jeoaM_rI9w0" video="jeoaM_rI9w0" next="mtCLVlTh71c,jjYFyfV8J3s,C9nR4LiacXQ,X-UVIRgUp_8,tNKDSRlVfG4,CwH5WihhmKs" %}
+</figure>
+
+1. [Introduction to radio astronomy and hydrogen spectra](https://www.youtube.com/watch?v=jeoaM_rI9w0)
+2. [Units and scientific notation](https://www.youtube.com/watch?v=mtCLVlTh71c)
+3. [Where are we in the universe?](https://www.youtube.com/watch?v=jjYFyfV8J3s)
+4. [Structure of the Milky Way](https://www.youtube.com/watch?v=C9nR4LiacXQ)
+5. [Scale of the universe and our place in it](https://www.youtube.com/watch?v=X-UVIRgUp_8)
+6. [Age of the universe and cosmic motion](https://www.youtube.com/watch?v=tNKDSRlVfG4)
+7. [The Sun's extra motion](https://www.youtube.com/watch?v=CwH5WihhmKs)
+
+Clips from later lectures appear in the lessons that use them:
+
+* [Understanding celestial coordinates]({{ site.baseurl }}/A2UnderstandingCeleCoords): sky motion, latitude, and the zodiac
+* [The Milky Way Galaxy]({{ site.baseurl }}/Astro_MWG): galactic coordinates and rotation
+
 ## Who gave them
 
 **Dr. Loren Anderson**, WVU Department of Physics and Astronomy. Topics include units, scales, sky motion, observation planning, time, gravity, dark matter, and rotation curves.

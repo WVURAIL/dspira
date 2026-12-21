@@ -66,6 +66,20 @@ Students look up basic information about the Milky Way online. They also take a 
 
 Student activity: [Introduction to the Milky Way: What can we see? Student worksheet (view PDF)]({{ site.baseurl }}/assets/worksheets/milky-way/introduction.pdf)
 
+The first two clips describe our galaxy and our place in it. The third explains galactic coordinates and quadrants, which the worksheet asks about.
+
+<figure class="lesson-video" id="video-jjYFyfV8J3s">
+{% include youtube.html title="Astronomy lecture 1.3: Where are we in the universe?" url="https://www.youtube.com/watch?v=jjYFyfV8J3s" video="jjYFyfV8J3s" %}
+</figure>
+
+<figure class="lesson-video" id="video-C9nR4LiacXQ">
+{% include youtube.html title="Astronomy lecture 1.4: Structure of the Milky Way" url="https://www.youtube.com/watch?v=C9nR4LiacXQ" video="C9nR4LiacXQ" %}
+</figure>
+
+<figure class="lesson-video" id="video-pDsempnAwWA">
+{% include youtube.html title="Astronomy lecture 5.1: Galactic rotation" url="https://www.youtube.com/watch?v=pDsempnAwWA" video="pDsempnAwWA" %}
+</figure>
+
 <div id="5-introduction-to-the-milky-way---what-cant-we-see"></div>
 
 ## 5. Introduction to the Milky Way: What can't we see?

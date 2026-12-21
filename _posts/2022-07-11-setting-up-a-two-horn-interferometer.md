@@ -64,7 +64,7 @@ Set up and run a two-horn interferometer with a Lime SDR and GNU Radio. The GNU 
    - Assemble 2 horns as would be done for a single horn observation.
    - For an east-west baseline, align the horns in parallel toward the same sky position (e.g. the transiting Sun). 
    - Here are some tips:
-     - Sometime before doing interferometry, establish the N-S direction marking the shadow of a vertical pole when the Sun transits.
+     - Sometime before doing interferometry, establish the N-S direction marking the shadow of a vertical pole when the Sun transits. [This video]({{ site.baseurl }}/Telescope_Setup#find-north-and-south) shows the method.
      - For an east-west baseline, use a large compass or square. Mark the east-west direction perpendicular to north-south. A tape measure or string can be useful for doing this.
    
 4. Setting up the electrical connections (refer to the photo above)
