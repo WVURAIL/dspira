@@ -51,7 +51,7 @@ All thirteen, in the order they were given.
 * [Dark matter (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/dark-matter.pdf){: .btn .btn-wvu-blue}
 * [Galactic rotation curves (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/rotation-curves.pdf){: .btn .btn-wvu-blue}
 
-Gravity, Dark Matter and Rotation Curves are the three that the
+Gravity, dark matter, and rotation curves are the three that the
 [Velocity curve unit]({{ site.baseurl }}/Astronomy_VelocityCurve_Overview) builds
 toward. Start there if you teach that unit and want more physics background than the student handouts provide.
 

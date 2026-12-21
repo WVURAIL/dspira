@@ -32,11 +32,11 @@ You can also watch [this video](#video-50B2Uv-SoDY), which describes these user 
 
 ![spectrometer screen]({{ site.baseurl }}/images/observing/uncalibrated-spectrum.png)
 
-   * **Graphical Display** Boxes:
+   * **Graphical Display** boxes:
 
         - **Spectrum** graph – shows the signal vs. frequency spectrum, which is the primary focus of our investigations with a radio telescope.
 
-        - **System Heartbeat** – This is actually a histogram of signals being detected. During normal, this display should continuously jump up and down during a run. As long as its “beating,” things are good. If this graph looks frozen, then the program has probably stopped running, and you will need to restart the program.
+        - **System Heartbeat** – This is actually a histogram of signals being detected. During normal operation, this display should continuously jump up and down during a run. As long as it is “beating,” things are good. If this graph looks frozen, then the program has probably stopped running, and you will need to restart the program.
 
 
 
@@ -64,7 +64,7 @@ You can also watch [this video](#video-50B2Uv-SoDY), which describes these user 
            + The default setting for the shorter integration time is 0.4 s. 
 
         - **Long Integration**
-           + This is useful for when smoother data is desired. Usually the user will use the longer setting for targeted pointings where “good” data is needed.
+           + This is useful when you want smoother data. Use the longer setting for targeted pointings that need good data.
 
            + The default setting for the longer integration time is 10 s. 
 
@@ -75,7 +75,7 @@ You can also watch [this video](#video-50B2Uv-SoDY), which describes these user 
        - **Clipped spectrum** removes both ends of the spectrum: 1414 to 1415 MHz and 1423 to 1424 MHz. This removes distracting background features. See *The system background signal* in [What can a horn telescope measure?]({{ site.baseurl }}/HornOperation_Intro).
 
 
-      - **Full spectrum** – This is self explanatory.
+      - **Full spectrum** – This keeps the whole recorded band.
 
    * **Capture Current Spectrum** button
 

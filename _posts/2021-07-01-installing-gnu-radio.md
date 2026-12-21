@@ -17,11 +17,11 @@ To install GNU Radio, complete the following:
 
    1. Open a terminal window.
 
-   2. Type and enter `sudo apt update`
+   2. Type and enter `sudo apt update`.
    
-   3. Type and enter `sudo apt upgrade`
+   3. Type and enter `sudo apt upgrade`.
       
-   4. Type and enter
+   4. Type and enter:
 
       `sudo apt install gnuradio gr-osmosdr airspy python3-h5py python3-ephem git cmake liborc-0.4-dev -y`.
 

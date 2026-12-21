@@ -24,7 +24,7 @@ Options:
 
 + RTL-SDR - the cheapest option, and the one that needs the most care. Three settings have to change: the source block, the sample rate, **and** the tuning frequency. Its 2.4 MHz band is narrow. The default `freq` setting places the hydrogen line outside the recorded band. The telescope works but detects no hydrogen. For details see the [spectrometer source block settings page]({{ site.baseurl }}/Spectrometer_sourceblock_settings).
 
-+ Lime - This can be used with 2 horns to do interferometry as well as a single horn. It will need to use the Lime source block in the GNU Radio program. For details see the [spectrometer source block settings page]({{ site.baseurl }}/Spectrometer_sourceblock_settings).
++ Lime - This can be used with 2 horns to do interferometry as well as a single horn. It uses the Lime source block in the GNU Radio program. For details see the [spectrometer source block settings page]({{ site.baseurl }}/Spectrometer_sourceblock_settings).
 
 + ADALM-PLUTO uses the PlutoSDR source block, which needs additional installation steps on Linux. Change both its sample rate and tuning frequency. For details see the [spectrometer source block settings page]({{ site.baseurl }}/Spectrometer_sourceblock_settings).
 

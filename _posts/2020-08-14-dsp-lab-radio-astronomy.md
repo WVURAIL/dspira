@@ -39,17 +39,17 @@ The previous labs and exercises demonstrated Fourier analysis as a central signa
 
 ## 5.1. I/Q signals, or what is up with all the complex numbers
 
-Recall the [lab 2 introduction]({{ site.baseurl }}/dsplab-sdr/#21-introduction). An SDR multiplies its incoming signal by a local oscillator in a mixer. Setting the "LO" frequency determines the observed band.  The signal is actually mixed with 2 LO's, one cosine wave and one sine wave.  Quadrature sampling distinguishes frequencies above and below the "LO" frequency. For example, it distinguishes a signal 2 MHz below the LO from one 2 MHz above it.  With just a single mixing and one measurement, one just cannot distinguish between a signal at those two frequencies.
+Recall the [lab 2 introduction]({{ site.baseurl }}/dsplab-sdr/#21-introduction). An SDR multiplies its incoming signal by a local oscillator in a mixer. Setting the "LO" frequency determines the observed band.  The signal is actually mixed with two LOs, one cosine wave and one sine wave.  Quadrature sampling distinguishes frequencies above and below the "LO" frequency. For example, it distinguishes a signal 2 MHz below the LO from one 2 MHz above it.  With just a single mixing and one measurement, you cannot tell those two frequencies apart.
 
 ![IQ]({{ site.baseurl }}/images/radio-astronomy-dsp/iq.png)
 [Credit](#image-credits)
 
-[See this jupyter notebook]({{ site.baseurl }}/iq/) for an introduction to the idea.  
+[See this Jupyter notebook]({{ site.baseurl }}/iq/) for an introduction to the idea.  
 
-Now demonstrate IQ processing in GNU Radio.  We can demonstrate this at much lower frequencies as well.  Set the sample-rate to 48kHz.  Create 2 tones(cosine signals), one at 8kHz, one at 12kHz.  Create your LO at 10kHz, one a cosine and one a sine.
+Now demonstrate IQ processing in GNU Radio.  We can demonstrate this at much lower frequencies as well.  Set the sample rate to 48 kHz.  Create two tones (cosine signals), one at 8 kHz and one at 12 kHz.  Create your LO at 10 kHz, as one cosine and one sine.
 
-Try using the two signals independently, and added together, this is the overall 'signal'.
-Now multiply this signal by the cosine and the sine "LO's".  This now will become your IQ signal.  Pass these signals into GNU Radio's "float to complex" block. The cosine-mixed signal forms the real part, and the sine-mixed signal forms the imaginary part.  This can then be passed into a sink.  
+Try the two signals separately, then added together. This is the overall signal.
+Now multiply this signal by the cosine and the sine LOs.  This becomes your IQ signal.  Pass these signals into GNU Radio's "float to complex" block. The cosine-mixed signal forms the real part, and the sine-mixed signal forms the imaginary part.  This can then be passed into a sink.  
 
 Add different sinks along the way, looking at just the cosine ("I") or sine ("Q")
 multiplied signals.  With just the single incoming tone, demonstrate that you can in fact recover it after mixing.  Do we need a filter?  Where? Add one if needed.  
@@ -85,17 +85,17 @@ Build this in GNU Radio using constant multipliers and adders. Use \\(W_8^k = e^
 
 You now have the tools necessary to create the digital signal processing for a radio telescope spectrometer.  A spectrometer:
 
-1.  Separates incoming radio signals into frequency components (cosine amplitudes and phases at each frequency)
+1.  Separates incoming radio signals into frequency components (cosine amplitudes and phases at each frequency).
 2.  Measures the power in each of the cosine waves.
-3.  Integrates (Averages) to get get a more precise measurement of the power at each frequency.
+3.  Integrates (averages) to get a more precise measurement of the power at each frequency.
 
-Use GNU Radio to create the signal processing chain to achieve this. Use an osmocom airspy source.  Use an FFT to separate frequency components. 
+Use GNU Radio to create the signal processing chain to achieve this. Use an osmocom Airspy source.  Use an FFT to separate frequency components. 
 
 [↑ Back to top](#)
 
 ## 5.4. The spectrometer's purpose
 
-A spectrometer records and measures a signal's spectral content. That signal may come from an astronomical radio source. Specifically, a spectrometer measures the power spectral density (PSD, measured in units of $$W\,\mathrm{Hz}^{-1}$$) of a signal. Spectral analysis reveals properties of radio sources and intervening material, such as galactic neutral hydrogen. The Power Spectral Density is given by the Wiener-Kinchin theorem for wide sense stationary signals as: 
+A spectrometer records and measures a signal's spectral content. That signal may come from an astronomical radio source. Specifically, a spectrometer measures the power spectral density (PSD, measured in units of $$W\,\mathrm{Hz}^{-1}$$) of a signal. Spectral analysis reveals properties of radio sources and intervening material, such as galactic neutral hydrogen. The Wiener–Khinchin theorem gives the PSD for wide-sense stationary signals as: 
 
 $$
 S_{xx}(\nu) = \int_{-\infty}^{\infty}r_{xx}(\tau) e^{-2\pi i\nu\tau}d\tau
@@ -110,18 +110,18 @@ $$
 S_{xx}(\nu)=E[|X(\nu)|^2]
 $$
 
-E[] stands for the expected value i.e. the mean
+E[] stands for the expected value, or mean.
 
 Spectrometers can estimate $$ S_{xx} (k) $$ in two ways. One method forms the autocorrelation, then takes its Fourier transform. The other forms frequency-domain X(k), then evaluates $$ S_{xx} (k) $$. These are autocorrelation spectrometers and Fourier transform filter banks, respectively.
 
 ![the two spectrometers]({{ site.baseurl }}/images/radio-astronomy-dsp/spectrometer-comparison.png)
 [Credit](#image-credits)
 
-The one we made above is a Fourier transform filter bank. A filter bank is simply an array of band-pass filters, designed to split an input signal into multiple components . A spectrometer is referred to as a *analysis filterbank* where the output of each filter is squared and averaged.
+The one we made above is a Fourier transform filter bank. A filter bank is simply an array of band-pass filters, designed to split an input signal into multiple components. A spectrometer is referred to as an *analysis filterbank* where the output of each filter is squared and averaged.
 
 ## 5.5. The window field in the GNU Radio FFT block
 
-The spectrometer we constructed effectively works as an array of band-pass FIR filters. If you recall FIR filters their design involves something called window-functions designed to optimize the filter response. The discrete Fourier transform uses the rectangular window function across each frequency channel. The response is non-ideal leading to spectral leakage i.e. the signal showing up in neighboring frequency channels. The example below demonstrates DFT leakage. A 5.1 MHz tone is sampled at 128 MHz and transformed using 64 points. It appears with varying strength in every output frequency bin.
+The spectrometer we constructed effectively works as an array of band-pass FIR filters. Recall that FIR filter design uses window functions to optimize the filter response. The discrete Fourier transform uses the rectangular window function across each frequency channel. The response is not ideal. It leads to spectral leakage: the signal shows up in neighboring frequency channels. The example below demonstrates DFT leakage. A 5.1 MHz tone is sampled at 128 MHz and transformed using 64 points. It appears with varying strength in every output frequency bin.
 
 ![specleak]({{ site.baseurl }}/images/radio-astronomy-dsp/spectral-leakage.png)
 [Credit](#image-credits)
@@ -145,9 +145,9 @@ Change the FFT block's window field in your spectrometer flowgraph. Observe how 
 <span id="56-spectral-leakage--polyphase-filter-bank-pfb"></span>
 <span id="57-spectral-leakage--polyphase-filter-bank-pfb"></span>
 
-Despite the appropriate windowing, spectral leakage persists, moreover there is something called a scalloping loss. Scalloping loss occurs between frequency-bin centers because each bin's frequency response is not flat. 
+Despite the appropriate windowing, spectral leakage persists. There is also scalloping loss. Scalloping loss occurs between frequency-bin centers because each bin's frequency response is not flat. 
 
-The polyphase filter bank (PFB) technique is a mechanism for alleviating the aforementioned drawbacks of the straightforward DFT. The PFB provides a flat channel response and strongly suppresses signals outside the band, as shown below.
+The polyphase filter bank (PFB) technique is a mechanism for reducing these drawbacks of the plain DFT. The PFB provides a flat channel response and strongly suppresses signals outside the band, as shown below.
 
 ![pfb]({{ site.baseurl }}/images/radio-astronomy-dsp/polyphase-filter-bank.png)
 [Credit](#image-credits)
@@ -174,13 +174,13 @@ Where the sub-filter coefficients $$h(n + pN)$$ correspond to what are called P-
 
 ## 5.7. Final upgrade: PFB spectrometer
 
-Add the polyphase filters to your spectrometer just before taking the FFT. Refer to the diagram above, the dotted squares are simply band-pass FIR filters. Use a hann/hamming window. 
+Add the polyphase filters to your spectrometer just before taking the FFT. In the diagram above, the dotted squares are band-pass FIR filters. Use a Hann or Hamming window. 
 
-The polyphase filter can be realized by implementing following flowgraph:
+The polyphase filter can be realized by implementing the following flowgraph:
 
 ![pfb]({{ site.baseurl }}/images/radio-astronomy-dsp/polyphase-flowgraph.png)
 
-The ``constant multiplier`` blocks are sections of the filter window as seen the diagram detailing the process above. The filter window is designed by using import block to import ``numpy`` and assigning three constant variables as:
+The ``constant multiplier`` blocks are sections of the filter window as seen in the diagram above. The filter window is designed by using an import block to import ``numpy`` and assigning three constant variables as:
 
 - sinc_sample_locations
 ```python
@@ -206,7 +206,7 @@ custom_window[0:vec_length]
 
 Save the spectrometer data for science! (Use File Sink)
 
-**NOTE: Our Low Noise Amplifier (LNA) needs to be powered to actually work. Enable the Airspy's bias tee by setting bias=1 in the osmocom source block's device arguments:**
+**NOTE: Our low-noise amplifier (LNA) needs power to work. Enable the Airspy's bias tee by setting bias=1 in the osmocom source block's device arguments:**
 
 ![airspy bias]({{ site.baseurl }}/images/radio-astronomy-dsp/polyphase-receiver-settings.png)
 

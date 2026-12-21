@@ -21,9 +21,9 @@ preparation: "Review Doppler shifts and galactic coordinates. Replace the histor
   why. Written for AP Physics. Students use the Milky Way's rotation curve to deduce the existence of dark matter.
 
 
-- **Level:** advanced high school, college
+- **Level:** Advanced high school and college
 
-- **Objective:** Students use a horn telescope to measure HI spectra along the Milky Way's galactic plane. Observations of galactic quadrants II and III show students that the MWG is rotating. Students use observations of galactic quadrant I to determine a velocity curve. They compare it with expected curves for different galactic mass distributions.
+- **Objective:** Students use a horn telescope to measure HI spectra along the Milky Way's galactic plane. Observations of galactic quadrants II and III show students that the Milky Way is rotating. Students use observations of galactic quadrant I to determine a velocity curve. They compare it with expected curves for different galactic mass distributions.
 
 
 - **What students should know:**
@@ -40,7 +40,7 @@ preparation: "Review Doppler shifts and galactic coordinates. Replace the histor
 
     + The students understand Newton’s law of gravitation and can relate it to the orbital motion of satellites.
 
-- **Key terms:** horn telescope, HI spectrum, galactic coordinates, horizontal coordinates, Stellarium. Doppler shift, red shift, blue shift, relative velocity. Circular motion, law of gravitation, orbital motion
+- **Key terms:** Horn telescope, HI spectrum, galactic coordinates, horizontal coordinates, Stellarium. Doppler shift, red shift, blue shift, relative velocity. Circular motion, law of gravitation, orbital motion.
 
 - **Related video for the teacher:** [Galaxy survey trailer](#video-tDCPp8RIM4g)
 
@@ -62,36 +62,36 @@ preparation: "Review Doppler shifts and galactic coordinates. Replace the histor
 
     + Teachers should understand red-shifted and blue-shifted signals. Quadrant II generally shows blue-shifted peaks, while quadrant III shows red-shifted peaks. Together, these trends imply clockwise galactic rotation in standard galactic coordinates.
 
-    + Teachers should understand the tangent method and its relationship between galactic distances, angles, and line-of-sight motion. In quadrant I, tangent-point motion is away from the Sun. This produces the red-shifted peaks students seek. See the Teacher Notes under Part 2: Galactic Quadrant I Observation.
+    + Teachers should understand the tangent method and its relationship between galactic distances, angles, and line-of-sight motion. In quadrant I, tangent-point motion is away from the Sun. This produces the red-shifted peaks students seek. See the teacher notes under Part 2: Galactic quadrant I observation.
 
 - **Sequence of activities:** The teacher notes for each part provide more details.
 
-**Introduction:** These activities introduce the concepts and give students experience with the horn telescope
+**Introduction:** These activities introduce the concepts and give students experience with the horn telescope.
 
    a. Group these four activities together. Small groups can take turns using the horn telescope for the practical activity.
 
-   b. The students may have had some of these experiences if other lesson modules have been done (basic observational tools) 
+   b. The students may have had some of these experiences if other lesson modules have been done (basic observational tools).
 
- **PART I** The students collect spectra at different galactic longitudes along the galactic plane in quadrants II and III.
+ **Part 1:** The students collect spectra at different galactic longitudes along the galactic plane in quadrants II and III.
 
-   a. The student analyze the spectra to determine the relative velocity of the detected hydrogen.
+   a. The students analyze the spectra to determine the relative velocity of the detected hydrogen.
 
    b. The students determine that the galaxy is rotating.
 
-  **PART II** The students then collect spectra at different galactic longitudes along the galactic plane in quadrant I.
+  **Part 2:** The students then collect spectra at different galactic longitudes along the galactic plane in quadrant I.
 
    a. Assuming circular motion of the galaxy, the speed of the tangent point along the observation line is calculated.
 
-   b. A graph showing galactic speed vs distance from the galactic center is created using these results.
+   b. A graph showing galactic speed versus distance from the galactic center is created using these results.
 
    c. This graph is compared to the graph expected in different models of mass distribution in the galaxy.
 
 
 ## Intro activities for radio astronomy
 
-OBJECTIVE: These activities allow this *Velocity Curve of the MWG* module be able to stand alone from start to finish. There is also some overlap with the *Basic Observational Tools* module. These basic activities will bring fuller understanding to creating the galactic velocity curve.
+**Objective:** These activities let this module stand alone from start to finish. There is also some overlap with the basic observational tools lesson. These basic activities will bring fuller understanding to creating the galactic velocity curve.
 
-*Teacher Notes* Assign all four activities so students have work to complete while others use the telescope. Small groups can then take turns discovering what the horn can do. (Most teachers very likely with have only one telescope.)
+**Teacher notes:** Assign all four activities so students have work to complete while others use the telescope. Small groups can then take turns discovering what the horn can do. (Most teachers will have only one telescope.)
 
 * [Introduction to horn telescope (view PDF)]({{ site.baseurl }}/assets/worksheets/velocity-curve/horn-introduction.pdf){: .btn .btn-wvu-blue}
 
@@ -112,7 +112,7 @@ OBJECTIVE: These activities allow this *Velocity Curve of the MWG* module be abl
 ## Part 1: Galactic quadrants II and III observation
 {: #part-1-galactic-quadrants-ii--iii-observation}
 
-OBJECTIVE: In this activity, the students collect spectra of the MWG along the galactic plane in quadrants II and III. From these they should be able to deduce that the MWG is rotating and the direction of rotation.
+**Objective:** In this activity, the students collect spectra of the Milky Way along the galactic plane in quadrants II and III. From these they should be able to deduce that the Milky Way is rotating and the direction of rotation.
 
 [Teacher notes for Part 1 (view PDF)]({{ site.baseurl }}/assets/lessons/velocity-curve/part-1-teacher-notes.pdf){: .btn .btn-wvu-blue}
 
@@ -135,7 +135,7 @@ quantitative handle on the rotation the students deduced qualitatively above.
 
 ## Part 2: Galactic quadrant I observation
 
-OBJECTIVE: In this activity, the students collect spectra of the MWG along the galactic plane in quadrant I. Students determine the speeds represented by the spectra's most red-shifted features. They then use the tangent method to calculate galactic velocity at different distances from the galactic center.
+**Objective:** In this activity, the students collect spectra of the Milky Way along the galactic plane in quadrant I. Students determine the speeds represented by the spectra's most red-shifted features. They then use the tangent method to calculate galactic velocity at different distances from the galactic center.
 
 [Teacher notes for Part 2 (view PDF)]({{ site.baseurl }}/assets/lessons/velocity-curve/part-2-teacher-notes.pdf){: .btn .btn-wvu-blue}
 

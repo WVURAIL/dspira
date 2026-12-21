@@ -77,7 +77,7 @@ CANARIES = [
     ("renumbered heading", "_posts/2020-08-14-dsp-lab-radio-astronomy.md",
      "(#54-the-spectrometers-purpose)", "(#55-the-spectrometers-purpose)", True),
     ("nested brackets in the label", "_posts/2020-08-14-dsp-lab-radio-astronomy.md",
-     "**[OPTIONAL]**](#521-8-point", "**[OPTIONAL]**](#999-8-point", True),
+     "(optional)](#521-8-point", "**[optional]**](#999-8-point", True),
     ("cross-page fragment", "_posts/2020-08-14-dsp-lab-introduction.md",
      "/dsplab-sdr/#24-fun-sdrgnu-radio-things", "/dsplab-sdr/#24-fun-nonsense", True),
     ("heading renamed, contents left behind", "_posts/2020-08-14-dsp-lab-software-defined-radio.md",
@@ -86,7 +86,7 @@ CANARIES = [
      "_posts/2020-08-14-dsp-lab-introduction.md",
      "```bash", "```bash\n# see [nothing](#no-such-heading)", False),
     ("bare '#' is the back-to-top link", "_posts/2020-08-14-dsp-lab-introduction.md",
-     "[↑ Go to the Top of the Page](#)", "[↑ Top](#)", False),
+     "[↑ Back to top](#)", "[↑ Top](#)", False),
     ("skip link in _includes points into _layouts", "_includes/header.html",
      'href="#main"', 'href="#main"', False),
 ]

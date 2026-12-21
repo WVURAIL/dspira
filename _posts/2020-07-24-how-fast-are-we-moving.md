@@ -13,7 +13,7 @@ equipment: "Internet access, a calculator, and the selected worksheet. No telesc
 no_telescope: "Choose a worksheet and use a calculator to estimate Earth’s orbital speed."
 preparation: "Choose the basic, advanced, or physics version. Read the teacher notes and check the mathematics required by your selection."
 ---
-This lesson is designed at three different levels.  Each is mainly after the students being able to determine the speed of the Earth around the Sun.  
+This lesson is designed at three different levels.  In each, students determine the speed of the Earth around the Sun.  
 
 [Basic version (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-motion/basic.pdf){: .btn .btn-wvu-blue}
 The basic version introduces the task directly. Students find some information online.
@@ -30,4 +30,4 @@ This version suits students familiar with universal gravitation and circular mot
 {% include youtube.html title="How fast are we moving? Things to expect from students" url="https://www.youtube.com/watch?v=uZ9iNsjyw7k&amp;feature=youtu.be" video="uZ9iNsjyw7k" %}
 </figure>
 
-This video discusses common difficulties experienced during this activity in the past.
+This video discusses common difficulties with this activity.

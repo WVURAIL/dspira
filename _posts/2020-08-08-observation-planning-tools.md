@@ -16,7 +16,7 @@ preparation: "Read the teacher notes. Choose activities covering the electromagn
 
 The DSPIRA astronomy module helps teachers and students make sky observations with the DSPIRA radio horn telescope.  Beginners need some basic tools first. These include finding targets in their local sky, understanding electromagnetic radiation, and learning what it reveals.  
 
-Click here for a complete document of [Teacher's notes (view PDF)]({{ site.baseurl }}/assets/lessons/observation-planning/tools-teacher-notes.pdf) for this whole activity sequence
+[Teacher's notes (view PDF)]({{ site.baseurl }}/assets/lessons/observation-planning/tools-teacher-notes.pdf) cover the whole activity sequence.
 
 **Activity list**
    1. Introduction to the electromagnetic spectrum
@@ -34,7 +34,7 @@ This introductory activity asks students to research the full electromagnetic sp
 Student activity: [Intro to the EM spectrum (view PDF)]({{ site.baseurl }}/assets/worksheets/electromagnetic-spectrum/radiation-introduction.pdf)
 
 ### Introductory video on the importance of spectroscopy {#intro-video-to-the-importance-of-spectroscopy}
-_To get to main point, go to time 7:13 on the video_ 
+_The main point starts at 7:13 in the video._
 
 <figure class="lesson-video" id="video-jjy-eqWM38g">
 {% include youtube.html title="Light: Crash Course Astronomy #24" url="https://www.youtube.com/watch?v=jjy-eqWM38g&amp;feature=youtu.be&amp;t=433" video="jjy-eqWM38g" start=433 %}
@@ -57,7 +57,7 @@ The next activities introduce sky coordinate systems. Students learn to combine 
 [Teacher notes (view PDF)]({{ site.baseurl }}/assets/lessons/observation-planning/coordinate-systems-teacher-notes.pdf)
 
 The following are videos from Dr. Loren Anderson at West Virginia University's Department of Physics and Astronomy.  
-They are short clips from the his 2nd lecture given to the DSPIRA Teachers during July 2019.
+They are short clips from the second lecture given to the DSPIRA teachers in July 2019.
 
 <figure class="lesson-video" id="video-wUNDoUoDrCg">
 {% include youtube.html title="Astronomy lecture 2.1: Introduction to Earth's motion" url="https://www.youtube.com/watch?v=wUNDoUoDrCg" video="wUNDoUoDrCg" %}
@@ -82,13 +82,13 @@ They are short clips from the his 2nd lecture given to the DSPIRA Teachers durin
 
 ## 4. Observing celestial coordinates using Stellarium
 
-This activity is a nice introduction to using the Stellarium Web planetarium program 
+This activity is a nice introduction to using the Stellarium Web planetarium program.
 
-Click here for [Observing celestial coordinates using Stellarium student activity (view PDF)]({{ site.baseurl }}/assets/worksheets/observation-planning/stellarium-coordinates.pdf)
+Student activity: [Observing celestial coordinates using Stellarium student activity (view PDF)]({{ site.baseurl }}/assets/worksheets/observation-planning/stellarium-coordinates.pdf)
 
-Click here for [Teacher notes document (view PDF)]({{ site.baseurl }}/assets/lessons/observation-planning/stellarium-teacher-notes.pdf)
+[Teacher's notes (view PDF)]({{ site.baseurl }}/assets/lessons/observation-planning/stellarium-teacher-notes.pdf)
 
-A tutorial video [Using Stellarium online](#video-ApKA6kWlFuQ)
+Tutorial video: [Using Stellarium online](#video-ApKA6kWlFuQ)
 
 <figure class="lesson-video" id="video-ApKA6kWlFuQ">
 {% include youtube.html title="Tutorial for the web version of Stellarium" url="https://www.youtube.com/watch?v=ApKA6kWlFuQ" video="ApKA6kWlFuQ" %}

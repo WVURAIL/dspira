@@ -18,9 +18,9 @@ preparation: "Choose an image and check computer boot support. Back up the selec
 
 1. First, install *balenaEtcher*. This tool writes images to SD cards, USB drives, and other removable devices across different operating systems. It can be downloaded from <https://www.balena.io/etcher/>.
 
-2. Download the file [ubuntu_radio_astro08_2022_2.zip](https://drive.google.com/file/d/1qAk6Z-XyFaoyRFH1mHWrmuKy9UBirV1s/view?usp=sharing) while in either Windows 10 or 11 or Ubuntu 22.04 or higher. This file will create a self contained persistent Ubuntu 22.04 computer environment.
+2. Download the file [ubuntu_radio_astro08_2022_2.zip](https://drive.google.com/file/d/1qAk6Z-XyFaoyRFH1mHWrmuKy9UBirV1s/view?usp=sharing) on Windows 10 or 11, or on Ubuntu 22.04 or later. This file will create a self-contained persistent Ubuntu 22.04 computer environment.
 
-3. If you wish to create a self contained persistent Ubuntu 24.04 computer environment, then download the file [ubuntu_radio_astro2025.zip](https://drive.google.com/file/d/1MsnEYCMAFJ5n6evtsGp7XBciwVclxbvA/view?usp=sharing)
+3. If you wish to create a self-contained persistent Ubuntu 24.04 computer environment, then download the file [ubuntu_radio_astro2025.zip](https://drive.google.com/file/d/1MsnEYCMAFJ5n6evtsGp7XBciwVclxbvA/view?usp=sharing)
 
 4. Unzip this file in a folder of your choice.
 
@@ -37,9 +37,9 @@ preparation: "Choose an image and check computer boot support. Back up the selec
 
 2. Start or reboot the computer. While it is starting, hold down the bootable key (F12) to pull up a menu of boot options.
 
-3. Scroll down to the flash drive and hit enter.
+3. Scroll down to the flash drive and press Enter.
 
-4. On the first installation screen, choose **run Ubuntu persistent live** (the choice at the top). IT MAY TAKE A FEW MINUTES FOR THE SYSTEM TO BOOT UP, DEPENDING ON THE FLASHDRIVE USED. BE PATIENT!
+4. On the first installation screen, choose **run Ubuntu persistent live** (the choice at the top). The system may take a few minutes to start, depending on the flash drive.
 
 5. Open a Terminal by selecting the terminal icon on the left menu bar. 
 
@@ -47,7 +47,7 @@ preparation: "Choose an image and check computer boot support. Back up the selec
 
 7. The *spectrometer_w_cal.grc* program should open. 
 
-8. Before clicking Play at the top of the window, adjust the AIRSpy gains in the OSMOCOM block. The nominal gain values for the AIRSpy are 17 12 10. 
+8. Before clicking Play at the top of the window, adjust the Airspy gains in the OSMOCOM block. The nominal gain values for the Airspy are 17, 12, and 10. 
 
 9. NOTE: When the save/write to file buttons are hit, the data files are written to the Spectra folder. Before you run GNU Radio, you will need to create the Spectra folder. Click on the Files icon on the left side of the screen. Create the Spectra folder at this level.
 

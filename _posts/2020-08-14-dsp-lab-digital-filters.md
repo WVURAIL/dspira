@@ -38,9 +38,9 @@ A filter changes the nature of the signal. A digital filter does so by manipulat
 
 ## 4.1. Introduction
 
-The previous lab showed how Fourier transforms connect a signal's time-domain and frequency-domain representations. Information in a signal can be distinctly displayed as a function of the three parameters: time, frequency and phase. Different filters are designed to manipulate the said information in the signal with respect the different parameters.
+The previous lab showed how Fourier transforms connect a signal's time-domain and frequency-domain representations. Information in a signal can be distinctly displayed as a function of the three parameters: time, frequency, and phase. Different filters act on each of these parameters.
 
-Use for example the signal x as a function of time:
+For example, take the signal x as a function of time:
 $$ x(t) = A cos(\omega t + \phi) $$
 
 A filter can change the signal's amplitude: $$ y(t) = B(\omega) x(t) $$.  The output will have a different amplitude compared to the input, depending on the frequency.  
@@ -67,25 +67,25 @@ A filter can change the signal's amplitude: $$ y(t) = B(\omega) x(t) $$.  The ou
 
 ## 4.2. Moving average filter
 
-A moving average filter does exactly what its name suggests. It is a very commonly used filter and very simple in its implementation. It performs optimally in the time domain particularly functioning to reduce random noise. It is mathematically represented as: 
+A moving average filter does exactly what its name suggests. It is a very commonly used filter and very simple in its implementation. It works well in the time domain, where it reduces random noise. It is mathematically represented as: 
 
 $$
 x_{n-point-average} = \frac{x[M]+x[M-1]+ . . . + x[M-(n-1)]}{n} \\
 M\ is\ the\ M^{th}\ index
 $$
 
-*NOTE: A moving average filter is a simple finite impulse response(FIR) filter. Specifically it is a low-pass filter.  You can also think of this as a convolution.*
+*NOTE: A moving average filter is a simple finite impulse response (FIR) filter. Specifically it is a low-pass filter.  You can also think of this as a convolution.*
 
 [↑ Back to top](#)
 
 ### 4.2.1. Exercise 1: Noise reduction
 
-Use a sine wave from the ``signal source`` and add noise to it (Discussed in Lab 1). Pass this to a 8-tap moving average filter. The flowgraph should resemble this diagram:
+Use a sine wave from the ``signal source`` and add noise to it (discussed in Lab 1). Pass this to an 8-tap moving average filter. The flowgraph should resemble this diagram:
 
 ![8 point mvngavg]({{ site.baseurl }}/images/digital-filters/moving-average-filter.png)
 
 Observe the signal before and after the filtering.
-Cascade multiple 8 point average filters (i.e. connect end to start). Save the filter as a 'hier block'. Give it two 'pad sources' and two 'pad sinks' (why two?).  Once the block is compiled, reload the blocks (refresh button in gnuradio-companion).  There should now be a "GRC Hier Blocks" section with your block named.  How does the signal change adding more and more averaging?
+Cascade multiple 8-point average filters (i.e. connect end to start). Save the filter as a 'hier block'. Give it two 'pad sources' and two 'pad sinks' (why two?).  Once the block is compiled, reload the blocks (refresh button in gnuradio-companion).  There should now be a "GRC Hier Blocks" section with your block named.  How does the signal change adding more and more averaging?
 
 Choose **Hier Block**, without the QT GUI option, in the Options block. Remove unused blocks before generating the hierarchy.
 
@@ -101,20 +101,20 @@ The FIR flow diagram is below. $$ x[n]\ and\ y[n] $$ are input and output, respe
 
 ![FIR filter wikipedia]({{ site.baseurl }}/images/digital-filters/fir-filter.png)
 
-FIR filters are mathematically fast and relatively easier to design and implement digitally. 
+FIR filters are mathematically fast and relatively easy to design and implement digitally. 
 
-We shall design FIR filters using the graphical tool that ships with GNU Radio. Install the additional dependency in a terminal: ``sudo apt install python3-pyqtgraph``. After installation, move the mouse to the window's top. In the taskbar, click ``tools``, then ``filter design tool``
+We shall design FIR filters using the graphical tool that ships with GNU Radio. Install the additional dependency in a terminal: ``sudo apt install python3-pyqtgraph``. After installation, move the mouse to the window's top. In the taskbar, click ``tools``, then ``filter design tool``.
 
 ![filterdesign]({{ site.baseurl }}/images/digital-filters/filter-design-tool.png)
 
-We shall design all our filters by graphically using this tool. Theoretically, there are several methods employed to design a filter. The most common used method is by designing a window function.  First, design an ideal filter that may have an infinite impulse response. Multiply that response by a finite window to truncate it. The result is a finite impulse response filter whose frequency response is modified from that of the IIR filter. Multiplying by a window in time convolves the frequency response with the window's Fourier transform. [^source]
+We shall design all our filters with this tool. There are several ways to design a filter. The most common is to use a window function.  First, design an ideal filter that may have an infinite impulse response. Multiply that response by a finite window to truncate it. The result is a finite impulse response filter whose frequency response is modified from that of the IIR filter. Multiplying by a window in time convolves the frequency response with the window's Fourier transform. [^source]
 
 For us, this GUI does everything behind the scenes. Inspect each filter's response in the design window. Copy the required taps, or filter coefficients, into the FIR block. 
 
 ![filterdesign1]({{ site.baseurl }}/images/digital-filters/filter-design-settings.png)
 ![filterdesign2]({{ site.baseurl }}/images/digital-filters/filter-design-demo.png)
 
-GNU Radio has two kinds of FIR filter blocks. Decimating FIR filters reduce the sample count by division. Interpolating FIR filters increase it by multiplication. Copy the designed Filter Taps into the ``Taps`` field in the filter block's properties. 
+GNU Radio has two kinds of FIR filter blocks. Decimating FIR filters reduce the sample count by division. Interpolating FIR filters increase it by multiplication. Copy the designed filter taps into the ``Taps`` field in the filter block's properties. 
 
 [↑ Back to top](#)
 
@@ -122,13 +122,13 @@ GNU Radio has two kinds of FIR filter blocks. Decimating FIR filters reduce the 
 
 ### 4.3.1. Exercise 2: Extracting fundamental frequencies from a guitar or piano chord (C major)
 
-A chord is the sound produced by playing three  or more notes together. We can use Fourier transform to extract the frequencies that make up those chords. Start with an ``audio source``. Convert its float output to complex, then connect it to a ``Frequency Sink``
+A chord is the sound produced by playing three  or more notes together. We can use the Fourier transform to extract the frequencies in a chord. Start with an ``audio source``. Convert its float output to complex, then connect it to a ``Frequency Sink``.
 
 ![audio to sink]({{ site.baseurl }}/images/digital-filters/audio-sink-flowgraph.png)
 
-Once ready, let's play the C-Major chord. It is the C (= 261.63Hz) , E (= 329.63Hz) and G (= 392Hz). Notice that the frequency spectrum shows more than just the three fundamental frequencies. They show the harmonics of the three frequencies mentioned above! The fundamental and its harmonics combine to form the musical note's waveform, as described by Fourier series. Different instruments produce different harmonic amplitudes for the same note. These waveform differences contribute to each instrument's "timbre".
+Once ready, let's play the C major chord. It is the C (= 261.63Hz) , E (= 329.63Hz) and G (= 392Hz). Notice that the frequency spectrum shows more than just the three fundamental frequencies. They show the harmonics of the three frequencies mentioned above! The fundamental and its harmonics combine to form the musical note's waveform, as described by Fourier series. Different instruments produce different harmonic amplitudes for the same note. These waveform differences contribute to each instrument's "timbre".
 
-Now let us extract just the fundamental frequencies by implementing low pass filters to have:
+Now let us extract just the fundamental frequencies by implementing low-pass filters to have:
 
 1. C-E-G fundamental frequency (use cut-off frequency 456 Hz)
 2. C-E fundamental frequency (use cut-off frequency 361 Hz)
@@ -137,27 +137,27 @@ Now let us extract just the fundamental frequencies by implementing low pass fil
 The outputs of the filters in the frequency sink should look like this by zooming in:
 ![fund. freq]({{ site.baseurl }}/images/digital-filters/fundamental-frequency.png)
 
-You may want to save the filtered audio to disk. Look for the the appropriate "sink" block to do so! You can try this with any other chord. Change the filters accordingly. [Click here](https://en.wikipedia.org/wiki/Piano_key_frequencies) for the frequency of every key on the piano. 
+You may want to save the filtered audio to disk. Look for the appropriate "sink" block to do so! You can try this with any other chord. Change the filters accordingly. [Click here](https://en.wikipedia.org/wiki/Piano_key_frequencies) for the frequency of every key on the piano. 
 
-Fun Fact: Using Fourier transforms and some cool filtering you can transcribe any chords in any any music piece. For example, [deciphering the "mystery" opening chord of the Beatles' *Hard Day's Night*](https://www.wired.com/2008/10/how-a-professor/)
+Fun fact: With Fourier transforms and filtering, you can transcribe the chords in any piece of music. For example, [deciphering the "mystery" opening chord of the Beatles' *Hard Day's Night*](https://www.wired.com/2008/10/how-a-professor/)
 
 [↑ Back to top](#)
 
 ### 4.3.2. Exercise 3: Digital audio equalizer
 
 Let us try and construct a simple digital equalizer. This example uses a three-band equalizer. Three band-pass filters define its frequency bands:
-- Low range: 20Hz – 250Hz
-- Mid-range: 250Hz – 4kHz
-- High-range: 4kHz – 20kHz
+- Low range: 20 Hz – 250 Hz
+- Mid-range: 250 Hz – 4 kHz
+- High-range: 4 kHz – 20 kHz
  
- Attach this to FM Radio flow-graph before the ``audio sink``
- The GNU Radio flow-graph will follow this diagram: 
+ Attach this to the FM radio flowgraph before the ``audio sink``.
+ The GNU Radio flowgraph will follow this diagram: 
 
 ![equalizer]({{ site.baseurl }}/images/digital-filters/equalizer.png)
 
-You can of course have more than three frequency channels, you can google commonly used frequency divisions in commercial equalizers.
+You can use more than three frequency channels. Look up the frequency divisions in commercial equalizers.
 
-**NOTE**: "Ancient" stereos/cassette players and old audio workstations in music studios have analog equalizers designed using analog filters. Inspect the equalizer output's frequency sink to see how well the filters work. Digital filters can be very very precisely designed. The roll-off(or transition width) can be as narrow as you want!
+**NOTE**: "Ancient" stereos/cassette players and old audio workstations in music studios have analog equalizers designed using analog filters. Inspect the equalizer output's frequency sink to see how well the filters work. Digital filters can be very precisely designed. The roll-off (or transition width) can be as narrow as you want!
 
 [↑ Back to top](#)
 
@@ -174,7 +174,7 @@ Let us be more ambitious and design a digital guitar tuner in GNU Radio. Like th
 |5 (A)      |	110.00 Hz   |	
 |6 (E)      |	82.41 Hz    |
 
-The flow-graph should resemble this diagram:
+The flowgraph should resemble this diagram:
 
 ![diagram]({{ site.baseurl }}/images/digital-filters/filter-flowgraph.png)
 
@@ -190,13 +190,13 @@ The IIR flow diagram is below. $$ x[n]\ and\ y[n] $$ are input and output, respe
 
 ### 4.4.1. Classic analog filters
 
-Analog filters use components such as inductors, resistors, capacitors, transistors, and op-amps. Mathematical approximations let us implement these filters digitally. There are 4 types each excelling in one parameter while under-performing in another:
+Analog filters use components such as inductors, resistors, capacitors, transistors, and op-amps. Mathematical approximations let us implement these filters digitally. There are four types. Each does well in one parameter and poorly in another:
 
-- *Butterworth*: Flattest pass-band but a poor roll-off rate.
+- *Butterworth*: Flattest pass band but a poor roll-off rate.
 
-- *Chebyshev*: Some pass-band ripple but a better (steeper) roll-off rate. Chebyshev filters where the ripple is only allowed in the pass-band are called type 1 filters. Chebyshev filters that have ripple only in the stop-band are called type 2 filters, but are are seldom used. Chebyshev filters have a poor phase response.
+- *Chebyshev*: Some pass band ripple but a better (steeper) roll-off rate. Chebyshev filters where the ripple is only allowed in the pass band are called type 1 filters. Chebyshev filters that have ripple only in the stop band are called type 2 filters, but are seldom used. Chebyshev filters have a poor phase response.
 
-- *Elliptic*: Some pass- and stop-band ripple but with the steepest roll-off rate.
+- *Elliptic*: Some pass- and stop band ripple but with the steepest roll-off rate.
 
 ![Frequency responses of fifth-order Butterworth, Chebyshev, and elliptic filters]({{ site.baseurl }}/images/digital-filters/fifth-order-filter-responses.png)
 
@@ -208,6 +208,6 @@ IIR (infinite impulse response) filters are the closest digital implementations 
 
 ### 4.4.2. IIR filter design
 
-Now create an IIR filter to again pull out the fundamental frequency of the C-chord.  Do this again using the 'Filter design tool'.  When you use an IIR filter, frequencies are normalized to the Nyquist frequency. To get units of frequency, you must multiply by the sample rate/2 (fs/2) you are using.  So with a sample rate of 48000, you divide the frequency you want by 24000.  Use the "IIR Filter" block. Its feed-forward taps are the "b's", and its feedback taps are the "a's".  Be sure to also select the 'new' style of taps.  Compare the tap counts of IIR and FIR filters with similar response functions. How many coefficients does each need?  More? Less?  Why?
+Now create an IIR filter to again pull out the fundamental frequency of the C-chord.  Do this again using the filter design tool.  When you use an IIR filter, frequencies are normalized to the Nyquist frequency. To get units of frequency, you must multiply by the sample rate/2 (fs/2) you are using.  So with a sample rate of 48000, you divide the frequency you want by 24000.  Use the "IIR Filter" block. Its feed-forward taps are the "b's", and its feedback taps are the "a's".  Be sure to also select the 'new' style of taps.  Compare the tap counts of IIR and FIR filters with similar response functions. How many coefficients does each need?  More? Less?  Why?
 
 [↑ Back to top](#) · [Next lab]({{ site.baseurl }}/dsplab-fourier2/)

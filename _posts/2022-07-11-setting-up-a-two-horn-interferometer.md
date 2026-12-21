@@ -22,7 +22,7 @@ Set up and run a two-horn interferometer with a Lime SDR and GNU Radio. The GNU 
   
    - 2 horn telescopes, each consisting of:
 
-     - horn and can antennae
+     - horn and can antennas
      - cradle
      - stand
      - bolts for cradle axle
@@ -44,7 +44,7 @@ Set up and run a two-horn interferometer with a Lime SDR and GNU Radio. The GNU 
      - duct tape - recommended for taping the devices and cables in place
      - inclinometer - recommended for setting the telescope angle
      - E-W (N-S) line - critical!
-       - best method: determined, prior to a run, from the shadow of a vertical pole or string at sun's transit
+       - best method: determined, prior to a run, from the shadow of a vertical pole or string when the Sun transits
        - or determine using an accurate compass
      - Large protractor to help orient the telescopes
      - pliers for tightening the horn rotation axis
@@ -52,7 +52,7 @@ Set up and run a two-horn interferometer with a Lime SDR and GNU Radio. The GNU 
      - tape measure
      - tent in case of rain
 
-2. Schematic Diagram and photo of the electrical connections
+2. Schematic diagram and photo of the electrical connections
 
    ![electrical connection schematic]({{ site.baseurl }}/images/interferometry/electrical-schematic.png)
 
@@ -64,17 +64,17 @@ Set up and run a two-horn interferometer with a Lime SDR and GNU Radio. The GNU 
    - Assemble 2 horns as would be done for a single horn observation.
    - For an east-west baseline, align the horns in parallel toward the same sky position (e.g. the transiting Sun). 
    - Here are some tips:
-     - Sometime before doing interferometry, establish the N-S direction marking the shadow of a vertical pole when the sun transits.
+     - Sometime before doing interferometry, establish the N-S direction marking the shadow of a vertical pole when the Sun transits.
      - For an east-west baseline, use a large compass or square. Mark the east-west direction perpendicular to north-south. A tape measure or string can be useful for doing this.
    
-4. Setting up the electrical connections - REFER TO THE PHOTO ABOVE
+4. Setting up the electrical connections (refer to the photo above)
 
    - The cable connected to RX1 on the Lime SDR collects data from horn A. RX2 collects data from horn B.
-   - Plug in the 5 V dc transformer that powers the bias-T's. Check that the power strip is on.
-   - The "RF"  terminal of each bias-T is connected to the respective RX1 and RX2 on the Lime.
-   - The "RF + dc" terminal of each bias-T is connected to the respective LNA.
+   - Plug in the 5 V DC transformer that powers the bias tees. Check that the power strip is on.
+   - The "RF"  terminal of each bias tee is connected to the respective RX1 and RX2 on the Lime.
+   - The "RF + dc" terminal of each bias tee is connected to the respective LNA.
 
-5. <B>NOTE ABOUT COMPUTER POWER:</B> Be sure the computer power settings are such that it does not go to sleep. Also, for longer runs it is recommended to have the computer plugged in during the run.
+5. <b>Computer power:</b> Be sure the computer power settings are such that it does not go to sleep. For longer runs, keep the computer plugged in.
    
          
 6. <b>For adding interferometry:</b>

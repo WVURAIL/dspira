@@ -7,9 +7,9 @@ meta_description: "Set up a computer for DSPIRA radio astronomy. Install Ubuntu,
 
 **Software needed for the horn telescope**
 
-* The horn telescope uses software-defined radio (SDR) for collecting and processing the radio signals collected.
+* The horn telescope uses a software-defined radio (SDR) to collect and process radio signals.
 
-* An SDR device (dongle) is needed for this system. See the [SDR options page]({{ site.baseurl }}/SDR)
+* An SDR device (dongle) is needed for this system. See the [SDR options page]({{ site.baseurl }}/SDR).
 
 * A computer receives the SDR data. A *spectrometer* program processes it at the telescope's back end.
 
@@ -24,9 +24,9 @@ You may wish to read the following intro to the Ubuntu environment. [**What is U
 
 **Get the software**
 
-* [**Installation on a bootable flash drive**]({{ site.baseurl }}/Install_Ubuntu_spectrometer_onFlashdrive). This is DSPIRA's preferred way to obtain the software needed for the horn telescope.  A 32G flash drive lets users run the software on Windows-based computers without dedicating a PC to it. The bootable flash drive holds all required software: Ubuntu, *GNU Radio*, and *spectrometer_w_cal.grc*.
+* [**Installation on a bootable flash drive**]({{ site.baseurl }}/Install_Ubuntu_spectrometer_onFlashdrive). This is DSPIRA's preferred way to obtain the software needed for the horn telescope.  A 32 GB flash drive lets users run the software on Windows-based computers without dedicating a PC to it. The bootable flash drive holds all required software: Ubuntu, *GNU Radio*, and *spectrometer_w_cal.grc*.
 
-* [**Installation of Ubuntu and SDR software on a Windows-based computer**]({{ site.baseurl }}/BuildingHorn_SoftwareInfo). Covers installing Ubuntu, *GNU Radio*, and *spectrometer_w_cal.grc*.  APPLE COMPUTERS: DSPIRA has not successfully run GNU Radio on Apple computers. We therefore provide no Apple support material here.
+* [**Installation of Ubuntu and SDR software on a Windows-based computer**]({{ site.baseurl }}/BuildingHorn_SoftwareInfo). Covers installing Ubuntu, *GNU Radio*, and *spectrometer_w_cal.grc*.  **Apple computers:** DSPIRA has not successfully run GNU Radio on Apple computers. We therefore provide no Apple support material here.
 
 **Build a simple spectrometer in *GNU Radio***
 

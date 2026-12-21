@@ -40,13 +40,13 @@ Fourier analysis is a very powerful tool that comes into play when we discuss pe
 
 ## 3.1. Introduction
 
-Mathematically a signal $$x(t)$$ is periodic if there exists a positive constant $$T$$ such that:
+Mathematically, a signal $$x(t)$$ is periodic if there exists a positive constant $$T$$ such that:
 
 $$
 x(t) = x(t + T)
 $$
 
-for all values of $$t$$. The smallest value of $$T$$ for which this is true is called the fundamental period and is denoted $$T_o$$. The corresponding *fundamental frequency* is $$f_o = \frac{1}{T_o}$$. If $$T_o$$ is in seconds, then $$f_o$$ is in Hertz (Hz). The fundamental angular frequency is $$\omega_o = 2\pi f_o$$ and is measured in rad/sec.
+for all values of $$t$$. The smallest value of $$T$$ for which this is true is called the fundamental period and is denoted $$T_o$$. The corresponding *fundamental frequency* is $$f_o = \frac{1}{T_o}$$. If $$T_o$$ is in seconds, then $$f_o$$ is in hertz (Hz). The fundamental angular frequency is $$\omega_o = 2\pi f_o$$ and is measured in rad/sec.
 
 [↑ Back to top](#)
 
@@ -56,7 +56,7 @@ A Fourier series is an expansion of a periodic function f(x) in terms of an infi
 
 [^1]: http://mathworld.wolfram.com/FourierSeries.html
 
-Mathematically in a simple sense an arbitrary function $$f(t)$$ can be decomposed as:
+In simple terms, an arbitrary function $$f(t)$$ can be decomposed as:
 
 $$
 f(x) = a_0 + \sum_{n=1}^{\infty} a_n cos(nx) + b_n sin(nx) 
@@ -68,7 +68,7 @@ We shall explore this concept by making two waveforms using sinusoids:
 ### 3.2.1. A square wave
 <span id="321-a-sqaure-wave"></span>
 
-From [Lab 1]({{ site.baseurl }}/dsplab-intro/), we have the function generator. We use that to make a square wave of amplitude = 1. 
+From [Lab 1]({{ site.baseurl }}/dsplab-intro/), we have the function generator. We use that to make a square wave with an amplitude of 1. 
 
 Mathematically it can be written as:
 
@@ -80,7 +80,7 @@ f(x) =
   \end{cases}\ and\ f(x+2\pi)=f(x)
 $$ 
 
-Which has a period of $$2\pi$$.  For an arbitrary period P:
+This has a period of $$2\pi$$.  For an arbitrary period P:
 
 $$
 f(x) = 
@@ -106,7 +106,7 @@ f(x) = \frac{1}{2} + \sum_{k=1}^{\infty} \frac{2}{(2k-1)\pi} sin[\frac{2\pi}{P}(
 $$
 
 
-Use more and more sources to add additional sinusoids and see what waveform you get after each added term.  How many terms until you're square wave looks good?  5?  10?  
+Use more and more sources to add additional sinusoids and see what waveform you get after each added term.  How many terms until your square wave looks good?  5?  10?  
 
 
 
@@ -114,7 +114,7 @@ It should look similar to this:
 
 ![square wave]({{ site.baseurl }}/images/fourier-series/square-wave.png)
 
-This analysis matters in digital design. Many digital signals use square waves to represent ones and zeros.  So if your signal is at 10MHz, how fast should the electronics and design work?
+This analysis matters in digital design. Many digital signals use square waves to represent ones and zeros.  So if your signal is at 10 MHz, how fast should the electronics and design work?
 
 
 [↑ Back to top](#)
@@ -145,11 +145,11 @@ It should give an output like this:
 
 ### 3.2.3. A sawtooth wave
 
-Now mathematically define a sawtooth wave and find it's Fourier series expansion.  Then create its flow-graph, again with more and more Fourier components.  Again, do you need more/less Fourier components as compared to a square or triangle wave?  
+Now mathematically define a sawtooth wave and find its Fourier series expansion.  Then create its flowgraph, again with more and more Fourier components.  Again, do you need more or fewer Fourier components than for a square or triangle wave?  
 
 ## 3.3. Fourier series and Fourier transforms
 
-We segue into the concept of Fourier transforms directly by seeing how they relate to fourier series. First some mathematics to associate familiarity, the Fourier transform of $$x(t)$$ is given by:
+We segue into the concept of Fourier transforms directly by seeing how they relate to Fourier series. The Fourier transform of $$x(t)$$ is given by:
 
 $$
 X(\omega) = \int_{-\infty}^{+\infty} x(t) cos(\omega t)dt -i \int_{-\infty}^{+\infty} x(t) sin(\omega t) = \int_{-\infty}^{+\infty}x(t)e^{-i\omega t}dt
@@ -171,7 +171,7 @@ $$
 
 where $$X(\omega)$$ is the Fourier transform and $$\omega_o = \frac{2\pi}{T}$$
 
-**In summary, the Fourier series of a signal is a sum of sines and cosines. And, the Fourier transform decomposes the signal into it's its frequency components with their relative strength. This can be visually seen in a neat animation as shown below ( *credit: wikipedia* ) and in the next section**
+**In summary, the Fourier series of a signal is a sum of sines and cosines. And, the Fourier transform decomposes the signal into its frequency components with their relative strengths. The animation below shows this (*credit: Wikipedia*), and so does the next section.**
 
 ![animation FS]({{ site.baseurl }}/images/fourier-series/fourier-series-and-transform.gif)
 
@@ -181,9 +181,9 @@ where $$X(\omega)$$ is the Fourier transform and $$\omega_o = \frac{2\pi}{T}$$
 
 Use the [Square wave](#321-a-square-wave) and the [Triangle wave](#322-a-triangle-wave) flowgraphs from the previous exercise.
 
-First use a ``signal source`` block to make a square wave and feed the signal into a ``QT frequency sink``
+First use a ``signal source`` block to make a square wave and feed the signal into a ``QT frequency sink``.
 
-**The Frequency Sink takes the Fourier Transform of the incoming signal and plots the output of the Fourier transform**
+**The Frequency Sink takes the Fourier transform of the incoming signal and plots the result.**
 
 Add another ``QT Frequency Sink`` with one input per sinusoid in the Fourier series. Feed each sinusoid into its own input 
 
@@ -195,24 +195,24 @@ The colored peaks are the Fourier transforms of the individual sinusoids. Do the
 
 Repeat this exercise for the triangle wave.
 
-We've been taking Fourier transform of the signal every time we see a plot with frequency in the time axes. 
+We take a Fourier transform every time we plot a signal against frequency. 
 
- We shall visit Fourier transforms in detail again that in Lab 5. 
+ Lab 5 returns to Fourier transforms in detail. 
 
 ### 3.3.2. Example
 
-We can use gnuradio-companion to display a signal's Fourier components graphically.  Create a flow-graph with a signal source->FFT(Fourier transform)-> complex to real/imag -> vector sinks.  The output of the real-part contains the cosine components of the transform.  The imaginary part contains the sine components of the Fourier expansion.  
+We can use gnuradio-companion to display a signal's Fourier components graphically.  Create a flowgraph with a signal source -> FFT (Fourier transform) -> complex to real/imag -> vector sinks.  The output of the real-part contains the cosine components of the transform.  The imaginary part contains the sine components of the Fourier expansion.  
 
 Plot the time series to inspect your input. Use the frequency sink to read component frequencies.  
 
 An example flowgraph looks like:
 ![sawtooth]({{ site.baseurl }}/images/fourier-series/sawtooth-wave.png)
 
-The FFT block is a special block which does the Fourier transform really fast. Play around with the FFT block and your general waveform generator from Lab 1 to take their Fourier transform.  Use this to read off the Fourier series coefficients.  This can still be used with a periodic signal with much less obvious structure.
+The FFT block does the Fourier transform really fast. Play around with the FFT block and your general waveform generator from Lab 1 to take their Fourier transform.  Use this to read off the Fourier series coefficients.  This can still be used with a periodic signal with much less obvious structure.
 
 ## 3.4. Fourier transform pairs
 
-Let us revisit Fourier transform by exploring the concept through their various properties. Refer to this [Table of Fourier Transform Pairs and Properties (view PDF)](https://ws.binghamton.edu/fowler/fowler%20personal%20page/EE301_files/FT%20Tables_rev3.pdf) and implement in GNU Radio the following :
+Let us explore Fourier transforms through their properties. Refer to this [Table of Fourier Transform Pairs and Properties (view PDF)](https://ws.binghamton.edu/fowler/fowler%20personal%20page/EE301_files/FT%20Tables_rev3.pdf) and implement the following in GNU Radio:
 
 1. Fourier transform of a sinusoid
 2. Fourier transform of the sinusoid delayed by one sample
@@ -221,13 +221,13 @@ Let us revisit Fourier transform by exploring the concept through their various 
 5. Demonstrate convolution with a square wave. *Hint: Choose ``reverse`` in the ``Forward/Reverse`` option to perform an inverse Fourier transform. Hint: The output should be a triangle wave*
 6. Fourier transform  a square pulse of different widths (i.e. tau *refer lab 1.3.1*)
 
-Try to implement other properties from the link of Fourier transform pairs and properties as well. 
+Try to implement other properties from the table as well.
 
-**NOTE: Use the ``FFT`` Block for the above exercises. Use complex sources. The `FFT` block takes an input vector and outputs a complex vector. Use to appropriate stream to vector and complex to real/imaginary convertor blocks where necessary**
+**NOTE: Use the ``FFT`` Block for the above exercises. Use complex sources. The `FFT` block takes an input vector and outputs a complex vector. Add stream-to-vector and complex-to-real/imaginary converter blocks where needed.**
 
-**The power of the FFT output is given by multiplying the complex output of the FFT by its complex conjugate**
+**The power of the FFT output is given by multiplying the complex output of the FFT by its complex conjugate.**
 
-**Use vector sinks for vector signals. Their data arrives in fixed-size chunks (vector length)**
+**Use vector sinks for vector signals. Their data arrives in fixed-size chunks (vector length).**
 
 [↑ Back to top](#)
 

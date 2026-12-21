@@ -25,11 +25,11 @@ Why does the horn have these dimensions? How do they relate to observing the 21 
 
    - a low-noise amplifier (LNA)
    
-       All of the following work fine for use with the horn telescope. The DSPIRA LNA is the most stable and long lasting.
+       All of the following work fine for use with the horn telescope. The DSPIRA LNA is the most stable and long-lasting.
 
       * Best option: the DSPIRA LNA – click on the [Detailed information and instructions]({{ site.baseurl }}/DetailedLNAInstructions)
       * Next best option: [Low Noise Amplifier Filtered Hydrogen Line 1420 MHz LNA *32 dB* Gain LNA with Bias Tee](https://gpio.com/products/hydrogen-line-lna-with-bias-tee) 
-      * Next best option: [Nooelec SAWbird+ H1](https://www.nooelec.com/store/sdr/sdr-addons/sawbird-h1.html). This module combines a SAW filter and cascaded low-noise amplifiers for hydrogen line observations
+      * Next best option: [Nooelec SAWbird+ H1](https://www.nooelec.com/store/sdr/sdr-addons/sawbird-h1.html). This module combines a SAW filter and cascaded low-noise amplifiers for hydrogen line observations.
 
    - an Airspy software-defined radio: [Airspy R2](https://airspy.com/airspy-r2) 
 

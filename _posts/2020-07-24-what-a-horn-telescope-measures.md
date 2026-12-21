@@ -37,7 +37,7 @@ As mentioned above, part of the signal displayed in the graph is from sources th
 
 ![spectrum background]({{ site.baseurl }}/images/observing/background-spectrum.png)
 
-Point the telescope toward different sky regions, the ground, a building, or a tree. The highlighted spectral feature keeps its characteristic shape. For stronger signals, the height of the graph will increase, but this general background shape is always there. This is a result of the data signal processing electronics of the telescope system.
+Point the telescope toward different sky regions, the ground, a building, or a tree. The highlighted spectral feature keeps its characteristic shape. For stronger signals, the height of the graph will increase, but this general background shape is always there. This is a result of the signal processing electronics of the telescope system.
 
 The Airspy SDR also typically produces a single spike at 1420.0 MHz. This comes from the Airspy electronics and is not of interest to us.
 

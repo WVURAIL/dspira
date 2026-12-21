@@ -31,7 +31,7 @@ preparation: "Use this route when building an amplifier. Review soldering steps 
 
 1. There is no best order for soldering the components onto the circuit board. If you are new to soldering, complete all components of one type before moving to the next. Beginners typically solder components in this order: capacitors, resistors, inductors, transistors, ICs, SMA connectors, and the cover. Capacitors and resistors are easiest to solder onto the board. Start with them to practice the techniques.  
 2. Experienced builders can start with the hardest components. Try this order: transistors, ICs, inductors, resistors, capacitors, SMA connectors, and the cover.  
-3. The following is an easy to read diagram of the circuit board. Each type of component is color coded and labelled. The orientation of each component is also indicated (vertical or horizontal).
+3. The following is an easy-to-read diagram of the circuit board. Each type of component is color-coded and labeled. The orientation of each component is also indicated (vertical or horizontal).
 
 ![Image of the Component Locations on the Circuit Board](https://raw.githubusercontent.com/WVURAIL/dspira-hardware/main/assembly/component-locations.jpg)
 
@@ -93,7 +93,7 @@ Soldering an IC is similar to soldering transistors U1 and U3. Watch the video b
 
 ### Soldering the SMA connectors
 
-There are two SMA connectors on the circuit board: X1 and X2. One SMA connects the antenna feed to the LNA \(X1\). The other connects the LNA output to the AirSpy \(X2\). Watch the video below for a demonstration of soldering an SMA connector.
+There are two SMA connectors on the circuit board: X1 and X2. One SMA connects the antenna feed to the LNA \(X1\). The other connects the LNA output to the Airspy \(X2\). Watch the video below for a demonstration of soldering an SMA connector.
 
 <figure class="lesson-video" id="video-3jxUv_rlqTI">
 {% include youtube.html title="Soldering an SMA connector onto the circuit board" url="https://youtu.be/3jxUv_rlqTI" video="3jxUv_rlqTI" %}

@@ -19,7 +19,7 @@ preparation: "Read the teacher notes before introducing celestial coordinates. S
 [Teacher notes (view PDF)]({{ site.baseurl }}/assets/lessons/observation-planning/coordinate-systems-teacher-notes.pdf){: .btn .btn-wvu-blue}
 
 The following are videos from Dr. Loren Anderson at West Virginia University's Department of Physics and Astronomy.  
-They are short clips from the his 2nd lecture given to the DSPIRA Teachers during July 2019.
+They are short clips from the second lecture given to the DSPIRA teachers in July 2019.
 
 ## Intro to motion in the sky
 

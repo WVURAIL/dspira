@@ -12,12 +12,12 @@ Karl Jansky discovered radio waves from beyond Earth in 1932, launching radio as
 
 <img alt="Green Bank Telescope at dusk: a giant white off-axis dish atop a lattice tower, dwarfing a smaller dish telescope in the distance" class="img-circle" style="float:left;" src="{{ '/images/astronomy/green-bank-telescope.jpg' | relative_url }}">
 
-The DSPIRA program truly encompasses the full nature of this symbiotic relationship between Science and Engineering.  You can now build a simple horn telescope to receive and interpret astronomical radio signals.  The *Receiver electronics* and *Software setup* modules on this website take you through getting the instrument ready.   
+The DSPIRA program truly encompasses the full nature of this symbiotic relationship between science and engineering.  You can now build a simple horn telescope to receive and interpret astronomical radio signals.  The *Receiver electronics* and *Software setup* modules on this website take you through getting the instrument ready.   
 
 This module builds the astronomy knowledge needed to use a horn telescope. Its observations and research activities suit high school students and hobbyists.
 
 ## Astronomy topics
-Each topic provides roughly one to two weeks of lessons for a high school or college class. Class assignments, online activities, and videos build a foundation in radio astronomy. The Topics are reasonably sequential. The “Tools” is an essential starting point.  “Earth’s Speed” could be done on its own track.  “Milky Way” should be done before “Velocity Curve”.  The "Additive Interferometry" investigation involves some additional electronic equipment, but it is a neat demonstration of wave interference. 
+Each topic provides roughly one to two weeks of lessons for a high school or college class. Class assignments, online activities, and videos build a foundation in radio astronomy. The topics are reasonably sequential. “Tools” is an essential starting point.  “Earth’s Speed” could be done on its own track.  “Milky Way” should be done before “Velocity Curve”.  The "Additive Interferometry" investigation involves some additional electronic equipment, but it is a neat demonstration of wave interference. 
 
 ### 1. Tools for observational astronomy
 <img alt="Celestial sphere centered on Earth, gridded by right ascension hours and declination degrees, with the celestial equator in red and ecliptic in green" src="{{ '/images/astronomy/equatorial-coordinate-system.png' | relative_url }}" align="left" width="120px"/> - Beginners first learn basic tools for exploring their local sky. They study “electromagnetic radiation”, where “radio” fits, and what observations reveal.

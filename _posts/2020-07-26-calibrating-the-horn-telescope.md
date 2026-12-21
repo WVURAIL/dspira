@@ -27,9 +27,9 @@ Software checks confirm the reference-saving behavior described here. The full p
 
    * For the best results, after starting the program, allow the system to warm up for approximately 20 minutes before calibrating.
 
-   * Re-calibrations can be done any time during a viewing session. 
+   * You can recalibrate at any time during a viewing session. 
 
-   * For consistency, it is recommended to re-calibrate occasionally during a viewing session.
+   * For consistency, recalibrate occasionally during a viewing session.
 
 ## Procedure 
 

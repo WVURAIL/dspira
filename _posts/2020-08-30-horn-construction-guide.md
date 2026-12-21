@@ -33,7 +33,7 @@ The **low-noise amplifier** (LNA) connects to the antenna probe through an SMA c
     
 Some options for obtaining a low-noise amplifier include the following. All of these will work with the DSPIRA horn telescope and software.
 
-+ Best option: the DSPIRA LNA. WVU Professor Kevin Bandura designed this amplifier for a 1420 MHz radio telescope. This option requires ordering the circuit board and components, and then assembling the components by soldering. Details on ordering the parts and instructions on how to solder the circuit are provided [here.]({{ site.baseurl }}/DetailedLNAInstructions)
++ Best option: the DSPIRA LNA. WVU Professor Kevin Bandura designed this amplifier for a 1420 MHz radio telescope. This option requires ordering the circuit board and components, and then assembling the components by soldering. Details on ordering the parts and instructions on how to solder the circuit are provided [here]({{ site.baseurl }}/DetailedLNAInstructions)
 
     The parts for this circuit cost approximately $60.
 
@@ -63,4 +63,4 @@ A less expensive option is the [Airspy Mini](https://airspy.com/airspy-mini/), $
 
 A coaxial cable (SMA male to SMA male, such as LMR-240) is needed to connect the LNA to the SDR. Refer to the diagram above. Typically a 10 ft length is adequate, but any length up to 25 ft should work fine.
 
-The SDR comes with a cable for plugging it into a USB port on the computer. The spectrometer program on the computer is run on GNU Radio, which is a free and open source software program. Information about setting up the computer with the necessary software can be found [here.]({{ site.baseurl }}/HornOperation_computerSystems)
+The SDR comes with a cable for plugging it into a USB port on the computer. The spectrometer program on the computer is run on GNU Radio, which is free and open-source software. Information about setting up the computer with the necessary software can be found [here]({{ site.baseurl }}/HornOperation_computerSystems)
