@@ -14,7 +14,7 @@ equipment: "An Ubuntu 20.04 computer with GNU Radio 3.8 and the listed build dep
 preparation: "Use this optional historical route only for the matching environment. Otherwise, follow the current DSPIRA installation guide."
 ---
 
-This historical guide uses the frozen `gr38` tag. It preserves the older combined package and its application paths.
+This historical guide uses the `gr38` branch of gr-radio_astro. It keeps the older combined package and its application paths.
 For current software, use the [DSPIRA software guide]({{ '/software/' | relative_url }}).
 
 
@@ -28,11 +28,11 @@ Complete the following steps:
    ```
       sudo apt install gnuradio gr-osmosdr airspy python3-h5py python3-ephem git cmake liborc-0.4-dev -y
    ```
-   3. To clone the repository: type the following in the terminal and press Enter: `git clone --branch gr38 https://github.com/WVURAIL/radio-research-software.git gr-radio_astro`
+   3. To clone the repository: type the following in the terminal and press Enter: `git clone --branch gr38 https://github.com/WVURAIL/gr-radio_astro.git`
 
    4. Switch to the gr-radio_astro directory: `cd gr-radio_astro`
 
-   5. Confirm the historical release by typing: `git describe --tags --exact-match`
+   5. Confirm the version by typing `git status`. It should say `On branch gr38`.
 
    6. Make a build directory: `mkdir build`, and then move to it: `cd build`  
       
@@ -69,7 +69,6 @@ Complete the following steps:
    
 ## Updating an older installation
 
-The `gr38` tag is a frozen release, not an update branch.
+The `gr38` branch is kept for GNU Radio 3.8 and gets no new features.
 Keep existing receiver settings and customized flowgraphs before changing environments.
 For current development, use the [DSPIRA installation guide]({{ '/install-software/' | relative_url }}) with GNU Radio 3.10.
-Do not use `git pull` to update this historical tag.
