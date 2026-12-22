@@ -41,7 +41,11 @@ You can use an out-of-tree module to instead save the data to an HDF5 file, whic
 sudo apt install gnuradio-dev cmake build-essential pkg-config libboost-all-dev libgmp-dev liborc-0.4-dev libsndfile1-dev python3-dev python3-numpy pybind11-dev python3-pybind11
 ```
 
-With GNU Radio 3.8 or 3.7, type `sudo apt install swig` instead.
+With GNU Radio 3.8 or 3.7, use this command instead:
+
+```
+sudo apt install swig cmake build-essential gnuradio-dev libboost-all-dev liborc-0.4-dev libcppunit-dev
+```
 
 1.) Clone the repository into an appropriate folder/repository: 
 
