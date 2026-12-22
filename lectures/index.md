@@ -76,4 +76,4 @@ Dr. Kevin Bandura   ( DSPIRA 2017, 2018 )
 [Personal Webpage](http://community.wvu.edu/%7Ekmbandura/)
 
 Pranav Sanghavi
-mail: pranav [dot] sanghavi [at] mail.wvu.edu
+mail: rail [at] wvu.edu
