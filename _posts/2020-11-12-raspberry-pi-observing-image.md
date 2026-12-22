@@ -87,7 +87,7 @@ This file must be downloaded to your host computer.  Transfer will take a while.
 
 ### Transfer to an SD card
 
-I use the free balenaEtcher program (https://www.balena.io/etcher/) to write this OS to telescope SD cards.   I usually use 32 GB cards, but 16 GB cards are sufficient, as the OS is only 9.5 GB.   Etcher can write the compressed file directly to the SD card. You do not need to uncompress it first.
+I use the free balenaEtcher program (https://etcher.io/) to write this OS to telescope SD cards.   I usually use 32 GB cards, but 16 GB cards are sufficient, as the OS is only 9.5 GB.   Etcher can write the compressed file directly to the SD card. You do not need to uncompress it first.
 
 After configuring your Raspberry Pi, remove its SD card. Archive the card with the Linux “dd” command. Before writing the SD image, I try to clean up any unused files and observations first.
 

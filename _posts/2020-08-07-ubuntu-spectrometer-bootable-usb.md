@@ -16,7 +16,7 @@ preparation: "Choose an image and check computer boot support. Back up the selec
 
 ## Image the flash drive {#image-the-flashdrive}
 
-1. First, install *balenaEtcher*. This tool writes images to SD cards, USB drives, and other removable devices across different operating systems. It can be downloaded from <https://www.balena.io/etcher/>.
+1. First, install *balenaEtcher*. This tool writes images to SD cards, USB drives, and other removable devices across different operating systems. It can be downloaded from <https://etcher.io/>.
 
 2. Download the file [ubuntu_radio_astro08_2022_2.zip](https://drive.google.com/file/d/1qAk6Z-XyFaoyRFH1mHWrmuKy9UBirV1s/view?usp=sharing) on Windows 10 or 11, or on Ubuntu 22.04 or later. This file will create a self-contained persistent Ubuntu 22.04 computer environment.
 

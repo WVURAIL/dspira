@@ -51,7 +51,7 @@ Installing Ubuntu on a Windows computer requires three steps. Partition the hard
 
    1. You need to [download Ubuntu Desktop 22.04 ISO](http://releases.ubuntu.com/22.04/){:target="_blank"} onto the hard drive in Windows. You want to choose the Desktop version. It will take some time to download this file.
       
-   2. Download [balenaEtcher](https://etcher.balena.io/){:target="_blank"} for Windows and install it if you don’t already have it.
+   2. Download [balenaEtcher](https://etcher.io/){:target="_blank"} for Windows and install it if you don’t already have it.
 
    3. Insert a 32 GB or larger flash drive in the USB port.
    

@@ -46,7 +46,7 @@ Video for the activity: [Modeling Earth's motion around the Sun teacher video](#
 </figure>
 
 ## 3. Earth's motion with respect to the galactic center
-The previous activity produced an Earth orbit model. Its numbered days now need actual calendar dates.  Use [Stellarium Web](https://stellarium-web.org/) to connect calendar dates with the student's model.   
+The previous activity produced an Earth orbit model. Its numbered days now need actual calendar dates.  Use [Stellarium Web](https://stellarium.com/sky/) to connect calendar dates with the student's model.   
 
 Student activity: [Earth's motion with respect to the galactic center student worksheet (view PDF)]({{ site.baseurl }}/assets/worksheets/earth-orbit/finding-the-galactic-center.pdf)
 

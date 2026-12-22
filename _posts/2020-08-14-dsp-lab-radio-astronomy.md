@@ -212,7 +212,7 @@ Save the spectrometer data for science! (Use File Sink)
 
 ## Image credits
 
-1. The windows, the two types of spectrometers, and FFT and Hann responses: [arXiv:1607.03579 (view PDF)](https://arxiv.org/pdf/1607.03579.pdf)
+1. The windows, the two types of spectrometers, and FFT and Hann responses: [arXiv:1607.03579 (view PDF)](https://arxiv.org/pdf/1607.03579)
 2. The PFB flowgraph, spectral leakage demo, [https://casper.berkeley.edu/wiki/The_Polyphase_Filter_Bank_Technique](https://casper.berkeley.edu/wiki/The_Polyphase_Filter_Bank_Technique)
 3. IQ diagram [https://www.dsprelated.com/showarticle/192.php](https://www.dsprelated.com/showarticle/192.php)
 

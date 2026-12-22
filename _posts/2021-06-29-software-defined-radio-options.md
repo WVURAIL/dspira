@@ -18,7 +18,7 @@ A software-defined radio (SDR) is needed for digitizing the radio signal to feed
 
 Options:
 
-+ The SDR we prefer is the [Airspy R2](https://airspy.com/airspy-r2), $169. This operates in a 10 MHz bandwidth and is the SDR that the DSPIRA software is coded for.
++ The SDR we prefer is the [Airspy R2](https://airspy.com/airspy-r2/), $169. This operates in a 10 MHz bandwidth and is the SDR that the DSPIRA software is coded for.
 
 + A less expensive option is the [Airspy Mini](https://airspy.com/airspy-mini/), $99. It operates in a 6 MHz bandwidth. Only a minor adjustment to the software is needed if this SDR is used. For details see the [spectrometer source block settings page]({{ site.baseurl }}/Spectrometer_sourceblock_settings).
 
