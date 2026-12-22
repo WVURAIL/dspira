@@ -66,7 +66,6 @@ Astronomy:
 
 Dr. Loren Anderson  ( DSPIRA 2017, 2018 )
 [Department Webpage](https://physics.wvu.edu/directory/faculty/loren-anderson)
-[Personal Webpage](http://community.wvu.edu/~ldanderson/)
 
 Dr. D. J. Pisano  ( DSPIRA 2017 ) 
 
