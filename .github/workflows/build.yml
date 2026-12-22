@@ -38,7 +38,7 @@ jobs:
       run: |
         python3 tools/export_assembly_guides.py --check
         python3 tools/test_export_assembly_guides.py
-        python3 -m pip install --quiet PyMuPDF==1.28.2
+        python3 -m pip install --quiet PyMuPDF==2.3
         python3 -m pip install --quiet -r tools/notebook-requirements.txt
         bundle exec jekyll build --trace --config _config.yml,tools/velocity-lab.yml
         python3 tools/test_publish_assets.py

@@ -76,7 +76,7 @@ External publications and historical research references retain their publisher'
 After building the site, run the document checks:
 
 ```sh
-python3 -m pip install PyMuPDF==1.28.2
+python3 -m pip install PyMuPDF==2.3
 python3 tools/check_teaching_documents.py --site _site --style
 ```
 
