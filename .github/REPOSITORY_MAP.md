@@ -30,7 +30,7 @@ The public map is generated from `_data/repository_links.json` and available at
 - See ARCHIVE_RETIREMENT.md for current hosting ownership and retained material.
 - Original commit messages, tags, citations, binary documents, and frozen research
   instructions retain historical names. Their continued presence is intentional.
-- Ubuntu 20.04 instructions use the preserved gr38 release line. They do not refer
+- Ubuntu 20.04 instructions use the gr38 branch of gr-radio_astro. They do not refer
   to the current application directory and must not be rewritten as current installs.
 
 ## Audit scope
