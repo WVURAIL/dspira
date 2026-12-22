@@ -61,7 +61,7 @@ This image requires a minimum of 16 GB of space on the SD card.
 Use the sections below to choose an operating system, install Ubuntu, and set up the radio astronomy software.
 ### Operating system requirement
 
-1. Ubuntu for Raspberry Pi [More about Ubuntu on the Raspberry Pi](https://ubuntu.com/raspberry-pi)
+1. Ubuntu for Raspberry Pi [More about Ubuntu on the Raspberry Pi](https://ubuntu.com/download/raspberry-pi)
 
 This historical setup guide describes older GNU Radio versions. For the maintained library and classroom applications, use the [software guide]({{ '/software/' | relative_url }}).
 

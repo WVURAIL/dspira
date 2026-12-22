@@ -172,11 +172,11 @@ Radio reception and audio playback still require compatible hardware.
 
 1. AM radio (see above)
 2. Narrow-band FM (the same as FM, with a narrower filter passband)
-3. [Listen to and get airplane ADS-B data](http://www.rtl-sdr.com/adsb-aircraft-radar-with-rtl-sdr/)
+3. [Listen to and get airplane ADS-B data](https://www.rtl-sdr.com/adsb-aircraft-radar-with-rtl-sdr/)
 To try it yourself, get this software: [dump1090](https://github.com/MalcolmRobb/dump1090) 
 4. Listen to ham radio chatter (usually amplitude modulated)
-5. EMS, police, and local services radio: [local scanners and frequencies](https://www.radioreference.com/apps/db/)
-6. WeatherFAX. Get the latest images of weather data from naval bases: [http://www.rtl-sdr.com/receiving-weather-rtty-rtl-sdr/](http://www.rtl-sdr.com/receiving-weather-rtty-rtl-sdr/)  
+5. EMS, police, and local services radio: [local scanners and frequencies](https://www.radioreference.com/db/)
+6. WeatherFAX. Get the latest images of weather data from naval bases: [https://www.rtl-sdr.com/receiving-weather-rtty-rtl-sdr/](https://www.rtl-sdr.com/receiving-weather-rtty-rtl-sdr/)  
 7. Explore satellite reception using a currently operating satellite and compatible equipment.
 The former NOAA-15, NOAA-18, and NOAA-19 APT examples no longer receive live images.
 [NOAA retired those satellites in 2025](https://ospo.noaa.gov/operations/poes/status.html).
