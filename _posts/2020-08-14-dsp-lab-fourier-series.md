@@ -54,7 +54,7 @@ for all values of $$t$$. The smallest value of $$T$$ for which this is true is c
 
 A Fourier series is an expansion of a periodic function f(x) in terms of an infinite sum of sines and cosines. The computation and study of Fourier series is known as harmonic analysis and is extremely useful as a way to break up an arbitrary periodic function into a set of simple terms that can be plugged in, solved individually, and then recombined to obtain the solution to the original problem or an approximation to it to whatever accuracy is desired or practical. [^1]
 
-[^1]: http://mathworld.wolfram.com/FourierSeries.html
+[^1]: https://mathworld.wolfram.com/FourierSeries.html
 
 In simple terms, an arbitrary function $$f(t)$$ can be decomposed as:
 
