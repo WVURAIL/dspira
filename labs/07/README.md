@@ -22,7 +22,7 @@ Lets use our telescopes!
 *Install Python*
 
 ```bash
-sudo apt install ipython ipython3
+sudo apt install ipython3
 sudo apt install jupyter
 ```
 
