@@ -41,6 +41,8 @@ You can use an out-of-tree module to instead save the data to an HDF5 file, whic
 sudo apt install gnuradio-dev cmake build-essential pkg-config libboost-all-dev libgmp-dev liborc-0.4-dev libsndfile1-dev python3-dev python3-numpy pybind11-dev python3-pybind11
 ```
 
+With GNU Radio 3.8 or 3.7, type `sudo apt install swig` instead.
+
 1.) Clone the repository into an appropriate folder/repository: 
 
 ```bash
@@ -53,6 +55,8 @@ git clone https://github.com/WVURAIL/gr-radio_astro.git
 cd gr-radio_astro
 mkdir build
 ```
+
+On an older computer, now switch to the matching version. With GNU Radio 3.8 (Ubuntu 20.04), type `git checkout gr38`. With GNU Radio 3.7 (Ubuntu 18.04), type `git checkout gr37-maint`.
 
 3.)  run cmake inside the build directory:
 
@@ -81,6 +85,8 @@ Blocks should now be available in gnuradio-companion.
  sudo apt install python3-h5py
  sudo apt install python3-ephem
  ```
+
+With GNU Radio 3.7, install `python-h5py` and `python-ephem` instead.
 
 Blocks should now be available in gnuradio-companion, in the 'radio_astro' section.
 

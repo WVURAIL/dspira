@@ -31,7 +31,7 @@ Depending on the kind of sink you use you have different kind of data formats - 
 Open IPython from the folder/directory where your data is saved:
 
 ```bash
-ipython --pylab
+ipython3 --pylab
 ```
 
 ```python

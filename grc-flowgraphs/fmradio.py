@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python2
 # -*- coding: utf-8 -*-
 ##################################################
 # GNU Radio Python Flow Graph
@@ -8,7 +8,7 @@
 # Generated: Tue Jun 26 15:46:15 2018
 ##################################################
 
-from packaging.version import Version as StrictVersion
+from distutils.version import StrictVersion
 
 if __name__ == '__main__':
     import ctypes
@@ -18,7 +18,7 @@ if __name__ == '__main__':
             x11 = ctypes.cdll.LoadLibrary('libX11.so')
             x11.XInitThreads()
         except:
-            print("Warning: failed to XInitThreads()")
+            print "Warning: failed to XInitThreads()"
 
 from PyQt5 import Qt
 from PyQt5 import Qt, QtCore
@@ -30,7 +30,6 @@ from gnuradio import filter
 from gnuradio import gr
 from gnuradio import qtgui
 from gnuradio.eng_option import eng_option
-from gnuradio.fft import window
 from gnuradio.filter import firdes
 from gnuradio.qtgui import Range, RangeWidget
 from optparse import OptionParser
@@ -93,14 +92,14 @@ class fmradio(gr.top_block, Qt.QWidget):
         self._channel_slider_win = RangeWidget(self._channel_slider_range, self.set_channel_slider, 'Fine tuning', "slider", float)
         self.top_layout.addWidget(self._channel_slider_win)
         self.rational_resampler_xxx_0 = filter.rational_resampler_ccc(
-                interpolation=24,
-                decimation=25,
-                taps=[],
-                fractional_bw=0,
+                interpolation=12,
+                decimation=5,
+                taps=None,
+                fractional_bw=None,
         )
         self.qtgui_sink_x_0 = qtgui.sink_c(
         	1024, #fftsize
-        	window.WIN_BLACKMAN_hARRIS, #wintype
+        	firdes.WIN_BLACKMAN_hARRIS, #wintype
         	center_freq, #fc
         	samp_rate, #bw
         	"", #name
@@ -110,7 +109,7 @@ class fmradio(gr.top_block, Qt.QWidget):
         	True, #plotconst
         )
         self.qtgui_sink_x_0.set_update_time(1.0/10)
-        self._qtgui_sink_x_0_win = sip.wrapinstance(self.qtgui_sink_x_0.qwidget(), Qt.QWidget)
+        self._qtgui_sink_x_0_win = sip.wrapinstance(self.qtgui_sink_x_0.pyqwidget(), Qt.QWidget)
         self.top_layout.addWidget(self._qtgui_sink_x_0_win)
 
         self.qtgui_sink_x_0.enable_rf_freq(True)
@@ -147,7 +146,7 @@ class fmradio(gr.top_block, Qt.QWidget):
                    -1, -1, -1, -1, -1]
         alphas = [1.0, 1.0, 1.0, 1.0, 1.0,
                   1.0, 1.0, 1.0, 1.0, 1.0]
-        for i in range(1):
+        for i in xrange(1):
             if len(labels[i]) == 0:
                 self.qtgui_histogram_sink_x_0.set_line_label(i, "Data {0}".format(i))
             else:
@@ -158,7 +157,7 @@ class fmradio(gr.top_block, Qt.QWidget):
             self.qtgui_histogram_sink_x_0.set_line_marker(i, markers[i])
             self.qtgui_histogram_sink_x_0.set_line_alpha(i, alphas[i])
 
-        self._qtgui_histogram_sink_x_0_win = sip.wrapinstance(self.qtgui_histogram_sink_x_0.qwidget(), Qt.QWidget)
+        self._qtgui_histogram_sink_x_0_win = sip.wrapinstance(self.qtgui_histogram_sink_x_0.pyqwidget(), Qt.QWidget)
         self.top_layout.addWidget(self._qtgui_histogram_sink_x_0_win)
         self.osmosdr_source_0 = osmosdr.source( args="numchan=" + str(1) + " " + 'airspy=0' )
         self.osmosdr_source_0.set_sample_rate(samp_rate)
@@ -173,14 +172,14 @@ class fmradio(gr.top_block, Qt.QWidget):
         self.osmosdr_source_0.set_antenna('', 0)
         self.osmosdr_source_0.set_bandwidth(0, 0)
 
-        self.low_pass_filter_0 = filter.fir_filter_ccf(10, firdes.low_pass(
-        	1, samp_rate, 100e3, 20e3, window.WIN_HAMMING, 6.76))
+        self.low_pass_filter_0 = filter.fir_filter_ccf(12, firdes.low_pass(
+        	1, samp_rate, 75e3, 25e3, firdes.WIN_HAMMING, 6.76))
         self.blocks_multiply_xx_0 = blocks.multiply_vcc(1)
         self.blocks_multiply_const_vxx_0 = blocks.multiply_const_vff((volume_slider, ))
         self.audio_sink_0 = audio.sink(48000, '', True)
         self.analog_wfm_rcv_0 = analog.wfm_rcv(
-        	quad_rate=240e3,
-        	audio_decimation=5,
+        	quad_rate=480,
+        	audio_decimation=10,
         )
         self.analog_sig_source_x_0 = analog.sig_source_c(samp_rate, analog.GR_COS_WAVE, center_freq-channel_slider, 1, 0)
 
@@ -226,7 +225,7 @@ class fmradio(gr.top_block, Qt.QWidget):
         self.samp_rate = samp_rate
         self.qtgui_sink_x_0.set_frequency_range(self.center_freq, self.samp_rate)
         self.osmosdr_source_0.set_sample_rate(self.samp_rate)
-        self.low_pass_filter_0.set_taps(firdes.low_pass(1, self.samp_rate, 100e3, 20e3, window.WIN_HAMMING, 6.76))
+        self.low_pass_filter_0.set_taps(firdes.low_pass(1, self.samp_rate, 75e3, 25e3, firdes.WIN_HAMMING, 6.76))
         self.analog_sig_source_x_0.set_sampling_freq(self.samp_rate)
 
     def get_channel_width(self):
