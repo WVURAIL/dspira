@@ -35,10 +35,10 @@ You can use an out-of-tree module to instead save the data to an HDF5 file, whic
 
 [gnuradio OOT radio astronomy package ](https://github.com/WVURAIL/gr-radio_astro)
 
-0.)  Make sure swig is installed
+0.)  Install the build packages
 
 ```
-sudo apt install swig
+sudo apt install gnuradio-dev cmake build-essential pkg-config libboost-all-dev libgmp-dev liborc-0.4-dev libsndfile1-dev python3-dev python3-numpy pybind11-dev python3-pybind11
 ```
 
 1.) Clone the repository into an appropriate folder/repository: 
@@ -70,6 +70,7 @@ make
 
 ```bash
 sudo make install
+sudo ldconfig
 ```
 
 Blocks should now be available in gnuradio-companion.
