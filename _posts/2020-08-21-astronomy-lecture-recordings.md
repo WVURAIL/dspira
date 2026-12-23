@@ -9,6 +9,8 @@ order: 8
 keywords: ["dark matter", "rotation curves", "Doppler effect", "gravity", "light", "stars", "slides", "video", "university"]
 permalink: /Astronomy_Lecture_Recordings/
 meta_description: "Watch six astronomy lectures from the DSPIRA summer institute. Find the slides, speaker information, and resources for further study."
+needs: "A browser"
+handouts: "astronomy-slides"
 equipment: "A browser for watching the lecture recordings. No telescope is needed."
 preparation: "Choose lecture topics that match your class. Preview the selected recordings before scheduling discussion."
 ---
