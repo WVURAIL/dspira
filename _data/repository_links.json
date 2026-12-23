@@ -110,7 +110,7 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/chart_recorder.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/chart_recorder.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/chart_recorder.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/chart_recorder.py"
   },
@@ -122,13 +122,13 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_chart_recorder.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/tests/blocks/qa_chart_recorder.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/qa_chart_recorder.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_chart_recorder.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/python/radio_astro/comparator.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/comparator.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/comparator.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/comparator.py"
   },
@@ -140,7 +140,7 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/correlate.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/correlate.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/correlate.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/correlate.py"
   },
@@ -152,13 +152,13 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_correlate.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/tests/blocks/qa_correlate.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/qa_correlate.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_correlate.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/csv_filesink.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/csv_filesink.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/csv_filesink.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/csv_filesink.py"
   },
@@ -170,13 +170,13 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_csv_filesink.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/tests/blocks/qa_csv_filesink.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/qa_csv_filesink.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_csv_filesink.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/hdf5_sink.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/hdf5_sink.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/hdf5_sink.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/hdf5_sink.py"
   },
@@ -188,13 +188,13 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_hdf5_sink.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/tests/blocks/qa_hdf5_sink.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/qa_hdf5_sink.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_hdf5_sink.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/integration.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/integration.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/integration.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/integration.py"
   },
@@ -206,13 +206,13 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_integration.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/tests/blocks/qa_integration.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/qa_integration.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_integration.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/png_print_spectrum.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/png_print_spectrum.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/png_print_spectrum.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/png_print_spectrum.py"
   },
@@ -224,25 +224,25 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/powerSpectrum.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/power_spectrum.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/power_spectrum.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/powerSpectrum.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/grc/radio_astro_powerSpectrum.block.yml",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/grc/radio_astro_power_spectrum.block.yml",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/grc/radio_astro_powerSpectrum.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_powerSpectrum.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_powerSpectrum.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/tests/blocks/qa_power_spectrum.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/qa_power_spectrum.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_powerSpectrum.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/python/radio_astro/running_norm_std.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/running_norm_std.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/running_norm_std.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/running_norm_std.py"
   },
@@ -254,13 +254,13 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/python/radio_astro/qa_running_norm_std.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/tests/blocks/qa_running_norm_std.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/qa_running_norm_std.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_running_norm_std.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/systemp_calibration.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/systemp_calibration.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/systemp_calibration.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/systemp_calibration.py"
   },
@@ -272,13 +272,13 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_systemp_calibration.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/tests/blocks/qa_systemp_calibration.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/qa_systemp_calibration.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_systemp_calibration.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/python/radio_astro/triggered_save_csv.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/triggered_save_csv.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/triggered_save_csv.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/triggered_save_csv.py"
   },
@@ -290,7 +290,7 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/vector_moving_average.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/vector_moving_average.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/vector_moving_average.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/vector_moving_average.py"
   },
@@ -302,7 +302,7 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_vector_moving_average.py",
-    "new": "https://github.com/WVURAIL/dspira-software/blob/main/tests/blocks/qa_vector_moving_average.py",
+    "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/dspira/qa_vector_moving_average.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_vector_moving_average.py"
   }
