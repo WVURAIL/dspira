@@ -26,7 +26,7 @@ sudo apt-get update
 sudo apt-get install gnuradio-dev gr-osmosdr airspy cmake build-essential git python3-h5py python3-matplotlib python3-yaml python3-ephem
 ```
 
-LimeSDR, PlutoSDR and SDRplay receivers need [their own drivers](https://github.com/WVURAIL/dspira-software/blob/main/docs/receivers.md) as well.
+For a LimeSDR, also install `gr-limesdr`. A PlutoSDR has [its own setup page]({{ '/PlutoSDR_installation' | relative_url }}).
 
 ## Install DSPIRA software
 
@@ -49,27 +49,10 @@ Restart GNU Radio Companion. The installed processing blocks appear in its **DSP
 From your `dspira-software` folder, open `applications/spectrometry/calibrated-spectrometer.grc`.
 Configure [receiver settings]({{ '/Spectrometer_sourceblock_settings' | relative_url }}) and [recording paths]({{ '/HornOperation_runningSpectrometer' | relative_url }}).
 
-## Run Glen Langston's NSF programs {#nsf-programs}
+## Glen Langston's programs {#nsf-programs}
 
-The programs named in the [LightWork memos]({{ site.lab_url }}/lightwork/), such as `NsfIntegrate24.py`, are included.
-They record hydrogen spectra and detect events.
-They save your settings and calibration in their own folder, so make a copy of it once. From your `dspira-software` folder, run:
-
-```sh
-mkdir -p ~/telescope
-cp -r applications/nsf ~/telescope/
-```
-
-Start a program from your copy:
-
-```sh
-cd ~/telescope/nsf
-python3 NsfIntegrate24.py
-```
-
-Spectra are saved in `~/telescope/data` and events in `~/telescope/events`.
-
-The [program guide](https://github.com/WVURAIL/dspira-software/tree/main/applications/nsf) lists the program for each receiver. It also explains how to record, calibrate and update your copy.
+The programs named in the [LightWork memos]({{ site.lab_url }}/lightwork/), such as `NsfIntegrate24.py`, are a package of their own, [lightwork-software](https://github.com/WVURAIL/lightwork-software).
+Its guide explains how to install them, record and calibrate. Both packages can be on one computer.
 
 ## Update an existing installation
 

@@ -5,10 +5,11 @@
 | Repository | Responsibility |
 | --- | --- |
 | dspira-site | Educational site, lessons, worksheets, teacher guides, small lesson-specific code |
-| dspira-software | Classroom telescope applications, Glen Langston's NSF programs, and the 20 blocks they use; copied from gr-radio_astro |
+| dspira-software | Seven classroom telescope applications and twelve processing blocks; copied from gr-radio_astro |
 | dspira-hardware | Physical designs and fabrication files; copied from os_radio_astro_hw |
 | transient-search | Pulsar and fast radio burst search, 2019; called radio-research-software until December 2026; copied from gr-transient and gr-radio_astro |
 | lightwork-memos | Numbered technical memos; copied from lightwork |
+| lightwork-software | Glen Langston's programs and their eight blocks, which the memos describe; copied from gr-radio_astro |
 | rail.wvu.edu | Lab website published separately from the lessons |
 | rail-preview | Archived approval preview; the lesson build carries its own stylesheet checks |
 

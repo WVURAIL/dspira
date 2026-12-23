@@ -13,10 +13,11 @@ Use the submission guide's download links to save these files. Save the Markdown
 ## Repository responsibilities
 
 - `dspira-site`: lessons, worksheets, teacher guides, lesson notebooks and examples, and website templates.
-- `dspira-software`: telescope programs, including Glen Langston's NSF programs, their processing blocks, and reusable observation-processing scripts.
+- `dspira-software`: classroom telescope programs, their processing blocks, and reusable observation-processing scripts.
 - `dspira-hardware`: board designs and fabrication files.
 - `transient-search`: notebooks and GNU Radio graphs for finding pulsars and fast radio bursts.
 - `lightwork-memos`: numbered technical memos.
+- `lightwork-software`: Glen Langston's programs, which the memos describe.
 - `rail.wvu.github.io`: the lab website.
 
 The older repositories stay as they are for people who still use them. Send changes to the ones above.

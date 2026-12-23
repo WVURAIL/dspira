@@ -104,6 +104,11 @@
     "behavior": "Copied here; the older repository stays available"
   },
   {
+    "old": "https://github.com/WVURAIL/gr-radio_astro/tree/main/examples/nsf",
+    "new": "https://github.com/WVURAIL/lightwork-software",
+    "behavior": "Updated copy; the old address still works"
+  },
+  {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/chart_recorder.py",
     "new": "https://github.com/WVURAIL/dspira-software/blob/main/python/gnuradio/dspira/chart_recorder.py",
     "behavior": "Updated copy of the block; the old address still works",

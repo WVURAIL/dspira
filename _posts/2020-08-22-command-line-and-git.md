@@ -116,9 +116,7 @@ told to. If you want to keep your changes, copy the file elsewhere first. Then:
 git stash
 ```
 
-which puts your changes aside so the pull can proceed. It also brings back the supplied
-version of every settings and calibration file you changed. If you ran the NSF programs
-in this folder, first copy their `.conf`, `.not`, `.hot` and `.ast` files elsewhere.
+which puts your changes aside so the pull can proceed.
 
 The first time you run that, git may stop and ask who you are:
 

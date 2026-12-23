@@ -52,4 +52,4 @@ Confirm reception and calibration with your equipment before collecting observat
 
 ## Glen Langston's PlutoSDR programs
 
-The NSF programs for this receiver, such as `NsfIntegrate45`, use a [different driver](https://github.com/WVURAIL/dspira-software/blob/main/docs/receivers.md#plutosdr).
+The programs in [lightwork-software](https://github.com/WVURAIL/lightwork-software) for this receiver, such as `NsfIntegrate45`, use a [different driver](https://github.com/WVURAIL/lightwork-software/blob/main/docs/receivers.md#plutosdr).
