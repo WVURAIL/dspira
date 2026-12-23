@@ -14,7 +14,7 @@
       "id": "nsf",
       "title": "NSF configurations and diagnostic figures",
       "current_label": "Current NSF application catalog",
-      "current_url": "https://github.com/WVURAIL/lightwork-software/tree/main/programs"
+      "current_url": "https://github.com/WVURAIL/gr-rail/tree/main/examples/nsf"
     },
     {
       "id": "audio",
