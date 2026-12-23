@@ -69,7 +69,7 @@ python3 NsfIntegrate24.py
 
 Spectra are saved in `~/telescope/data` and events in `~/telescope/events`.
 
-The [program guide](https://github.com/WVURAIL/dspira-software/tree/main/applications/nsf) lists the program for each receiver.
+The [program guide](https://github.com/WVURAIL/dspira-software/tree/main/applications/nsf) lists the program for each receiver. It also explains how to record, calibrate and update your copy.
 
 ## Update an existing installation
 
