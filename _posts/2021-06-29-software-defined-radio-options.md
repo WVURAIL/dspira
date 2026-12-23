@@ -29,7 +29,10 @@ Options:
 + ADALM-PLUTO uses the PlutoSDR source block, which needs additional installation steps on Linux. Change both its sample rate and tuning frequency. For details see the [spectrometer source block settings page]({{ site.baseurl }}/Spectrometer_sourceblock_settings).
 
 
-Glen Langston's [programs](https://github.com/WVURAIL/lightwork-software#choose-a-program) come ready for the RTL-SDR, Airspy, Airspy Mini, PlutoSDR and SDRplay RSP1A.
+Our software, [gr-rail]({{ '/install-software/' | relative_url }}), has programs that are set up for these receivers:
+
++ [DSPIRA's spectrometers](https://github.com/WVURAIL/gr-rail/blob/main/examples/dspira/README.md#telescope) for the Airspy R2, RTL-SDR, PlutoSDR and LimeSDR
++ [Glen Langston's programs](https://github.com/WVURAIL/gr-rail/blob/main/examples/nsf/README.md#choose-a-program) for the RTL-SDR, Airspy, Airspy Mini, PlutoSDR and SDRplay RSP1A
 
 For source block changes, see the [spectrometer source block settings page]({{ site.baseurl }}/Spectrometer_sourceblock_settings).
 

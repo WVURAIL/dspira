@@ -2,18 +2,17 @@
 layout: page
 title: Set up telescope software
 permalink: /software/
-meta_description: "Prepare DSPIRA telescope software with compatibility guidance. Find installation steps, application downloads, receiver settings, and support."
-lead: Check compatibility before choosing an installation route or scheduling classroom observations.
+meta_description: "Set up gr-rail, the software for DSPIRA telescopes. Find installation steps, programs, receiver settings, and the folder for your observations."
+lead: Check your computer and receiver before choosing an installation route or scheduling classroom observations.
 ---
 
 ## Before you install
 
-The existing telescope lessons describe Ubuntu and GNU Radio with a compatible SDR receiver.
-Check your computer, receiver model, and GNU Radio version together. Installation success alone does not verify receiver operation or calibration.
+The telescope programs are part of [gr-rail](https://github.com/WVURAIL/gr-rail), our package for GNU Radio. It also has the blocks they use.
+You need GNU Radio 3.10 on Ubuntu 22.04, 24.04 or 26.04, and a compatible SDR receiver.
 
-**Generation checks pass on GNU Radio 3.10.** All seven classroom applications generate Python successfully with the DSPIRA blocks installed.
-Generated Python also passes syntax checks. Receiver operation and hardware calibration still need testing.
-Read the [compatibility results and remaining checks](https://github.com/WVURAIL/dspira-software/blob/main/docs/compatibility.md) before using these applications in class.
+Check your computer, receiver model, and GNU Radio version together.
+Installation success alone does not verify receiver operation or calibration. Test both with your own telescope before class.
 
 Email [rail@wvu.edu](mailto:rail@wvu.edu) with your operating system, GNU Radio version, and receiver model for setup guidance.
 
@@ -21,26 +20,27 @@ Email [rail@wvu.edu](mailto:rail@wvu.edu) with your operating system, GNU Radio 
 
 1. Review [computer requirements]({{ '/HornOperation_computerSystems' | relative_url }}).
 2. Choose [an installation route]({{ '/BuildingHorn_SoftwareInfo' | relative_url }}) appropriate for your computer.
-3. [Install DSPIRA software]({{ '/install-software/' | relative_url }}), including GNU Radio dependencies, processing blocks, and applications.
-4. Open `applications/spectrometry/calibrated-spectrometer.grc` from your `dspira-software` folder.
+3. [Install gr-rail]({{ '/install-software/' | relative_url }}) and the packages it needs.
+4. Open `examples/dspira/spectrometry/calibrated-spectrometer.grc` from your `gr-rail` folder.
 5. Set [your receiver source block]({{ '/Spectrometer_sourceblock_settings' | relative_url }}) and follow [the running instructions]({{ '/HornOperation_runningSpectrometer' | relative_url }}).
 
-Current checkouts use `calibrated-spectrometer.grc`. Older videos and bootable images call this program `spectrometer_w_cal.grc`.
+Older videos and bootable images call this program `spectrometer_w_cal.grc`. gr-rail also opens [older flowgraphs]({{ '/install-software/#older-packages' | relative_url }}).
 
 Older instructions may target GNU Radio 3.8. Do not assume they apply unchanged to newer releases.
 
 ### Software download
 
-[Download DSPIRA software (ZIP)](https://github.com/WVURAIL/dspira-software/archive/refs/heads/main.zip){: .btn .btn-wvu-blue}
+[Download gr-rail (ZIP)](https://github.com/WVURAIL/gr-rail/archive/refs/heads/main.zip){: .btn .btn-wvu-blue}
 
-**Review compatibility before opening these files.** Extract the ZIP and find the `applications` folder.
-The download includes the processing blocks and applications. Follow the [installation steps]({{ '/install-software/' | relative_url }}) before opening a flowgraph.
+The [installation steps]({{ '/install-software/' | relative_url }}) download gr-rail with Git, so they do not need this file.
+To install from the ZIP instead, extract it and open a terminal in its folder. Then start at the first `cmake` command.
+
 Install the receiver's GNU Radio plugin too. Osmocom and LimeSDR source blocks come from `gr-osmosdr` and `gr-limesdr`, respectively.
 A PlutoSDR has [its own setup page]({{ '/PlutoSDR_installation' | relative_url }}).
 
 ### Choose where observations are saved
 
-Current spectrometer and interferometer downloads save files in your home folder by default.
+The spectrometers and interferometers save files in your home folder by default.
 To choose another folder, create it and set `DSPIRA_OUTPUT_DIR` before launching GNU Radio Companion:
 
 ```bash
@@ -54,25 +54,26 @@ Check the [recording instructions]({{ '/HornOperation_runningSpectrometer' | rel
 
 ## Process recorded observations
 
-The software download includes a `data-processing` folder for calibration, mapping, CSV export, and power plots.
+The [sky mapping page]({{ '/lesson-examples/sky-mapping/' | relative_url }}) has scripts for calibration, mapping, CSV export, and power plots.
 Follow the [Observations lesson]({{ '/Observations/' | relative_url }}) for the analysis workflow.
-The [processing guide](https://github.com/WVURAIL/dspira-software/tree/main/data-processing) lists Python dependencies and commands.
-These scripts can process saved files without GNU Radio installed.
+These scripts can process saved HDF5 files without GNU Radio installed.
 
-## Additional and experimental applications
+## Other programs
 
-The ZIP also contains two interferometers and four experimental lightning detectors.
-These are not required for a first single-horn observation.
+A first single-horn observation needs only the calibrated spectrometer. gr-rail has more programs:
 
-Glen Langston's programs, such as `NsfIntegrate24.py`, record hydrogen spectra and detect events.
-They are a separate package, [lightwork-software](https://github.com/WVURAIL/lightwork-software), whose guide shows which one fits your receiver.
+| Folder | What it holds |
+| --- | --- |
+| `examples/dspira` | Spectrometers for other receivers, two [interferometers]({{ '/SettingUp2HornInterferometer' | relative_url }}), and [signal-processing exercises]({{ '/dsp-examples/' | relative_url }}) |
+| `examples/nsf` | Glen Langston's programs, such as `NsfIntegrate24.py`. They record hydrogen spectra and detect events. Their [guide](https://github.com/WVURAIL/gr-rail/blob/main/examples/nsf/README.md) shows which one fits your receiver |
+| `examples/lightning` | Four experimental lightning detectors by Kevin Bandura |
+| `examples/transient` | A search for pulsars by Andrew Dyck, with simulated data. It needs no receiver |
 
-Use [DSP lesson examples]({{ '/dsp-examples/' | relative_url }}) for signal-processing exercises.
-[Transient notebooks and data]({{ '/research-examples/' | relative_url }}) support advanced exploration.
+For more on pulsars and fast radio bursts, see the [research notebooks and data]({{ '/research-examples/' | relative_url }}).
 
 ## Contribute or find older files
 
-Application and DSPIRA block changes belong in [dspira-software](https://github.com/WVURAIL/dspira-software).
+Changes to programs and blocks belong in [gr-rail](https://github.com/WVURAIL/gr-rail).
 Include software versions, receiver details, and test results.
 
 The [repository map]({{ '/repository-map/' | relative_url }}) explains older addresses and releases.

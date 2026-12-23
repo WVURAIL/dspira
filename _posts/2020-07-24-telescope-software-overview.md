@@ -19,4 +19,4 @@ A. [**Install Ubuntu 22.04**]({{ site.baseurl }}/Ubuntu_Installation) - Partitio
 
 B. [**Install *GNU Radio***]({{ site.baseurl }}/GNURadio_Installation) - Install *GNU Radio* on a computer.
 
-C. [**Install DSPIRA software**]({{ site.baseurl }}/install-software/) - Install the processing blocks and classroom applications together. Find compatibility information from the [software guide]({{ '/software/' | relative_url }}).
+C. [**Install gr-rail**]({{ site.baseurl }}/install-software/) - Install the telescope programs and their GNU Radio blocks together. Find compatibility information from the [software guide]({{ '/software/' | relative_url }}).

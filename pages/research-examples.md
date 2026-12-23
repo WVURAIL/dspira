@@ -9,7 +9,7 @@ meta_description: "Download radio transient research notebooks, binary reference
 
 These exploratory examples support advanced work on pulsars and radio transients.
 Andrew Dyck developed them in 2019, with project setup and documentation by Pranav Sanghavi.
-They live in the `transient-search` repository.
+The notebooks live in the [transient-search](https://github.com/WVURAIL/transient-search) repository, with the project's notes and records. The GNU Radio flowgraphs are in [gr-rail](https://github.com/WVURAIL/gr-rail/tree/main/examples/transient).
 
 [Original notebooks, pulse-detection code and observing records](https://github.com/WVURAIL/transient-search/tree/main/reference/experiments) include a guide to the source revisions. Start with the classroom examples below for current instructions.
 
@@ -34,20 +34,19 @@ Full simulations can require substantial memory. Their algorithms and scientific
 These original binary files have no headers. Their original parameter labels were not independently verified. Download names now identify each processing stage.
 Read the [format and provenance notes](https://github.com/WVURAIL/transient-search/tree/main/examples/transients#reference-data) before interpreting them.
 
-- [Pulse samples (download BIN)](https://raw.githubusercontent.com/WVURAIL/transient-search/main/examples/transients/data/pulse-simulation-2019/signal-int16.bin)
+- [Pulse samples (download BIN)](https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/transient/data/signal-int16.bin)
 - [Signal-to-noise output (download BIN)](https://raw.githubusercontent.com/WVURAIL/transient-search/main/examples/transients/data/pulse-simulation-2019/snr.bin)
-- [Correlation output (download BIN)](https://raw.githubusercontent.com/WVURAIL/transient-search/main/examples/transients/data/pulse-simulation-2019/correlation.bin)
+- [Correlation output (download BIN)](https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/transient/data/correlation.bin)
 - [Dispersion trials (download BIN)](https://raw.githubusercontent.com/WVURAIL/transient-search/main/examples/transients/data/pulse-simulation-2019/dispersed.bin)
 - [Integrated spectra (download BIN)](https://raw.githubusercontent.com/WVURAIL/transient-search/main/examples/transients/data/pulse-simulation-2019/integrated-fft.bin)
-- [Noise samples (download BIN)](https://raw.githubusercontent.com/WVURAIL/transient-search/main/examples/transients/data/pulse-simulation-2019/noise-int16.bin)
+- [Noise samples (download BIN)](https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/transient/data/noise-int16.bin)
 
 ## Design references
 
-- [Full detection flowgraph (download GRC)](https://raw.githubusercontent.com/WVURAIL/transient-search/main/examples/transients/bench/dual-stream-detection.grc){: download="" data-download=""}
+- [Full detection flowgraph (download GRC)](https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/transient/dual-stream-detection.grc){: download="" data-download=""}
 - [Full detection diagram (PNG)](https://raw.githubusercontent.com/WVURAIL/transient-search/main/docs/images/transients/bench/dual-stream-detection.png)
 - [Research notes and limitations](https://github.com/WVURAIL/transient-search/tree/main/examples/transients)
 
-The flowgraph opens and runs in GNU Radio 3.10.
-It reads the reference samples by relative path, so download the whole [repository](https://github.com/WVURAIL/transient-search) to run it.
-The diagram shows the 2019 version. The [bench guide](https://github.com/WVURAIL/transient-search/tree/main/examples/transients/bench) lists the other graphs and the changes.
+The flowgraph uses blocks from gr-rail and reads the pulse and noise samples. [Install gr-rail]({{ '/install-software/' | relative_url }}), then open the flowgraph in the `examples/transient` folder of your copy, where the samples are.
+The diagram shows the 2019 version. The [flowgraph guide](https://github.com/WVURAIL/gr-rail/tree/main/examples/transient) lists the other flowgraphs and the changes.
 For classroom telescope work, start with the [DSPIRA software guide]({{ '/software/' | relative_url }}).

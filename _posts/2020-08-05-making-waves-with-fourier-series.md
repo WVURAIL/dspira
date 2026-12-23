@@ -39,7 +39,6 @@ Play these two sounds when the activity asks for them:
 
 To change the pulse and noise levels, use the [2018 pulse flowgraph for GNU Radio 3.7 (download GRC)]({{ site.baseurl }}/assets/worksheets/fourier-series/pulse-sounds-2018.grc){: download=""}.
 
-Download the original GNU Radio 3.7 flowgraph below, then open it in GNU Radio Companion.
-Review compatibility before using it with a newer installation. The software repository retains its source and revision notes.
+To draw waves in GNU Radio 3.10, download the flowgraph below. Open it in GNU Radio Companion and press Run.
 
-[GNU Radio file for the Fourier activity (download GRC)](https://raw.githubusercontent.com/WVURAIL/dspira-software/main/examples/fourier-analysis/wave-explorer.grc){: .btn .btn-wvu-blue download="" data-download=""}
+[GNU Radio file for the Fourier activity (download GRC)](https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/dspira/fourier-analysis/wave-explorer.grc){: .btn .btn-wvu-blue download="" data-download=""}

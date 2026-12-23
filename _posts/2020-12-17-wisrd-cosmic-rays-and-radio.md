@@ -32,7 +32,13 @@ A progress poster. They are replacing a voltage box and stepper motors with Rasp
 
 ## If you want to try this
 
-Find event detection in [lightwork-software](https://github.com/WVURAIL/lightwork-software) and a dedispersion block in [transient-search](https://github.com/WVURAIL/transient-search).
-The correlator and triggered CSV recorder are part of [DSPIRA software](https://github.com/WVURAIL/dspira-software). The [LightWork memo series]({{ site.lab_url }}/lightwork/) covers event capture in memos 023 and 027.
+[gr-rail]({{ '/install-software/' | relative_url }}) has the GNU Radio blocks for this. Companion lists them under **RAIL**:
+
+- `detect` finds events, and `event_sink` saves them.
+- `triggered_save_csv` saves samples when a trigger arrives.
+- `correlate` multiplies the signals of two or more antennas.
+- `dedispersion` lines up the channels of a dispersed pulse.
+
+Glen Langston's `NsfDetect` [programs](https://github.com/WVURAIL/gr-rail/blob/main/examples/nsf/README.md#choose-a-program) use the first two. The [LightWork memo series]({{ site.lab_url }}/lightwork/) covers event capture in memos 023 and 027.
 
 The group's own site is at [wisrd.org](https://www.wisrd.org/).

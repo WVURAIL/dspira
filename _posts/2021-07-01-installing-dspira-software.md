@@ -1,85 +1,90 @@
 ---
 layout: post
 date: 2021-07-01
-title: Installing DSPIRA software
-summary: Install the telescope applications and their processing blocks together.
+title: Installing gr-rail, the telescope software
+summary: Install the telescope programs and their GNU Radio blocks.
 permalink: /install-software/
 tags: ['School-Teachers', 'Students', 'Hobbyists']
 categories: ['Software setup']
 order: 7
-keywords: ["GNU Radio", "Python", "blocks", "update"]
-meta_description: "Install DSPIRA telescope applications and processing blocks together. Follow the Ubuntu setup, checks, and update steps for GNU Radio 3.10."
+keywords: ["GNU Radio", "Python", "blocks", "update", "gr-radio_astro", "dspira-software"]
+meta_description: "Install gr-rail, the GNU Radio programs and blocks for DSPIRA telescopes. Follow the Ubuntu commands, checks, and update steps for GNU Radio 3.10."
 equipment: "An Ubuntu computer with internet access, installation permissions, and a receiver for live observations."
-preparation: "Review software compatibility and identify your receiver. Preserve existing settings and customized flowgraphs before updating."
+preparation: "Identify your receiver first. Before an update, save copies of the settings and flowgraphs you changed."
 ---
 
-The `dspira-software` repository contains the telescope applications and their processing blocks.
-These instructions are for GNU Radio 3.10 on Ubuntu 22.04, 24.04 or 26.04.
-The [software guide]({{ '/software/' | relative_url }}) records compatibility checks and remaining hardware testing.
+[gr-rail](https://github.com/WVURAIL/gr-rail) is our package for GNU Radio. It holds the telescope programs and the blocks they use.
+These steps are for GNU Radio 3.10 on Ubuntu 22.04, 24.04 or 26.04.
+If you have `dspira-software` or `lightwork-software`, [uninstall it first](#older-packages).
 
-## Install dependencies
+## Install the packages it needs
 
 Open a terminal and run:
 
 ```sh
 sudo apt-get update
-sudo apt-get install gnuradio-dev gr-osmosdr airspy cmake build-essential git python3-h5py python3-matplotlib python3-yaml python3-ephem
+sudo apt-get install gnuradio-dev gr-osmosdr airspy cmake build-essential git python3-ephem python3-h5py python3-matplotlib python3-yaml
 ```
 
-For a LimeSDR, also install `gr-limesdr`. A PlutoSDR has [its own setup page]({{ '/PlutoSDR_installation' | relative_url }}).
+LimeSDR, PlutoSDR and SDRplay receivers need [their own drivers](https://github.com/WVURAIL/gr-rail/blob/main/docs/receivers.md) as well.
 
-## Install DSPIRA software
+## Install gr-rail
+
+Download, build, test and install it:
 
 ```sh
-git clone https://github.com/WVURAIL/dspira-software.git
-cd dspira-software
+git clone https://github.com/WVURAIL/gr-rail.git
+cd gr-rail
 cmake -S . -B build -DPYTHON_EXECUTABLE=/usr/bin/python3
 cmake --build build
 ctest --test-dir build --output-on-failure
 sudo cmake --install build
 sudo ldconfig
+python3 -c "from gnuradio import rail; print(rail.__file__)"
 ```
 
-Check that Python can load the installed package:
+The last command prints where the package was installed.
+If GNU Radio Companion is open, restart it.
 
-```sh
-python3 -c "from gnuradio import dspira; print(dspira.__file__)"
-```
+## Find the programs and blocks
 
-Restart GNU Radio Companion. The installed processing blocks appear in its **DSPIRA** category.
-From your `dspira-software` folder, open `applications/spectrometry/calibrated-spectrometer.grc`.
-Configure [receiver settings]({{ '/Spectrometer_sourceblock_settings' | relative_url }}) and [recording paths]({{ '/HornOperation_runningSpectrometer' | relative_url }}).
+The programs are in your `gr-rail` folder:
+
+| Folder | What it holds |
+| --- | --- |
+| `examples/dspira/spectrometry` | `calibrated-spectrometer.grc`, which the lessons use, and other spectrometers |
+| `examples/dspira/interferometry` | Programs for [two horns]({{ '/SettingUp2HornInterferometer' | relative_url }}) |
+| The other folders in `examples/dspira` | [Signal-processing exercises]({{ '/dsp-examples/' | relative_url }}) |
+| `examples/nsf` | [Glen Langston's programs](#nsf-programs) |
+
+Open a `.grc` file in GNU Radio Companion.
+Companion lists our blocks under **RAIL**, in the groups Averaging, Calibration, Detection, Math, Pulsars and Recording.
+The [block guide](https://github.com/WVURAIL/gr-rail/blob/main/docs/blocks.md) says what each block does.
+
+Before you observe, set up [your receiver]({{ '/Spectrometer_sourceblock_settings' | relative_url }}) and [the folder for your data]({{ '/HornOperation_runningSpectrometer' | relative_url }}).
 
 ## Glen Langston's programs {#nsf-programs}
 
-The programs named in the [LightWork memos]({{ site.lab_url }}/lightwork/), such as `NsfIntegrate24.py`, are a package of their own, [lightwork-software](https://github.com/WVURAIL/lightwork-software).
-Its guide explains how to install them, record and calibrate. Both packages can be on one computer.
+The [LightWork memos]({{ site.lab_url }}/lightwork/) describe Glen Langston's programs, such as `NsfIntegrate24.py`.
+They record hydrogen spectra and detect events such as cosmic rays.
+Their [guide](https://github.com/WVURAIL/gr-rail/blob/main/examples/nsf/README.md) shows which one fits your receiver and how to start it.
 
-## Update an existing installation
+## Update gr-rail
 
-Preserve local receiver settings and customized flowgraphs first.
-A new version can need more packages, so run the `apt-get install` command at the top of this page again.
-Then, from your `dspira-software` directory, run:
+1. Save copies of files you changed in the `gr-rail` folder. The next step undoes your changes there.
+2. In that folder, run `git restore .` and then `git pull --ff-only`.
+3. Repeat the `apt-get install` command above. A new version can need more packages.
+4. Repeat the commands above from the first `cmake` to the end.
 
-```sh
-git status
-git pull --ff-only
-cmake -S . -B build -DPYTHON_EXECUTABLE=/usr/bin/python3
-cmake --build build
-ctest --test-dir build --output-on-failure
-sudo cmake --install build
-sudo ldconfig
-```
+If you use Glen Langston's programs, [update your copy of them](https://github.com/WVURAIL/gr-rail/blob/main/examples/nsf/README.md#update-your-copy) as well.
 
-If Git reports local changes, review and preserve them before continuing.
-Restart GNU Radio Companion after installing updated blocks.
-Reopen saved flowgraphs to regenerate their Python code with the current package.
+## Older packages
 
-## Older environments
+- **gr-radio_astro** can stay installed. Its programs keep using its own blocks, and so do its flowgraphs if both packages are in `/usr/local`, the usual place.
+  You can also open those flowgraphs with gr-rail alone. Companion then adds "(old name)" to their blocks, and they work like the new ones.
+- **dspira-software** and **lightwork-software** are now part of gr-rail. To uninstall them, run `sudo xargs rm -f < build/install_manifest.txt` in the folder of each.
 
-Existing images may contain the older `gr-radio_astro` package. It keeps working, and both packages can be on one computer.
-Use the current DSPIRA installation for new GNU Radio 3.10 setups.
-The [GNU Radio 3.8 guide]({{ '/gr_radio_astro_Installation_Ubuntu20' | relative_url }}) describes a frozen historical release.
+If Companion is open, restart it.
 
-If an import fails, follow the [package troubleshooting notes](https://github.com/WVURAIL/dspira-software/blob/main/docs/block-reference.md).
-Test receiver operation and calibration before relying on the setup in class.
+For GNU Radio 3.8, use the [historical guide]({{ '/gr_radio_astro_Installation_Ubuntu20' | relative_url }}).
+If a step fails, email the message you see to [rail@wvu.edu](mailto:rail@wvu.edu).

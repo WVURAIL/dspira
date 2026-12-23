@@ -259,3 +259,27 @@ jobs:
     timeout-minutes: 30
     env:
       GITHUB_TOKEN: ${{ github.token }}
+  examples:
+    name: Test the example scripts
+    runs-on: ubuntu-24.04
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
+    - name: Install GNU Radio and the Python packages
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y --no-install-recommends gnuradio python3-numpy python3-h5py python3-matplotlib python3-ephem
+    - name: Sky mapping scripts
+      run: |
+        for script in lesson-examples/sky-mapping/*.py; do
+          /usr/bin/python3 "$script" --help > /dev/null
+        done
+        /usr/bin/python3 lesson-examples/sky-mapping/tests/test_parse_pointing.py
+        /usr/bin/python3 lesson-examples/sky-mapping/tests/test_pipeline.py
+    - name: Signal source exercises
+      run: /usr/bin/python3 -m unittest discover -v -s lesson-examples/signal-sources -p 'qa_*.py'
+    timeout-minutes: 15
+    env:
+      PYTHONNOUSERSITE: "1"
+      MPLBACKEND: Agg

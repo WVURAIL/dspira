@@ -31,7 +31,7 @@ These images may contain older application files. Check receiver settings and re
 
 ## Install on an Ubuntu computer
 
-Follow the [software installation steps]({{ site.baseurl }}/BuildingHorn_SoftwareInfo) to install GNU Radio, DSPIRA processing blocks, and the classroom applications.
+Follow the [software installation steps]({{ site.baseurl }}/BuildingHorn_SoftwareInfo) to install GNU Radio and gr-rail, which has the telescope programs and their blocks.
 Review receiver support through the [software guide]({{ '/software/' | relative_url }}).
 Check the Ubuntu and GNU Radio versions expected by each instruction page.
 

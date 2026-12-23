@@ -15,7 +15,7 @@ preparation: "Use this optional route only for PlutoSDR. Use GNU Radio 3.10 with
 ---
 
 GNU Radio 3.10 includes the IIO blocks used by PlutoSDR.
-Follow the [DSPIRA installation guide]({{ '/install-software/' | relative_url }}) first.
+[Install gr-rail]({{ '/install-software/' | relative_url }}) first.
 The [Analog Devices guide](https://wiki.analog.com/resources/tools-software/linux-software/gnuradio) explains version compatibility.
 
 ## Check the installed blocks
@@ -46,10 +46,15 @@ If no receiver appears, follow Analog Devices' USB and device-access troubleshoo
 ## Configure the telescope
 
 Follow the [receiver settings]({{ '/Spectrometer_sourceblock_settings' | relative_url }}) for tuning, sample rate, connections, and amplifier power.
-Set **LO Frequency** to `int(freq)` and **Sample Rate** to `int(samp_rate)`.
+In the calibrated spectrometer, set **LO Frequency** to `int(freq)` and **Sample Rate** to `int(samp_rate)`.
 Use `freq = 1421e6` and `samp_rate = 3.5e6` for this lesson.
+
+gr-rail also has a spectrometer that already uses these values.
+Open `examples/dspira/spectrometry/polyphase-spectrometer-pluto.grc` in your `gr-rail` folder.
+Enter your receiver's URI in its **PlutoSDR Source** block. It records uncalibrated spectra in an HDF5 file.
+
 Confirm reception and calibration with your equipment before collecting observations.
 
 ## Glen Langston's PlutoSDR programs
 
-The programs in [lightwork-software](https://github.com/WVURAIL/lightwork-software) for this receiver, such as `NsfIntegrate45`, use a [different driver](https://github.com/WVURAIL/lightwork-software/blob/main/docs/receivers.md#plutosdr).
+The programs in the `examples/nsf` folder for this receiver, such as `NsfIntegrate45.py`, use a [different driver](https://github.com/WVURAIL/gr-rail/blob/main/docs/receivers.md#plutosdr).
