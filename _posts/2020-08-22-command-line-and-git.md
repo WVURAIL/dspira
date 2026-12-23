@@ -145,6 +145,7 @@ cmake -S . -B build -DPYTHON_EXECUTABLE=/usr/bin/python3
 cmake --build build
 ctest --test-dir build --output-on-failure
 sudo cmake --install build
+sudo ldconfig
 ```
 
 The [installation lesson]({{ site.baseurl }}/install-software/) covers

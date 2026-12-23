@@ -37,6 +37,7 @@ cmake -S . -B build -DPYTHON_EXECUTABLE=/usr/bin/python3
 cmake --build build
 ctest --test-dir build --output-on-failure
 sudo cmake --install build
+sudo ldconfig
 ```
 
 Check that Python can load the installed package:
@@ -67,6 +68,7 @@ cmake -S . -B build -DPYTHON_EXECUTABLE=/usr/bin/python3
 cmake --build build
 ctest --test-dir build --output-on-failure
 sudo cmake --install build
+sudo ldconfig
 ```
 
 If Git reports local changes, review and preserve them before continuing.
