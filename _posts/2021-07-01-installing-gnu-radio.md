@@ -10,7 +10,7 @@ order: 6
 keywords: ["Ubuntu", "Linux"]
 meta_description: "Install GNU Radio for a DSPIRA horn telescope. Follow the software setup steps and prepare your computer to run radio astronomy flowgraphs."
 equipment: "An Ubuntu computer with internet access and permission to install software."
-preparation: "Review software compatibility first. Install GNU Radio before building the DSPIRA processing blocks."
+preparation: "Review software compatibility first. Install GNU Radio before gr-rail."
 ---
 
 To install GNU Radio, complete the following:

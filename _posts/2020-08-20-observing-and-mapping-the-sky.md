@@ -24,9 +24,8 @@ summer workshop, and it is the command-line route through the data.
 > It uses student handouts and a spreadsheet instead of Python. Same physics, different audience. Read that one
 > if you are teaching this to a class; read this one if you want the pipeline.
 
-The [observation-processing scripts](https://github.com/WVURAIL/dspira-software/tree/main/data-processing) are maintained in DSPIRA software.
-The [processing guide](https://github.com/WVURAIL/dspira-software/blob/main/data-processing/README.md) explains installation and each script's output.
-[Download DSPIRA software (ZIP)](https://github.com/WVURAIL/dspira-software/archive/refs/heads/main.zip), then open its `data-processing` folder for the commands below.
+The [sky mapping page]({{ '/lesson-examples/sky-mapping/' | relative_url }}) shows how to get the scripts for this lab. It explains what they write and what their limits are.
+Run the commands below in the folder with the scripts.
 
 ---
 
@@ -42,7 +41,7 @@ What you do next depends on which sink you used.
 The current calibrated spectrometer saves two-column CSV files by default.
 Open those directly in a spreadsheet, or load them with `np.loadtxt(filename, delimiter=",")`.
 The HDF5 mapping commands below require raw, uncalibrated HDF5 spectra with frequency metadata and recorded pointing.
-The [polyphase spectrometer examples](https://github.com/WVURAIL/dspira-software/tree/main/examples/spectrometry) include HDF5 recording.
+The [polyphase spectrometers](https://github.com/WVURAIL/gr-rail/tree/main/examples/dspira/spectrometry) in [gr-rail]({{ '/install-software/' | relative_url }}) record HDF5 files.
 Set their output folder, receiver settings, pointing, and notes before collecting data.
 Do not feed already calibrated CSV spectra into the HDF5 calibration procedure.
 
@@ -80,8 +79,9 @@ i = 0          # choose an integration from 0 to len(spec) - 1
 plot(spec[i])   # the selected integration
 ```
 
-### If you used the `hdf5_sink` out-of-tree module
+### If you used the `hdf5_sink` block
 
+This block is part of gr-rail. GNU Radio Companion lists it under **RAIL**, in the group Recording.
 The file carries its own metadata, which is why this is the better choice.
 
 ```python

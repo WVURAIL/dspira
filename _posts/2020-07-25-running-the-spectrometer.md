@@ -13,7 +13,7 @@ equipment: "An assembled telescope, powered amplifier, configured receiver, and 
 preparation: "Complete telescope and software setup. Check receiver settings, output paths, and computer power settings before starting an observation."
 ---
 
-Current software uses `applications/spectrometry/calibrated-spectrometer.grc`. Older videos and bootable images call it `spectrometer_w_cal.grc`.
+The program is `examples/dspira/spectrometry/calibrated-spectrometer.grc` in your [gr-rail]({{ '/install-software/' | relative_url }}) folder. Older videos and bootable images call it `spectrometer_w_cal.grc`.
 
 The video shown [here](#video-50B2Uv-SoDY) explains the features in this program.
 

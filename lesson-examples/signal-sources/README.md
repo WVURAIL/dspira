@@ -2,7 +2,7 @@
 
 GNU Radio can ask a source for several items at once.
 To keep a sine wave continuous, each call must start at the sample after the last one.
-These two exercises by John Makous show how to count samples when the output is a stream of samples or of vectors.
+These two exercises by John Makous show how to count samples in streams of samples and of vectors.
 
 They need Python 3, GNU Radio 3.10 and NumPy, but no receiver.
 They are not part of [gr-rail](https://github.com/WVURAIL/gr-rail). To record telescope spectra, use its [calibrated spectrometer](https://github.com/WVURAIL/gr-rail/blob/main/examples/dspira/spectrometry/calibrated-spectrometer.grc).

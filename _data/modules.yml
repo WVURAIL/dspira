@@ -42,7 +42,7 @@
   preparation: "Check the software compatibility guide before changing your computer."
   next_module: Observing
   blurb: >-
-    Ubuntu, GNU Radio, and the DSPIRA blocks. Review compatibility before choosing an installation route for your computer.
+    Ubuntu, GNU Radio, and gr-rail, the telescope software. Review compatibility before choosing an installation route for your computer.
   alt: A GNU Radio flowgraph for the DSPIRA spectrometer.
 
 - category: Observing

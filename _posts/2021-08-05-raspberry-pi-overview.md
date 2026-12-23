@@ -25,13 +25,13 @@ Raspberry Pis are inexpensive. Newer models can handle the GNU Radio signal proc
       - [Prerequisites](#prerequisites)
     - [After installing the OS](#post-os-installation-actions)
       - [Interacting with the Raspberry Pi](#interacting-with-the-raspberry-pi)
-      - [Installing DSPIRA software](#installing-dspira-software)
+      - [Installing gr-rail](#installing-dspira-software)
 
 
 ## Supported Raspberry Pi devices
 
 These historical examples use at least 4 GB of RAM. The [Raspberry Pi 400](https://www.raspberrypi.com/products/raspberry-pi-400-unit/) has 4 GB.
-Check the selected operating system's requirements. The current DSPIRA release still needs a Raspberry Pi hardware test.
+Check the selected operating system's requirements. The current gr-rail package still needs a Raspberry Pi hardware test.
 1. Raspberry Pi 4 Model B
 2. Raspberry Pi 400
 
@@ -63,7 +63,7 @@ Use the sections below to choose an operating system, install Ubuntu, and set up
 
 1. Ubuntu for Raspberry Pi [More about Ubuntu on the Raspberry Pi](https://ubuntu.com/download/raspberry-pi)
 
-This historical setup guide describes older GNU Radio versions. For the maintained library and classroom applications, use the [software guide]({{ '/software/' | relative_url }}).
+This historical setup guide describes older GNU Radio versions. For the current programs and blocks, use the [software guide]({{ '/software/' | relative_url }}).
 
 ### Installing Ubuntu on Raspberry Pi
 #### Prerequisites
@@ -99,9 +99,9 @@ This historical setup guide describes older GNU Radio versions. For the maintain
 
     
 
-#### Installing DSPIRA software
+#### Installing gr-rail {#installing-dspira-software}
 
-[Installing DSPIRA software]({{ site.baseurl }}/install-software/){: .btn .btn-wvu-blue target="_blank"}
+[Installing gr-rail]({{ site.baseurl }}/install-software/){: .btn .btn-wvu-blue target="_blank"}
 
 Notes: run `volk_profile` after installing everything to make sure GNU Radio is optimized to work on your device.
 

@@ -73,7 +73,8 @@ Add `--help` to a command to list its options.
 ## Limits
 
 - The scripts were tested with simulated recordings, not with real telescope data. The maps show where the Milky Way is. Treat their numbers as indicative.
-- The band of an RTL-SDR is too narrow for the whole line, and the script blanks a strip beside it. A simulated line came out 26% too weak. The comment on `DC_MASK_HALFWIDTH_HZ` in `map_hydrogen_drift.py` explains the choice.
+- The band of an RTL-SDR is too narrow for the whole line. The script also blanks a strip beside it. A simulated line came out 26% too weak. The comment on `DC_MASK_HALFWIDTH_HZ` in `map_hydrogen_drift.py` explains the choice.
+- The LimeSDR spectrometer in gr-rail records a 5 MHz band and complex values. The mapping script prints a note and a warning about this, and still makes the map.
 - If a recording has several inputs, they are averaged together.
 
 ## Tests

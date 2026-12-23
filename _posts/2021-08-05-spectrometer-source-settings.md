@@ -16,6 +16,9 @@ preparation: "Identify your receiver model first. Apply both sample-rate and fre
 
 The default source block settings in the `calibrated-spectrometer.grc` GNU Radio program are for the [Airspy R2](https://airspy.com/airspy-r2/) SDR. A different SDR may require changes to the source and `samp_rate Variable` blocks. Sometimes the `freq Variable` block also needs changes. The settings for some common SDRs used with the horn telescopes are described below.
 
+Find `calibrated-spectrometer.grc` in the `examples/dspira/spectrometry` folder of [gr-rail]({{ '/install-software/' | relative_url }}).
+The same folder has polyphase spectrometers that are already set up for the RTL-SDR, PlutoSDR and LimeSDR. They record uncalibrated spectra in HDF5 files, for [sky maps]({{ '/Observations/' | relative_url }}).
+
 > **Why `freq` sometimes has to change too.** The program records a band
 > `samp_rate` wide, centered on `freq`. The defaults are `freq` 1419 MHz and `samp_rate` 10e6.
 > This records 1414 to 1424 MHz, comfortably including the hydrogen line at 1420.4058 MHz. Reducing the sample rate shrinks the band around 1419 MHz.
@@ -44,7 +47,7 @@ Options:
     **Two changes are needed, not one.** The `samp_rate` change alone moves the
     hydrogen line out of the recorded band (see the box above). Make both.
 
-    - Source block: Change the "Device Argument" to: rtl=0, bias=1, pack=0, as shown:
+    - Source block: Change the "Device Arguments" to `rtl=0,bias=1`, as shown. Do not type spaces. With a space before `bias`, the amplifier gets no power.
 
     <img alt="osmocom Source properties: Device Arguments rtl=0,bias=1, Sample Rate samp_rate, Frequency freq, RF/IF/BB gains 17, 12, 10 dB" align="center" width="300" height="385" src="{{ '/images/receiver-electronics/rtl-sdr-source.png' | relative_url }}">
 
@@ -60,7 +63,7 @@ Options:
 
         - The band covers only about ±230 km/s, clipping the line's faint wings. No region is guaranteed free of galactic hydrogen for baseline fitting. Maps are good for seeing where the
           Milky Way is; treat the intensity numbers as indicative.
-        - These SDRs produce a spurious tone at the band's exact center. At this tuning, it sits 0.1 MHz from the line. `map_hydrogen_drift.py` blanks a 120 kHz strip around it. The strip's proximity to the line costs roughly one quarter of the measured intensity. The comment on `DC_MASK_HALFWIDTH_HZ` in that
+        - These SDRs produce a spurious tone at the band's exact center. At this tuning, it sits 0.1 MHz from the line. [`map_hydrogen_drift.py`]({{ '/lesson-examples/sky-mapping/' | relative_url }}) blanks a 120 kHz strip around it. The strip's proximity to the line costs roughly one quarter of the measured intensity. The comment on `DC_MASK_HALFWIDTH_HZ` in that
           script has the measured figures and the two ways to improve it.
 
 + Lime 

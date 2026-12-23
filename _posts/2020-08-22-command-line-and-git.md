@@ -79,7 +79,7 @@ Most of what these lessons ask of git is "get a copy" and "get the updates".
 Open a terminal, move to wherever you want the copy to live, and:
 
 ```bash
-git clone https://github.com/WVURAIL/dspira-software.git
+git clone https://github.com/WVURAIL/gr-rail.git
 ```
 
 That makes a directory named after the repository, containing everything.
@@ -104,7 +104,7 @@ You will eventually see this:
 ```
 Updating d0ebfc5..0b10e81
 error: Your local changes to the following files would be overwritten by merge:
-	applications/spectrometry/calibrated-spectrometer.grc
+	examples/dspira/spectrometry/calibrated-spectrometer.grc
 Please commit your changes or stash them before you merge.
 Aborting
 ```
@@ -132,24 +132,10 @@ Run
 Do exactly that, with your own name and email, then run `git stash` and
 `git pull` again.
 
-## Updating the GNU Radio blocks
+## Updating gr-rail
 
-A new version can need more packages, so first run the `apt-get install` command
-from the [installation lesson]({{ site.baseurl }}/install-software/) again.
-The full sequence for picking up new versions of `dspira-software` is then:
-
-```bash
-cd dspira-software
-git pull --ff-only
-cmake -S . -B build -DPYTHON_EXECUTABLE=/usr/bin/python3
-cmake --build build
-ctest --test-dir build --output-on-failure
-sudo cmake --install build
-sudo ldconfig
-```
-
-The [installation lesson]({{ site.baseurl }}/install-software/) covers
-the first install, including what to do when `cmake` cannot find something.
+`git pull` updates the files in your `gr-rail` folder, but not the installed blocks.
+Build and install them again, as the [installation lesson]({{ site.baseurl }}/install-software/#update-gr-rail) shows.
 
 ## If you want to go further
 
