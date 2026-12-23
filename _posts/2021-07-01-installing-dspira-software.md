@@ -26,7 +26,7 @@ sudo apt-get update
 sudo apt-get install gnuradio-dev gr-osmosdr airspy cmake build-essential git python3-ephem python3-h5py python3-matplotlib python3-yaml
 ```
 
-LimeSDR, PlutoSDR and SDRplay receivers need [their own drivers](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/docs/receivers.md) as well.
+LimeSDR and SDRplay receivers need [their own drivers](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/docs/receivers.md) as well, and so do Glen Langston's programs for the PlutoSDR.
 
 ## Install gr-rail
 
@@ -43,6 +43,7 @@ sudo ldconfig
 python3 -c "from gnuradio import rail; print(rail.__file__)"
 ```
 
+The first `cmake` command may print deprecation warnings and a line that starts with `fatal: No annotated tags can describe`. Both are harmless.
 The last command prints where the package was installed.
 If GNU Radio Companion is open, restart it.
 
@@ -73,6 +74,14 @@ Their [guide](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/ns
 
 1. Save copies of files you changed in the `gr-rail` folder. The next step undoes your changes there.
 2. In that folder, run `git restore .` and then `git pull --ff-only`.
+   If Git asks for a username, your copy came from an address that no longer exists. Move it to the new one:
+
+   ```sh
+   git remote set-url origin https://github.com/WVURAIL/gr-radio_astro.git
+   git fetch origin gr-rail
+   git switch -c gr-rail --track origin/gr-rail
+   ```
+
 3. Repeat the `apt-get install` command above. A new version can need more packages.
 4. Repeat the commands above from the first `cmake` to the end.
 
