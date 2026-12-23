@@ -14,7 +14,7 @@
       "id": "nsf",
       "title": "NSF configurations and diagnostic figures",
       "current_label": "Current NSF application catalog",
-      "current_url": "https://github.com/WVURAIL/gr-rail/tree/main/examples/nsf"
+      "current_url": "https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail/examples/nsf"
     },
     {
       "id": "audio",
@@ -41,29 +41,29 @@
       "date": "2021-08-03",
       "format": "GRC",
       "note": "An earlier version of the multiplying interferometer. The current graph retains the 30 signal connections and updates controls, receiver settings, and output paths.",
-      "original_url": "https://github.com/WVURAIL/dspira-software/blob/7c81f46d57ca4195c6cf9cb57e80dfb1e8d00542/interferometer_Lime_simpleSpectrometer.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/dspira-software/7c81f46d57ca4195c6cf9cb57e80dfb1e8d00542/interferometer_Lime_simpleSpectrometer.grc",
+      "original_url": "https://github.com/WVURAIL/gr-radio_astro/blob/7c81f46d57ca4195c6cf9cb57e80dfb1e8d00542/interferometer_Lime_simpleSpectrometer.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/7c81f46d57ca4195c6cf9cb57e80dfb1e8d00542/interferometer_Lime_simpleSpectrometer.grc",
       "sources": [
         {
-          "repository": "dspira-software",
+          "repository": "gr-radio_astro",
           "path": "interferometer_Lime_simpleSpectrometer.grc",
           "source_commit": "7c81f46d57ca4195c6cf9cb57e80dfb1e8d00542",
           "source_commit_date": "2021-08-03",
-          "history_url": "https://github.com/WVURAIL/dspira-software/blob/7c81f46d57ca4195c6cf9cb57e80dfb1e8d00542/interferometer_Lime_simpleSpectrometer.grc"
+          "history_url": "https://github.com/WVURAIL/gr-radio_astro/blob/7c81f46d57ca4195c6cf9cb57e80dfb1e8d00542/interferometer_Lime_simpleSpectrometer.grc"
         },
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/DSPIRA/interferometer_Lime_simpleSpectrometer.grc",
           "source_commit": "c892f739578728f6af7cc98a87cd304f502bce4b",
           "source_commit_date": "2021-08-03",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/c892f739578728f6af7cc98a87cd304f502bce4b/examples/DSPIRA/interferometer_Lime_simpleSpectrometer.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/c892f739578728f6af7cc98a87cd304f502bce4b/examples/DSPIRA/interferometer_Lime_simpleSpectrometer.grc"
         },
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/interferometer_Lime_simpleSpectrometer.grc",
           "source_commit": "2f6e42336bb6575df23d636e136af39795c98e3d",
           "source_commit_date": "2021-07-30",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/2f6e42336bb6575df23d636e136af39795c98e3d/examples/interferometer_Lime_simpleSpectrometer.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/2f6e42336bb6575df23d636e136af39795c98e3d/examples/interferometer_Lime_simpleSpectrometer.grc"
         }
       ]
     },
@@ -78,15 +78,15 @@
       "date": "2024-01-05",
       "format": "GRC",
       "note": "An earlier mapping and integration variant; kept as an experiment alongside the current NSF catalog.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/dd05ed472d2353a876125ffdec5bb843e46b6379/examples/nsf/NsfMap60.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/dd05ed472d2353a876125ffdec5bb843e46b6379/examples/nsf/NsfMap60.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/dd05ed472d2353a876125ffdec5bb843e46b6379/examples/nsf/NsfMap60.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/dd05ed472d2353a876125ffdec5bb843e46b6379/examples/nsf/NsfMap60.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/nsf/NsfMap60.grc",
           "source_commit": "dd05ed472d2353a876125ffdec5bb843e46b6379",
           "source_commit_date": "2024-01-05",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/dd05ed472d2353a876125ffdec5bb843e46b6379/examples/nsf/NsfMap60.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/dd05ed472d2353a876125ffdec5bb843e46b6379/examples/nsf/NsfMap60.grc"
         }
       ]
     },
@@ -101,15 +101,15 @@
       "date": "2021-04-13",
       "format": "GRC",
       "note": "GNU Radio 3.7 example with separate left and right tone controls and an audio input.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/631767cf1c5db42d694749eaa253a76d010da4e7/examples/LeftRightAudio.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/631767cf1c5db42d694749eaa253a76d010da4e7/examples/LeftRightAudio.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/631767cf1c5db42d694749eaa253a76d010da4e7/examples/LeftRightAudio.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/631767cf1c5db42d694749eaa253a76d010da4e7/examples/LeftRightAudio.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/LeftRightAudio.grc",
           "source_commit": "631767cf1c5db42d694749eaa253a76d010da4e7",
           "source_commit_date": "2021-04-13",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/631767cf1c5db42d694749eaa253a76d010da4e7/examples/LeftRightAudio.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/631767cf1c5db42d694749eaa253a76d010da4e7/examples/LeftRightAudio.grc"
         }
       ]
     },
@@ -124,15 +124,15 @@
       "date": "2021-04-13",
       "format": "GRC",
       "note": "GNU Radio 3.7 example with one tone source, volume control, and an audio input.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/df69695605a5e21a513135a85c718bdd4d35414d/examples/AudioTone.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/df69695605a5e21a513135a85c718bdd4d35414d/examples/AudioTone.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/df69695605a5e21a513135a85c718bdd4d35414d/examples/AudioTone.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/df69695605a5e21a513135a85c718bdd4d35414d/examples/AudioTone.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/AudioTone.grc",
           "source_commit": "df69695605a5e21a513135a85c718bdd4d35414d",
           "source_commit_date": "2021-04-13",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/df69695605a5e21a513135a85c718bdd4d35414d/examples/AudioTone.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/df69695605a5e21a513135a85c718bdd4d35414d/examples/AudioTone.grc"
         }
       ]
     },
@@ -147,15 +147,15 @@
       "date": "2020-07-09",
       "format": "GRC",
       "note": "Earlier receiver, calibration, CSV, and HDF5 experiment.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/b6d92e2f70def8d9ca35ce6a47bad6d90c9608be/examples/spectrometer_testing.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/b6d92e2f70def8d9ca35ce6a47bad6d90c9608be/examples/spectrometer_testing.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/b6d92e2f70def8d9ca35ce6a47bad6d90c9608be/examples/spectrometer_testing.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/b6d92e2f70def8d9ca35ce6a47bad6d90c9608be/examples/spectrometer_testing.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/spectrometer_testing.grc",
           "source_commit": "b6d92e2f70def8d9ca35ce6a47bad6d90c9608be",
           "source_commit_date": "2020-07-09",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/b6d92e2f70def8d9ca35ce6a47bad6d90c9608be/examples/spectrometer_testing.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/b6d92e2f70def8d9ca35ce6a47bad6d90c9608be/examples/spectrometer_testing.grc"
         }
       ]
     },
@@ -170,15 +170,15 @@
       "date": "2020-07-09",
       "format": "GRC",
       "note": "A distinct saved calibration variant; retained separately from the testing graph.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/b6d92e2f70def8d9ca35ce6a47bad6d90c9608be/examples/spectrometer_w_cal_jlm2020.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/b6d92e2f70def8d9ca35ce6a47bad6d90c9608be/examples/spectrometer_w_cal_jlm2020.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/b6d92e2f70def8d9ca35ce6a47bad6d90c9608be/examples/spectrometer_w_cal_jlm2020.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/b6d92e2f70def8d9ca35ce6a47bad6d90c9608be/examples/spectrometer_w_cal_jlm2020.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/spectrometer_w_cal_jlm2020.grc",
           "source_commit": "b6d92e2f70def8d9ca35ce6a47bad6d90c9608be",
           "source_commit_date": "2020-07-09",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/b6d92e2f70def8d9ca35ce6a47bad6d90c9608be/examples/spectrometer_w_cal_jlm2020.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/b6d92e2f70def8d9ca35ce6a47bad6d90c9608be/examples/spectrometer_w_cal_jlm2020.grc"
         }
       ]
     },
@@ -193,15 +193,15 @@
       "date": "2020-03-23",
       "format": "PNG",
       "note": "Original comparison of three recorded test events.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPing3ConsecutiveEventsTest.png",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPing3ConsecutiveEventsTest.png",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPing3ConsecutiveEventsTest.png",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPing3ConsecutiveEventsTest.png",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "docs/NsfPing3ConsecutiveEventsTest.png",
           "source_commit": "e474b592cdb022fefa581c6ddb30b6ba414ad7bf",
           "source_commit_date": "2020-03-23",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPing3ConsecutiveEventsTest.png"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPing3ConsecutiveEventsTest.png"
         }
       ]
     },
@@ -216,15 +216,15 @@
       "date": "2020-03-23",
       "format": "PNG",
       "note": "Closer view of the same three event traces.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPing3EventsZoom.png",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPing3EventsZoom.png",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPing3EventsZoom.png",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPing3EventsZoom.png",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "docs/NsfPing3EventsZoom.png",
           "source_commit": "e474b592cdb022fefa581c6ddb30b6ba414ad7bf",
           "source_commit_date": "2020-03-23",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPing3EventsZoom.png"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPing3EventsZoom.png"
         }
       ]
     },
@@ -239,15 +239,15 @@
       "date": "2020-03-23",
       "format": "PNG",
       "note": "The original image contains axes and a legend but no visible event trace; retained as a plotting trial.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPingEvent.png",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPingEvent.png",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPingEvent.png",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPingEvent.png",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "docs/NsfPingEvent.png",
           "source_commit": "e474b592cdb022fefa581c6ddb30b6ba414ad7bf",
           "source_commit_date": "2020-03-23",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPingEvent.png"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/e474b592cdb022fefa581c6ddb30b6ba414ad7bf/docs/NsfPingEvent.png"
         }
       ]
     },
@@ -262,15 +262,15 @@
       "date": "2020-03-23",
       "format": "PNG",
       "note": "Original application and terminal screenshot from an Odroid pulse test.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/9e9ec22808a3a33e91003e9143f90b206403f915/docs/OdroidNsfPing.png",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/9e9ec22808a3a33e91003e9143f90b206403f915/docs/OdroidNsfPing.png",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/9e9ec22808a3a33e91003e9143f90b206403f915/docs/OdroidNsfPing.png",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/9e9ec22808a3a33e91003e9143f90b206403f915/docs/OdroidNsfPing.png",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "docs/OdroidNsfPing.png",
           "source_commit": "9e9ec22808a3a33e91003e9143f90b206403f915",
           "source_commit_date": "2020-03-23",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/9e9ec22808a3a33e91003e9143f90b206403f915/docs/OdroidNsfPing.png"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/9e9ec22808a3a33e91003e9143f90b206403f915/docs/OdroidNsfPing.png"
         }
       ]
     },
@@ -285,15 +285,15 @@
       "date": "2020-03-19",
       "format": "GRC",
       "note": "Earlier hardware-specific observing configuration. Use the current NSF catalog when choosing an application; preserve this version for its original receiver and settings.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/4d8f5682a8b5bc6dbef68270f3b6414701810e9a/examples/NsfTest.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/4d8f5682a8b5bc6dbef68270f3b6414701810e9a/examples/NsfTest.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/4d8f5682a8b5bc6dbef68270f3b6414701810e9a/examples/NsfTest.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/4d8f5682a8b5bc6dbef68270f3b6414701810e9a/examples/NsfTest.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/NsfTest.grc",
           "source_commit": "4d8f5682a8b5bc6dbef68270f3b6414701810e9a",
           "source_commit_date": "2020-03-19",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/4d8f5682a8b5bc6dbef68270f3b6414701810e9a/examples/NsfTest.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/4d8f5682a8b5bc6dbef68270f3b6414701810e9a/examples/NsfTest.grc"
         }
       ]
     },
@@ -308,15 +308,15 @@
       "date": "2020-03-19",
       "format": "GRC",
       "note": "Earlier hardware-specific observing configuration. Use the current NSF catalog when choosing an application; preserve this version for its original receiver and settings.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/81e3af8d9b3e683d0a86f472d9a585744b983e4f/examples/NsfIntegrate64.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/81e3af8d9b3e683d0a86f472d9a585744b983e4f/examples/NsfIntegrate64.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/81e3af8d9b3e683d0a86f472d9a585744b983e4f/examples/NsfIntegrate64.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/81e3af8d9b3e683d0a86f472d9a585744b983e4f/examples/NsfIntegrate64.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/NsfIntegrate64.grc",
           "source_commit": "81e3af8d9b3e683d0a86f472d9a585744b983e4f",
           "source_commit_date": "2020-03-19",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/81e3af8d9b3e683d0a86f472d9a585744b983e4f/examples/NsfIntegrate64.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/81e3af8d9b3e683d0a86f472d9a585744b983e4f/examples/NsfIntegrate64.grc"
         }
       ]
     },
@@ -331,15 +331,15 @@
       "date": "2020-02-15",
       "format": "GRC",
       "note": "Historical source graph for the 9 MHz SDRplay variant. The current catalog also retains a saved Python program; matching behavior is not assumed.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/9011f194a58e6d7f5f14bd908b4468dec440ed13/examples/NsfIntegrate90.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/9011f194a58e6d7f5f14bd908b4468dec440ed13/examples/NsfIntegrate90.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/9011f194a58e6d7f5f14bd908b4468dec440ed13/examples/NsfIntegrate90.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/9011f194a58e6d7f5f14bd908b4468dec440ed13/examples/NsfIntegrate90.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/NsfIntegrate90.grc",
           "source_commit": "9011f194a58e6d7f5f14bd908b4468dec440ed13",
           "source_commit_date": "2020-02-15",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/9011f194a58e6d7f5f14bd908b4468dec440ed13/examples/NsfIntegrate90.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/9011f194a58e6d7f5f14bd908b4468dec440ed13/examples/NsfIntegrate90.grc"
         }
       ]
     },
@@ -354,15 +354,15 @@
       "date": "2020-01-13",
       "format": "GRC",
       "note": "Earlier hardware-specific observing configuration. Use the current NSF catalog when choosing an application; preserve this version for its original receiver and settings.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/1e8da2ed9be5ba80aa8e92fad70ba623f70b5cfd/examples/NsfIntegrate59.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/1e8da2ed9be5ba80aa8e92fad70ba623f70b5cfd/examples/NsfIntegrate59.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/1e8da2ed9be5ba80aa8e92fad70ba623f70b5cfd/examples/NsfIntegrate59.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/1e8da2ed9be5ba80aa8e92fad70ba623f70b5cfd/examples/NsfIntegrate59.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/NsfIntegrate59.grc",
           "source_commit": "1e8da2ed9be5ba80aa8e92fad70ba623f70b5cfd",
           "source_commit_date": "2020-01-13",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/1e8da2ed9be5ba80aa8e92fad70ba623f70b5cfd/examples/NsfIntegrate59.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/1e8da2ed9be5ba80aa8e92fad70ba623f70b5cfd/examples/NsfIntegrate59.grc"
         }
       ]
     },
@@ -377,15 +377,15 @@
       "date": "2019-12-20",
       "format": "GRC",
       "note": "Earlier hardware-specific observing configuration. Use the current NSF catalog when choosing an application; preserve this version for its original receiver and settings.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/4cb385a1cb7cb1c51ee704092cc753787c7e4a86/examples/NsfWatch70.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/4cb385a1cb7cb1c51ee704092cc753787c7e4a86/examples/NsfWatch70.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/4cb385a1cb7cb1c51ee704092cc753787c7e4a86/examples/NsfWatch70.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/4cb385a1cb7cb1c51ee704092cc753787c7e4a86/examples/NsfWatch70.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/NsfWatch70.grc",
           "source_commit": "4cb385a1cb7cb1c51ee704092cc753787c7e4a86",
           "source_commit_date": "2019-12-20",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/4cb385a1cb7cb1c51ee704092cc753787c7e4a86/examples/NsfWatch70.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/4cb385a1cb7cb1c51ee704092cc753787c7e4a86/examples/NsfWatch70.grc"
         }
       ]
     },
@@ -400,15 +400,15 @@
       "date": "2019-11-26",
       "format": "GRC",
       "note": "Earlier hardware-specific observing configuration. Use the current NSF catalog when choosing an application; preserve this version for its original receiver and settings.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/69a81d021bd2b891991dd85a583a7116cc3766d0/examples/NsfWatch64.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/69a81d021bd2b891991dd85a583a7116cc3766d0/examples/NsfWatch64.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/69a81d021bd2b891991dd85a583a7116cc3766d0/examples/NsfWatch64.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/69a81d021bd2b891991dd85a583a7116cc3766d0/examples/NsfWatch64.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/NsfWatch64.grc",
           "source_commit": "69a81d021bd2b891991dd85a583a7116cc3766d0",
           "source_commit_date": "2019-11-26",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/69a81d021bd2b891991dd85a583a7116cc3766d0/examples/NsfWatch64.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/69a81d021bd2b891991dd85a583a7116cc3766d0/examples/NsfWatch64.grc"
         }
       ]
     },
@@ -423,15 +423,15 @@
       "date": "2019-11-14",
       "format": "GRC",
       "note": "Earlier hardware-specific observing configuration. Use the current NSF catalog when choosing an application; preserve this version for its original receiver and settings.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/b08c75a3d8cbdff921398f2e493a3dc49bf01f09/examples/NsfIntegrate70.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/b08c75a3d8cbdff921398f2e493a3dc49bf01f09/examples/NsfIntegrate70.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/b08c75a3d8cbdff921398f2e493a3dc49bf01f09/examples/NsfIntegrate70.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/b08c75a3d8cbdff921398f2e493a3dc49bf01f09/examples/NsfIntegrate70.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/NsfIntegrate70.grc",
           "source_commit": "b08c75a3d8cbdff921398f2e493a3dc49bf01f09",
           "source_commit_date": "2019-11-14",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/b08c75a3d8cbdff921398f2e493a3dc49bf01f09/examples/NsfIntegrate70.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/b08c75a3d8cbdff921398f2e493a3dc49bf01f09/examples/NsfIntegrate70.grc"
         }
       ]
     },
@@ -446,15 +446,15 @@
       "date": "2019-11-12",
       "format": "GRC",
       "note": "Earlier hardware-specific observing configuration. Use the current NSF catalog when choosing an application; preserve this version for its original receiver and settings.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/4063c3248690ab18834fa6ca0ba347b7c9e6359d/examples/NsfIntegrate32.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/4063c3248690ab18834fa6ca0ba347b7c9e6359d/examples/NsfIntegrate32.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/4063c3248690ab18834fa6ca0ba347b7c9e6359d/examples/NsfIntegrate32.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/4063c3248690ab18834fa6ca0ba347b7c9e6359d/examples/NsfIntegrate32.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/NsfIntegrate32.grc",
           "source_commit": "4063c3248690ab18834fa6ca0ba347b7c9e6359d",
           "source_commit_date": "2019-11-12",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/4063c3248690ab18834fa6ca0ba347b7c9e6359d/examples/NsfIntegrate32.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/4063c3248690ab18834fa6ca0ba347b7c9e6359d/examples/NsfIntegrate32.grc"
         }
       ]
     },
@@ -469,15 +469,15 @@
       "date": "2019-11-11",
       "format": "GRC",
       "note": "Earlier hardware-specific observing configuration. Use the current NSF catalog when choosing an application; preserve this version for its original receiver and settings.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/371b0abe09159b6ebc97c991ae60cc71e6eb7f85/examples/NsfWatch32.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/371b0abe09159b6ebc97c991ae60cc71e6eb7f85/examples/NsfWatch32.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/371b0abe09159b6ebc97c991ae60cc71e6eb7f85/examples/NsfWatch32.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/371b0abe09159b6ebc97c991ae60cc71e6eb7f85/examples/NsfWatch32.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/NsfWatch32.grc",
           "source_commit": "371b0abe09159b6ebc97c991ae60cc71e6eb7f85",
           "source_commit_date": "2019-11-11",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/371b0abe09159b6ebc97c991ae60cc71e6eb7f85/examples/NsfWatch32.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/371b0abe09159b6ebc97c991ae60cc71e6eb7f85/examples/NsfWatch32.grc"
         }
       ]
     },
@@ -492,15 +492,15 @@
       "date": "2019-09-30",
       "format": "IPYNB",
       "note": "Processes an observed pulsar recording and explores dedispersion, folding, and signal-to-noise estimates. Its local SDF recording is not included.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Detection_Pipeline.ipynb",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Detection_Pipeline.ipynb",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Detection_Pipeline.ipynb",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Detection_Pipeline.ipynb",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/transient_jupyter_pipeline/Pulsar_Detection_Pipeline.ipynb",
           "source_commit": "e66fd1b86dcfb2cd8ecabf04437fdede4280c90b",
           "source_commit_date": "2019-09-30",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Detection_Pipeline.ipynb"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Detection_Pipeline.ipynb"
         }
       ]
     },
@@ -515,15 +515,15 @@
       "date": "2019-09-30",
       "format": "IPYNB",
       "note": "Earlier simulation with analog mixing, channelization, dispersion trials, and detection. It shares concepts and functions with the current notebooks but remains a distinct version.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Simulation_Detection.ipynb",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Simulation_Detection.ipynb",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Simulation_Detection.ipynb",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Simulation_Detection.ipynb",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/transient_jupyter_pipeline/Pulsar_Simulation_Detection.ipynb",
           "source_commit": "e66fd1b86dcfb2cd8ecabf04437fdede4280c90b",
           "source_commit_date": "2019-09-30",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Simulation_Detection.ipynb"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Simulation_Detection.ipynb"
         }
       ]
     },
@@ -538,15 +538,15 @@
       "date": "2019-08-19",
       "format": "IPYNB",
       "note": "Exploratory HDF5 analysis, folding, and dedispersion for the 40-foot telescope. The local testfile HDF5 recordings are not included.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/1c2f2e2aab7117c9347a9714ee5ff5bf06e6a7e8/examples/Pulsar_detection_python/Pulsar_detection_40ft.ipynb",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/1c2f2e2aab7117c9347a9714ee5ff5bf06e6a7e8/examples/Pulsar_detection_python/Pulsar_detection_40ft.ipynb",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/1c2f2e2aab7117c9347a9714ee5ff5bf06e6a7e8/examples/Pulsar_detection_python/Pulsar_detection_40ft.ipynb",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/1c2f2e2aab7117c9347a9714ee5ff5bf06e6a7e8/examples/Pulsar_detection_python/Pulsar_detection_40ft.ipynb",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/Pulsar_detection_python/Pulsar_detection_40ft.ipynb",
           "source_commit": "1c2f2e2aab7117c9347a9714ee5ff5bf06e6a7e8",
           "source_commit_date": "2019-08-19",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/1c2f2e2aab7117c9347a9714ee5ff5bf06e6a7e8/examples/Pulsar_detection_python/Pulsar_detection_40ft.ipynb"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/1c2f2e2aab7117c9347a9714ee5ff5bf06e6a7e8/examples/Pulsar_detection_python/Pulsar_detection_40ft.ipynb"
         }
       ]
     },
@@ -561,15 +561,15 @@
       "date": "2019-08-07",
       "format": "PNG",
       "note": "Saved frequency-domain plot labeled Pulse in Beam.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Fake_pulse.png",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Fake_pulse.png",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Fake_pulse.png",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Fake_pulse.png",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/Pulsar_detection_python/Fake_pulse.png",
           "source_commit": "def366c4f442513409bea91d94e70dae39a9b967",
           "source_commit_date": "2019-08-07",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Fake_pulse.png"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Fake_pulse.png"
         }
       ]
     },
@@ -584,15 +584,15 @@
       "date": "2019-08-07",
       "format": "PNG",
       "note": "Saved amplitude profile against time bins.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Folded_pulse.png",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Folded_pulse.png",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Folded_pulse.png",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Folded_pulse.png",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/Pulsar_detection_python/Folded_pulse.png",
           "source_commit": "def366c4f442513409bea91d94e70dae39a9b967",
           "source_commit_date": "2019-08-07",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Folded_pulse.png"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Folded_pulse.png"
         }
       ]
     },
@@ -607,15 +607,15 @@
       "date": "2019-08-07",
       "format": "PNG",
       "note": "Saved frequency-domain plot labeled Pulse out of Beam.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Off_pulsar.png",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Off_pulsar.png",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Off_pulsar.png",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Off_pulsar.png",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/Pulsar_detection_python/Off_pulsar.png",
           "source_commit": "def366c4f442513409bea91d94e70dae39a9b967",
           "source_commit_date": "2019-08-07",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Off_pulsar.png"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/Off_pulsar.png"
         }
       ]
     },
@@ -630,15 +630,15 @@
       "date": "2019-08-07",
       "format": "PNG",
       "note": "Saved image of the original pulse-data array.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/RAW_pulse_data.png",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/RAW_pulse_data.png",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/RAW_pulse_data.png",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/RAW_pulse_data.png",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/Pulsar_detection_python/RAW_pulse_data.png",
           "source_commit": "def366c4f442513409bea91d94e70dae39a9b967",
           "source_commit_date": "2019-08-07",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/RAW_pulse_data.png"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/RAW_pulse_data.png"
         }
       ]
     },
@@ -653,15 +653,15 @@
       "date": "2019-08-07",
       "format": "PNG",
       "note": "Screenshot of the LimeSDR and HDF5 recording program.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/lime_spectrometer_pic.png",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/lime_spectrometer_pic.png",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/lime_spectrometer_pic.png",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/lime_spectrometer_pic.png",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/Pulsar_detection_python/lime_spectrometer_pic.png",
           "source_commit": "def366c4f442513409bea91d94e70dae39a9b967",
           "source_commit_date": "2019-08-07",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/lime_spectrometer_pic.png"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/def366c4f442513409bea91d94e70dae39a9b967/examples/Pulsar_detection_python/lime_spectrometer_pic.png"
         }
       ]
     },
@@ -676,15 +676,15 @@
       "date": "2019-07-22",
       "format": "GRC",
       "note": "Earlier calibrated spectrometer with time displays and a chart-recorder block.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/a57d78a0dbade89e320fe547f24ea20baf93bb4a/examples/chartrecorder_wcal.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/a57d78a0dbade89e320fe547f24ea20baf93bb4a/examples/chartrecorder_wcal.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/a57d78a0dbade89e320fe547f24ea20baf93bb4a/examples/chartrecorder_wcal.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/a57d78a0dbade89e320fe547f24ea20baf93bb4a/examples/chartrecorder_wcal.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/chartrecorder_wcal.grc",
           "source_commit": "a57d78a0dbade89e320fe547f24ea20baf93bb4a",
           "source_commit_date": "2019-07-22",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/a57d78a0dbade89e320fe547f24ea20baf93bb4a/examples/chartrecorder_wcal.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/a57d78a0dbade89e320fe547f24ea20baf93bb4a/examples/chartrecorder_wcal.grc"
         }
       ]
     },
@@ -699,15 +699,15 @@
       "date": "2019-06-29",
       "format": "GRC",
       "note": "Earlier hardware-specific observing configuration. Use the current NSF catalog when choosing an application; preserve this version for its original receiver and settings.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/06e72a64eaec2898b842ae1d46540fa285a2aa6a/examples/NsfIntegrate60.nofit.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/06e72a64eaec2898b842ae1d46540fa285a2aa6a/examples/NsfIntegrate60.nofit.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/06e72a64eaec2898b842ae1d46540fa285a2aa6a/examples/NsfIntegrate60.nofit.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/06e72a64eaec2898b842ae1d46540fa285a2aa6a/examples/NsfIntegrate60.nofit.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/NsfIntegrate60.nofit.grc",
           "source_commit": "06e72a64eaec2898b842ae1d46540fa285a2aa6a",
           "source_commit_date": "2019-06-29",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/06e72a64eaec2898b842ae1d46540fa285a2aa6a/examples/NsfIntegrate60.nofit.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/06e72a64eaec2898b842ae1d46540fa285a2aa6a/examples/NsfIntegrate60.nofit.grc"
         }
       ]
     },
@@ -722,15 +722,15 @@
       "date": "2019-04-08",
       "format": "GRC",
       "note": "Earlier hardware-specific observing configuration. Use the current NSF catalog when choosing an application; preserve this version for its original receiver and settings.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/cfdbf435be22d3e698d4271bc498d7258a295b25/examples/NsfIntegrate30rtlsdr.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/cfdbf435be22d3e698d4271bc498d7258a295b25/examples/NsfIntegrate30rtlsdr.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/cfdbf435be22d3e698d4271bc498d7258a295b25/examples/NsfIntegrate30rtlsdr.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/cfdbf435be22d3e698d4271bc498d7258a295b25/examples/NsfIntegrate30rtlsdr.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/NsfIntegrate30rtlsdr.grc",
           "source_commit": "cfdbf435be22d3e698d4271bc498d7258a295b25",
           "source_commit_date": "2019-04-08",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/cfdbf435be22d3e698d4271bc498d7258a295b25/examples/NsfIntegrate30rtlsdr.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/cfdbf435be22d3e698d4271bc498d7258a295b25/examples/NsfIntegrate30rtlsdr.grc"
         }
       ]
     },
@@ -745,15 +745,15 @@
       "date": "2019-03-26",
       "format": "GRC",
       "note": "A detection demonstration that adds event logging and file recording.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/d2c4ea356669fdcc5608a7100baf4854a60adafb/examples/detect_with_sink.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/d2c4ea356669fdcc5608a7100baf4854a60adafb/examples/detect_with_sink.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/d2c4ea356669fdcc5608a7100baf4854a60adafb/examples/detect_with_sink.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/d2c4ea356669fdcc5608a7100baf4854a60adafb/examples/detect_with_sink.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/detect_with_sink.grc",
           "source_commit": "d2c4ea356669fdcc5608a7100baf4854a60adafb",
           "source_commit_date": "2019-03-26",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/d2c4ea356669fdcc5608a7100baf4854a60adafb/examples/detect_with_sink.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/d2c4ea356669fdcc5608a7100baf4854a60adafb/examples/detect_with_sink.grc"
         }
       ]
     },
@@ -768,15 +768,15 @@
       "date": "2019-03-03",
       "format": "GRC",
       "note": "A detection demonstration with event logging.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/78a36be2fa2eb3d01669c151a4177c2255a49094/examples/detect_log.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/78a36be2fa2eb3d01669c151a4177c2255a49094/examples/detect_log.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/78a36be2fa2eb3d01669c151a4177c2255a49094/examples/detect_log.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/78a36be2fa2eb3d01669c151a4177c2255a49094/examples/detect_log.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/detect_log.grc",
           "source_commit": "78a36be2fa2eb3d01669c151a4177c2255a49094",
           "source_commit_date": "2019-03-03",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/78a36be2fa2eb3d01669c151a4177c2255a49094/examples/detect_log.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/78a36be2fa2eb3d01669c151a4177c2255a49094/examples/detect_log.grc"
         }
       ]
     },
@@ -791,15 +791,15 @@
       "date": "2019-03-01",
       "format": "GRC",
       "note": "The basic noise-driven detection demonstration.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/fdb932ffe067adb643b9cdfe05076f95be364a48/examples/detect_example.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/fdb932ffe067adb643b9cdfe05076f95be364a48/examples/detect_example.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/fdb932ffe067adb643b9cdfe05076f95be364a48/examples/detect_example.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/fdb932ffe067adb643b9cdfe05076f95be364a48/examples/detect_example.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/detect_example.grc",
           "source_commit": "fdb932ffe067adb643b9cdfe05076f95be364a48",
           "source_commit_date": "2019-03-01",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/fdb932ffe067adb643b9cdfe05076f95be364a48/examples/detect_example.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/fdb932ffe067adb643b9cdfe05076f95be364a48/examples/detect_example.grc"
         }
       ]
     },
@@ -814,15 +814,15 @@
       "date": "2019-01-25",
       "format": "GRC",
       "note": "Dedispersion from a local sample file, with an HDF5 sink.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/c75c11ab83226b2fb760c64fc428e7f201d4c2fb/examples/simple_dedispersion_test_file.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/c75c11ab83226b2fb760c64fc428e7f201d4c2fb/examples/simple_dedispersion_test_file.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/c75c11ab83226b2fb760c64fc428e7f201d4c2fb/examples/simple_dedispersion_test_file.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/c75c11ab83226b2fb760c64fc428e7f201d4c2fb/examples/simple_dedispersion_test_file.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/simple_dedispersion_test_file.grc",
           "source_commit": "c75c11ab83226b2fb760c64fc428e7f201d4c2fb",
           "source_commit_date": "2019-01-25",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/c75c11ab83226b2fb760c64fc428e7f201d4c2fb/examples/simple_dedispersion_test_file.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/c75c11ab83226b2fb760c64fc428e7f201d4c2fb/examples/simple_dedispersion_test_file.grc"
         }
       ]
     },
@@ -837,15 +837,15 @@
       "date": "2019-01-24",
       "format": "GRC",
       "note": "A noise-driven dedispersion demonstration.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/677a9a0e1c52f64779f8f994f5574e8948a6d925/examples/dedispersion_example.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/677a9a0e1c52f64779f8f994f5574e8948a6d925/examples/dedispersion_example.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/677a9a0e1c52f64779f8f994f5574e8948a6d925/examples/dedispersion_example.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/677a9a0e1c52f64779f8f994f5574e8948a6d925/examples/dedispersion_example.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/dedispersion_example.grc",
           "source_commit": "677a9a0e1c52f64779f8f994f5574e8948a6d925",
           "source_commit_date": "2019-01-24",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/677a9a0e1c52f64779f8f994f5574e8948a6d925/examples/dedispersion_example.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/677a9a0e1c52f64779f8f994f5574e8948a6d925/examples/dedispersion_example.grc"
         }
       ]
     },
@@ -860,15 +860,15 @@
       "date": "2018-07-18",
       "format": "GRC",
       "note": "Earlier hardware-specific observing configuration. Use the current NSF catalog when choosing an application; preserve this version for its original receiver and settings.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/ac0cd2af3b16e5ce51264479f0e3df6708d3589e/examples/NsfIntegrate20.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/ac0cd2af3b16e5ce51264479f0e3df6708d3589e/examples/NsfIntegrate20.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/ac0cd2af3b16e5ce51264479f0e3df6708d3589e/examples/NsfIntegrate20.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/ac0cd2af3b16e5ce51264479f0e3df6708d3589e/examples/NsfIntegrate20.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/NsfIntegrate20.grc",
           "source_commit": "ac0cd2af3b16e5ce51264479f0e3df6708d3589e",
           "source_commit_date": "2018-07-18",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/ac0cd2af3b16e5ce51264479f0e3df6708d3589e/examples/NsfIntegrate20.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/ac0cd2af3b16e5ce51264479f0e3df6708d3589e/examples/NsfIntegrate20.grc"
         }
       ]
     },
@@ -883,15 +883,15 @@
       "date": "2018-06-20",
       "format": "GRC",
       "note": "A correlation-block test with delayed input and phase/magnitude displays.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/acac6766bef0b6810e22d268a4a76717d89bf032/examples/simple_test_correlate.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/acac6766bef0b6810e22d268a4a76717d89bf032/examples/simple_test_correlate.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/acac6766bef0b6810e22d268a4a76717d89bf032/examples/simple_test_correlate.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/acac6766bef0b6810e22d268a4a76717d89bf032/examples/simple_test_correlate.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/simple_test_correlate.grc",
           "source_commit": "acac6766bef0b6810e22d268a4a76717d89bf032",
           "source_commit_date": "2018-06-20",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/acac6766bef0b6810e22d268a4a76717d89bf032/examples/simple_test_correlate.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/acac6766bef0b6810e22d268a4a76717d89bf032/examples/simple_test_correlate.grc"
         }
       ]
     },
@@ -906,15 +906,15 @@
       "date": "2018-06-08",
       "format": "GRC",
       "note": "Recording experiment using a retired spectrometer hierarchy and four HDF5 sinks.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer1.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer1.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer1.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer1.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/hdf5 spectrometer1.grc",
           "source_commit": "8c6379bf822f6c80cd8882c2419eda626cdeb211",
           "source_commit_date": "2018-06-08",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer1.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer1.grc"
         }
       ]
     },
@@ -929,15 +929,15 @@
       "date": "2018-06-08",
       "format": "GRC",
       "note": "Recorder variant with an explicit float-to-integer conversion.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_1int.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_1int.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_1int.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_1int.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/hdf5 spectrometer_1int.grc",
           "source_commit": "8c6379bf822f6c80cd8882c2419eda626cdeb211",
           "source_commit_date": "2018-06-08",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_1int.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_1int.grc"
         }
       ]
     },
@@ -952,15 +952,15 @@
       "date": "2018-06-08",
       "format": "GRC",
       "note": "Recorder variant with real and integer conversions.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_alltype.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_alltype.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_alltype.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_alltype.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/hdf5 spectrometer_alltype.grc",
           "source_commit": "8c6379bf822f6c80cd8882c2419eda626cdeb211",
           "source_commit_date": "2018-06-08",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_alltype.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_alltype.grc"
         }
       ]
     },
@@ -975,15 +975,15 @@
       "date": "2018-06-08",
       "format": "GRC",
       "note": "Recorder variant with complex-to-float conversion and five HDF5 sinks.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float1.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float1.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float1.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float1.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/hdf5 spectrometer_float1.grc",
           "source_commit": "8c6379bf822f6c80cd8882c2419eda626cdeb211",
           "source_commit_date": "2018-06-08",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float1.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float1.grc"
         }
       ]
     },
@@ -998,15 +998,15 @@
       "date": "2018-06-08",
       "format": "GRC",
       "note": "Recorder variant with two complex-to-float conversions and six HDF5 sinks.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float_all.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float_all.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float_all.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float_all.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/hdf5 spectrometer_float_all.grc",
           "source_commit": "8c6379bf822f6c80cd8882c2419eda626cdeb211",
           "source_commit_date": "2018-06-08",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float_all.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float_all.grc"
         }
       ]
     },
@@ -1021,15 +1021,15 @@
       "date": "2018-06-08",
       "format": "GRC",
       "note": "Recorder variant combining floating-point, real, and integer conversions.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float_intl.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float_intl.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float_intl.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float_intl.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/hdf5 spectrometer_float_intl.grc",
           "source_commit": "8c6379bf822f6c80cd8882c2419eda626cdeb211",
           "source_commit_date": "2018-06-08",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float_intl.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/8c6379bf822f6c80cd8882c2419eda626cdeb211/examples/hdf5%20spectrometer_float_intl.grc"
         }
       ]
     },
@@ -1044,15 +1044,15 @@
       "date": "2018-05-04",
       "format": "GRC",
       "note": "Synthetic noise and tone input for the older integration and ASCII-sink blocks.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/08a4c3e3238b16a289b0a81eb57b0567701c437b/examples/Integrate_test.grc",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/08a4c3e3238b16a289b0a81eb57b0567701c437b/examples/Integrate_test.grc",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/08a4c3e3238b16a289b0a81eb57b0567701c437b/examples/Integrate_test.grc",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/08a4c3e3238b16a289b0a81eb57b0567701c437b/examples/Integrate_test.grc",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/Integrate_test.grc",
           "source_commit": "08a4c3e3238b16a289b0a81eb57b0567701c437b",
           "source_commit_date": "2018-05-04",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/08a4c3e3238b16a289b0a81eb57b0567701c437b/examples/Integrate_test.grc"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/08a4c3e3238b16a289b0a81eb57b0567701c437b/examples/Integrate_test.grc"
         }
       ]
     },
@@ -1067,15 +1067,15 @@
       "date": "2018-05-04",
       "format": "PNG",
       "note": "Original intensity-versus-velocity comparison across telescope elevations.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeMedian18Apr13.png",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeMedian18Apr13.png",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeMedian18Apr13.png",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeMedian18Apr13.png",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "analyze/AnalyzeMedian18Apr13.png",
           "source_commit": "09b8366c943aefd927880af3f071dcdb4baa8ef2",
           "source_commit_date": "2018-05-04",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeMedian18Apr13.png"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeMedian18Apr13.png"
         }
       ]
     },
@@ -1090,15 +1090,15 @@
       "date": "2018-05-04",
       "format": "PNG",
       "note": "Original uncalibrated horn spectra labeled Green Bank and cable upgrade.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeRaw17Nov03.png",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeRaw17Nov03.png",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeRaw17Nov03.png",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeRaw17Nov03.png",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "analyze/AnalyzeRaw17Nov03.png",
           "source_commit": "09b8366c943aefd927880af3f071dcdb4baa8ef2",
           "source_commit_date": "2018-05-04",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeRaw17Nov03.png"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeRaw17Nov03.png"
         }
       ]
     },
@@ -1113,15 +1113,15 @@
       "date": "2018-05-04",
       "format": "PNG",
       "note": "Original calibrated intensity-versus-frequency comparison across elevations.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeTsys17Nov03.png",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeTsys17Nov03.png",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeTsys17Nov03.png",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeTsys17Nov03.png",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "analyze/AnalyzeTsys17Nov03.png",
           "source_commit": "09b8366c943aefd927880af3f071dcdb4baa8ef2",
           "source_commit_date": "2018-05-04",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeTsys17Nov03.png"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/09b8366c943aefd927880af3f071dcdb4baa8ef2/analyze/AnalyzeTsys17Nov03.png"
         }
       ]
     },
@@ -1182,15 +1182,15 @@
       "date": "2019-07-26",
       "format": "BIN",
       "note": "An earlier headerless simulation file with different bytes from the current reference dataset. Original filename parameters are historical labels, not independently verified metadata.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long.bin",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long.bin",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long.bin",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long.bin",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long.bin",
           "source_commit": "9f8806dfbb83676b6c3800bae80cf8b55356ada7",
           "source_commit_date": "2019-07-26",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long.bin"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long.bin"
         }
       ]
     },
@@ -1205,15 +1205,15 @@
       "date": "2019-07-26",
       "format": "BIN",
       "note": "An earlier headerless simulation file with different bytes from the current reference dataset. Original filename parameters are historical labels, not independently verified metadata.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_integrated_FFT.bin",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_integrated_FFT.bin",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_integrated_FFT.bin",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_integrated_FFT.bin",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_integrated_FFT.bin",
           "source_commit": "9f8806dfbb83676b6c3800bae80cf8b55356ada7",
           "source_commit_date": "2019-07-26",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_integrated_FFT.bin"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_integrated_FFT.bin"
         }
       ]
     },
@@ -1228,15 +1228,15 @@
       "date": "2019-07-26",
       "format": "BIN",
       "note": "An earlier headerless simulation file with different bytes from the current reference dataset. Original filename parameters are historical labels, not independently verified metadata.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_noise.bin",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_noise.bin",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_noise.bin",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_noise.bin",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_noise.bin",
           "source_commit": "9f8806dfbb83676b6c3800bae80cf8b55356ada7",
           "source_commit_date": "2019-07-26",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_noise.bin"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/9f8806dfbb83676b6c3800bae80cf8b55356ada7/examples/transient_jupyter_pipeline/pulse_sim_10mhz_int16_5ms_period_60dm_1400MHz_center_150ms_long_noise.bin"
         }
       ]
     },
@@ -1251,15 +1251,15 @@
       "date": "2019-01-25",
       "format": "DAT",
       "note": "The original input named by the file-based dedispersion test. The manifest records the filename expected by that graph; this preserved input does not validate the experiment.",
-      "original_url": "https://github.com/WVURAIL/radio-research-software/blob/c75c11ab83226b2fb760c64fc428e7f201d4c2fb/examples/pulse_32ms_512freq_50dm_705mhz_10mhzbw_float32.dat",
-      "download_url": "https://raw.githubusercontent.com/WVURAIL/radio-research-software/c75c11ab83226b2fb760c64fc428e7f201d4c2fb/examples/pulse_32ms_512freq_50dm_705mhz_10mhzbw_float32.dat",
+      "original_url": "https://github.com/WVURAIL/gr-transient/blob/c75c11ab83226b2fb760c64fc428e7f201d4c2fb/examples/pulse_32ms_512freq_50dm_705mhz_10mhzbw_float32.dat",
+      "download_url": "https://raw.githubusercontent.com/WVURAIL/gr-transient/c75c11ab83226b2fb760c64fc428e7f201d4c2fb/examples/pulse_32ms_512freq_50dm_705mhz_10mhzbw_float32.dat",
       "sources": [
         {
-          "repository": "radio-research-software",
+          "repository": "gr-transient",
           "path": "examples/pulse_32ms_512freq_50dm_705mhz_10mhzbw_float32.dat",
           "source_commit": "c75c11ab83226b2fb760c64fc428e7f201d4c2fb",
           "source_commit_date": "2019-01-25",
-          "history_url": "https://github.com/WVURAIL/radio-research-software/blob/c75c11ab83226b2fb760c64fc428e7f201d4c2fb/examples/pulse_32ms_512freq_50dm_705mhz_10mhzbw_float32.dat"
+          "history_url": "https://github.com/WVURAIL/gr-transient/blob/c75c11ab83226b2fb760c64fc428e7f201d4c2fb/examples/pulse_32ms_512freq_50dm_705mhz_10mhzbw_float32.dat"
         }
       ]
     }

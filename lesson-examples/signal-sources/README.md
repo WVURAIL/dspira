@@ -5,7 +5,7 @@ To keep a sine wave continuous, each call must start at the sample after the las
 These two exercises by John Makous show how to count samples in streams of samples and of vectors.
 
 They need Python 3, GNU Radio 3.10 and NumPy, but no receiver.
-They are not part of [gr-rail](https://github.com/WVURAIL/gr-rail). To record telescope spectra, use its [calibrated spectrometer](https://github.com/WVURAIL/gr-rail/blob/main/examples/dspira/spectrometry/calibrated-spectrometer.grc).
+They are not part of [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail). To record telescope spectra, use its [calibrated spectrometer](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/dspira/spectrometry/calibrated-spectrometer.grc).
 
 ## Trace the sample numbers
 

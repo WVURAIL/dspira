@@ -29,7 +29,7 @@ Use `fabrication/v3/` for the existing version 3 board.
 
 [Version 3 schematic (view PDF)]({{ '/assets/hardware/design/amplifier-v3.pdf' | relative_url }})
 
-[Download hardware design files (ZIP)](https://github.com/WVURAIL/dspira-hardware/archive/refs/heads/main.zip){: .btn .btn-wvu-blue}
+[Download hardware design files (ZIP)](https://github.com/WVURAIL/os_radio_astro_hw/archive/refs/heads/dspira-hardware.zip){: .btn .btn-wvu-blue}
 
 [LightWork technical guides]({{ site.lab_url }}/lightwork/) provide additional construction and measurement references.
 
@@ -47,7 +47,7 @@ Use the current construction lesson for classroom assembly.
 
 ## Propose a change
 
-Submit board changes to [dspira-hardware](https://github.com/WVURAIL/dspira-hardware).
+Submit board changes to [dspira-hardware](https://github.com/WVURAIL/os_radio_astro_hw/tree/dspira-hardware).
 Include the board revision, editable sources, fabrication outputs, and measurements.
 Use the [contribution guide]({{ '/newpost/' | relative_url }}) for classroom instructions.
 

@@ -60,9 +60,9 @@ Download a notebook from its preview page to adapt it for your class.
 
 | You want to | Go to |
 |---|---|
-| Run the GNU Radio labs or the telescope | [Install gr-rail]({{ '/install-software/' | relative_url }}), our package for GNU Radio. The classroom flowgraphs are in [examples/dspira](https://github.com/WVURAIL/gr-rail/tree/main/examples/dspira). |
+| Run the GNU Radio labs or the telescope | [Install gr-rail]({{ '/install-software/' | relative_url }}), our package for GNU Radio. The classroom flowgraphs are in [examples/dspira](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail/examples/dspira). |
 | Build the horn and the stand | [Horn construction]({{ '/categories/horn-construction/' | relative_url }}) |
-| Build or buy the amplifier | [Amplifier options]({{ '/LNA' | relative_url }}). The design files are in [dspira-hardware](https://github.com/WVURAIL/dspira-hardware). |
+| Build or buy the amplifier | [Amplifier options]({{ '/LNA' | relative_url }}). The design files are in [dspira-hardware](https://github.com/WVURAIL/os_radio_astro_hw/tree/dspira-hardware). |
 | Ask for a receiver and an amplifier | [Telescope kits]({{ '/kits/' | relative_url }}) |
 | See what others built and measured | [LightWork memos]({{ site.lab_url }}/lightwork/) by Glen Langston and others |
 

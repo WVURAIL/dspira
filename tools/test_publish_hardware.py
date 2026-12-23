@@ -27,7 +27,7 @@ class HardwarePublicationTests(unittest.TestCase):
         self.revision = 'a' * 40
 
     def fetch(self, url):
-        if url.endswith('/commits/main'):
+        if url.endswith('/commits/dspira-hardware'):
             return json.dumps({'sha': self.revision}).encode()
         self.assertIn('/' + self.revision + '/', url)
         return self.pdf if url.endswith('.pdf') else self.word
@@ -113,7 +113,7 @@ class HardwarePublicationTests(unittest.TestCase):
             calls.append(url)
             return self.fetch(url)
         publish_hardware(self.site, self.manifest, fetch=fetch)
-        self.assertEqual(sum(url.endswith('/commits/main') for url in calls), 1)
+        self.assertEqual(sum(url.endswith('/commits/dspira-hardware') for url in calls), 1)
         self.assertEqual(sum('/' + self.revision + '/' in url for url in calls), 2)
 
     def test_catalog_downloads_are_in_the_publication_manifest(self):

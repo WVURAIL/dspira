@@ -17,7 +17,7 @@ optional: true
 
 ## Procedure for setting up a two-horn interferometer {#procedure-for-setting-up-a-2-horn-interferometer}
 
-Set up and run a two-horn interferometer with a Lime SDR and GNU Radio. Both programs use blocks from gr-rail, so [install it]({{ '/install-software/' | relative_url }}) first. The GNU Radio spectrometer programs write time-stamped data files once every integration time. The adding spectrometer is [Adding interferometer (download GRC)](https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/dspira/interferometry/limesdr-adding.grc){: download="" data-download=""}. Its data includes spectra for horns A and B, plus power spectra from their summed signals. The multiplying spectrometer is [Multiplying interferometer (download GRC)](https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/dspira/interferometry/limesdr-multiplying.grc){: download="" data-download=""}. Its data includes spectra for horns A and B, plus interference magnitude and phase.
+Set up and run a two-horn interferometer with a Lime SDR and GNU Radio. Both programs use blocks from gr-rail, so [install it]({{ '/install-software/' | relative_url }}) first. The GNU Radio spectrometer programs write time-stamped data files once every integration time. The adding spectrometer is [Adding interferometer (download GRC)](https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/dspira/interferometry/limesdr-adding.grc){: download="" data-download=""}. Its data includes spectra for horns A and B, plus power spectra from their summed signals. The multiplying spectrometer is [Multiplying interferometer (download GRC)](https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/dspira/interferometry/limesdr-multiplying.grc){: download="" data-download=""}. Its data includes spectra for horns A and B, plus interference magnitude and phase.
 
 1. List of equipment
   
@@ -31,8 +31,8 @@ Set up and run a two-horn interferometer with a Lime SDR and GNU Radio. Both pro
    - Electronics
 
      - computer with the GNU Radio spectrometer program on it:
-       - adding spectrometer program:  [Adding interferometer (download GRC)](https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/dspira/interferometry/limesdr-adding.grc){: download="" data-download=""}
-       - multiplying spectrometer program: [Multiplying interferometer (download GRC)](https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/dspira/interferometry/limesdr-multiplying.grc){: download="" data-download=""}
+       - adding spectrometer program:  [Adding interferometer (download GRC)](https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/dspira/interferometry/limesdr-adding.grc){: download="" data-download=""}
+       - multiplying spectrometer program: [Multiplying interferometer (download GRC)](https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/dspira/interferometry/limesdr-multiplying.grc){: download="" data-download=""}
      - Lime SDR with USB cable to connect to a computer – This SDR can digitize 2 channels.
      - 2 bias tees for powering the LNAs; the Lime does not provide power to the LNAs.
      - 5 V transformer to power the bias tees

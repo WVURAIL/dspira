@@ -43,4 +43,4 @@ To change the pulse and noise levels, use the [2018 pulse flowgraph for GNU Radi
 
 To draw waves in GNU Radio 3.10, download the flowgraph below. Open it in GNU Radio Companion and press Run.
 
-[GNU Radio file for the Fourier activity (download GRC)](https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/dspira/fourier-analysis/wave-explorer.grc){: .btn .btn-wvu-blue download="" data-download=""}
+[GNU Radio file for the Fourier activity (download GRC)](https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/dspira/fourier-analysis/wave-explorer.grc){: .btn .btn-wvu-blue download="" data-download=""}

@@ -11,26 +11,28 @@ Start with the DSPIRA website for lessons and downloads. Contributors can use th
 
 ## Current projects
 
-| Repository | What belongs there |
+| Project | What belongs there |
 | --- | --- |
 | [dspira-site](https://github.com/WVURAIL/dspira-site) | This website: lessons, worksheets, teacher guides, and analysis scripts |
-| [gr-rail](https://github.com/WVURAIL/gr-rail) | Our GNU Radio blocks and telescope programs |
-| [dspira-hardware](https://github.com/WVURAIL/dspira-hardware) | Schematics, board layouts, and fabrication files |
-| [transient-search](https://github.com/WVURAIL/transient-search) | Notebooks, notes, and records for finding pulsars and fast radio bursts |
-| [lightwork-memos](https://github.com/WVURAIL/lightwork-memos) | Numbered technical memos |
+| [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail) | Our GNU Radio blocks and telescope programs |
+| [dspira-hardware](https://github.com/WVURAIL/os_radio_astro_hw/tree/dspira-hardware) | Schematics, board layouts, and fabrication files |
+| [transient-search](https://github.com/WVURAIL/gr-transient/tree/transient-search) | Notebooks, notes, and records for finding pulsars and fast radio bursts |
+| [lightwork-memos](https://github.com/WVURAIL/lightwork/tree/lightwork-memos) | Numbered technical memos |
 | [rail.wvu.github.io](https://github.com/WVURAIL/rail.wvu.github.io) | The [lab website](https://rail.wvu.edu/), with people, research, publications, and contact information |
+
+gr-rail, dspira-hardware, transient-search and lightwork-memos are branches of our older repositories. The links open the right branch.
 
 gr-rail has two groups of telescope programs. Both use the same blocks, so you [install one package]({{ '/install-software/' | relative_url }}).
 
-- [`examples/dspira`](https://github.com/WVURAIL/gr-rail/tree/main/examples/dspira): the classroom programs for these lessons
-- [`examples/nsf`](https://github.com/WVURAIL/gr-rail/tree/main/examples/nsf): Glen Langston's programs for hydrogen spectra and event detection, which the memos describe
+- [`examples/dspira`](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail/examples/dspira): the classroom programs for these lessons
+- [`examples/nsf`](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail/examples/nsf): Glen Langston's programs for hydrogen spectra and event detection, which the memos describe
 
-It also has Kevin Bandura's lightning detectors in [`examples/lightning`](https://github.com/WVURAIL/gr-rail/tree/main/examples/lightning) and Andrew Dyck's pulsar search with simulated data in [`examples/transient`](https://github.com/WVURAIL/gr-rail/tree/main/examples/transient).
+It also has Kevin Bandura's lightning detectors in [`examples/lightning`](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail/examples/lightning) and Andrew Dyck's pulsar search with simulated data in [`examples/transient`](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail/examples/transient).
 
 ## Older names and links
 
 gr-rail is the successor to `gr-radio_astro`. It also replaces `dspira-software` and `lightwork-software`.
-The original repositories, such as `gr-radio_astro`, stay as they are, so existing lesson plans and links keep working. They receive fixes only.
+The original files stay on the `main` branch of each older repository, such as `gr-radio_astro`, so existing lesson plans and links keep working. They receive fixes only.
 The list below shows where the updated copy of each file is.
 
 Retained experiments and lab images are available as [historical material]({{ '/history/' | relative_url }}).

@@ -39,6 +39,6 @@ A progress poster. They are replacing a voltage box and stepper motors with Rasp
 - `correlate` multiplies the signals of two or more antennas.
 - `dedispersion` lines up the channels of a dispersed pulse.
 
-Glen Langston's `NsfDetect` [programs](https://github.com/WVURAIL/gr-rail/blob/main/examples/nsf/README.md#choose-a-program) use the first two. The [LightWork memo series]({{ site.lab_url }}/lightwork/) covers event capture in memos 023 and 027.
+Glen Langston's `NsfDetect` [programs](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/nsf/README.md#choose-a-program) use the first two. The [LightWork memo series]({{ site.lab_url }}/lightwork/) covers event capture in memos 023 and 027.
 
 The group's own site is at [wisrd.org](https://www.wisrd.org/).

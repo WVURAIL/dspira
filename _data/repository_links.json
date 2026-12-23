@@ -1,22 +1,47 @@
 [
   {
     "old": "https://github.com/WVURAIL/os_radio_astro_hw",
-    "new": "https://github.com/WVURAIL/dspira-hardware",
-    "behavior": "Copied here; the older repository stays available"
+    "new": "https://github.com/WVURAIL/os_radio_astro_hw/tree/dspira-hardware",
+    "behavior": "Updated files, on another branch; the original files stay on the main branch"
   },
   {
     "old": "https://github.com/WVURAIL/dspira-software",
-    "new": "https://github.com/WVURAIL/gr-rail",
-    "behavior": "Now part of gr-rail"
+    "new": "https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail",
+    "behavior": "Now part of gr-rail; this address stopped working in December 2026"
+  },
+  {
+    "old": "https://github.com/WVURAIL/gr-rail",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail",
+    "behavior": "Now a branch of an older repository; this address stopped working in December 2026"
+  },
+  {
+    "old": "https://github.com/WVURAIL/dspira-hardware",
+    "new": "https://github.com/WVURAIL/os_radio_astro_hw/tree/dspira-hardware",
+    "behavior": "Now a branch of an older repository; this address stopped working in December 2026"
+  },
+  {
+    "old": "https://github.com/WVURAIL/transient-search",
+    "new": "https://github.com/WVURAIL/gr-transient/tree/transient-search",
+    "behavior": "Now a branch of an older repository; this address stopped working in December 2026"
+  },
+  {
+    "old": "https://github.com/WVURAIL/radio-research-software",
+    "new": "https://github.com/WVURAIL/gr-transient/tree/transient-search",
+    "behavior": "Renamed transient-search; this address stopped working in December 2026"
+  },
+  {
+    "old": "https://github.com/WVURAIL/lightwork-memos",
+    "new": "https://github.com/WVURAIL/lightwork/tree/lightwork-memos",
+    "behavior": "Now a branch of an older repository; this address stopped working in December 2026"
   },
   {
     "old": "https://github.com/WVURAIL/lightwork-software",
-    "new": "https://github.com/WVURAIL/gr-rail/tree/main/examples/nsf",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail/examples/nsf",
     "behavior": "Now part of gr-rail; the older repository was removed in December 2026"
   },
   {
     "old": "https://github.com/WVURAIL/gr-dspira",
-    "new": "https://github.com/WVURAIL/gr-rail",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail",
     "behavior": "Newer software; the older repository was removed in December 2026"
   },
   {
@@ -26,293 +51,293 @@
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/examples/DSPIRA/interferometer_simpleSpectrometer_Lime_adding.grc",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/examples/dspira/interferometry/limesdr-adding.grc",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/dspira/interferometry/limesdr-adding.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/interferometer_simpleSpectrometer_Lime_adding.grc"
   },
   {
     "old": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/main/examples/DSPIRA/interferometer_simpleSpectrometer_Lime_adding.grc",
-    "new": "https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/dspira/interferometry/limesdr-adding.grc",
+    "new": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/dspira/interferometry/limesdr-adding.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/interferometer_simpleSpectrometer_Lime_adding.grc"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/examples/DSPIRA/interferometer_simpleSpectrometer_Lime_multiplying.grc",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/examples/dspira/interferometry/limesdr-multiplying.grc",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/dspira/interferometry/limesdr-multiplying.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/interferometer_simpleSpectrometer_Lime_multiplying.grc"
   },
   {
     "old": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/main/examples/DSPIRA/interferometer_simpleSpectrometer_Lime_multiplying.grc",
-    "new": "https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/dspira/interferometry/limesdr-multiplying.grc",
+    "new": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/dspira/interferometry/limesdr-multiplying.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/interferometer_simpleSpectrometer_Lime_multiplying.grc"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/examples/DSPIRA/lightning_detector_amplitude.grc",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/examples/lightning/amplitude-threshold.grc",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/lightning/amplitude-threshold.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/lightning_detector_amplitude.grc"
   },
   {
     "old": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/lightning_dev/examples/DSPIRA/lightning_detector_amplitude.grc",
-    "new": "https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/lightning/amplitude-threshold.grc",
+    "new": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/lightning/amplitude-threshold.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/lightning_detector_amplitude.grc"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/examples/DSPIRA/lightning_detector_coincident_deriv.grc",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/examples/lightning/coincident-derivative.grc",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/lightning/coincident-derivative.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/lightning_detector_coincident_deriv.grc"
   },
   {
     "old": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/lightning_dev/examples/DSPIRA/lightning_detector_coincident_deriv.grc",
-    "new": "https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/lightning/coincident-derivative.grc",
+    "new": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/lightning/coincident-derivative.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/lightning_detector_coincident_deriv.grc"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/examples/DSPIRA/lightning_detector_cross_corr_deriv.grc",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/examples/lightning/cross-correlation-derivative.grc",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/lightning/cross-correlation-derivative.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/lightning_detector_cross_corr_deriv.grc"
   },
   {
     "old": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/lightning_dev/examples/DSPIRA/lightning_detector_cross_corr_deriv.grc",
-    "new": "https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/lightning/cross-correlation-derivative.grc",
+    "new": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/lightning/cross-correlation-derivative.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/lightning_detector_cross_corr_deriv.grc"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/examples/DSPIRA/lightning_detector_std.grc",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/examples/lightning/standard-deviation.grc",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/lightning/standard-deviation.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/lightning_detector_std.grc"
   },
   {
     "old": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/lightning_dev/examples/DSPIRA/lightning_detector_std.grc",
-    "new": "https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/lightning/standard-deviation.grc",
+    "new": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/lightning/standard-deviation.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/lightning_detector_std.grc"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/examples/DSPIRA/spectrometer_w_cal.grc",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/examples/dspira/spectrometry/calibrated-spectrometer.grc",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/dspira/spectrometry/calibrated-spectrometer.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/spectrometer_w_cal.grc"
   },
   {
     "old": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/main/examples/DSPIRA/spectrometer_w_cal.grc",
-    "new": "https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/dspira/spectrometry/calibrated-spectrometer.grc",
+    "new": "https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/dspira/spectrometry/calibrated-spectrometer.grc",
     "behavior": "Updated copy; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/9de98c9c8a281293792ae4dfc3910b6dc6c15c81/examples/DSPIRA/spectrometer_w_cal.grc"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro",
-    "new": "https://github.com/WVURAIL/gr-rail",
-    "behavior": "Copied here; the older repository stays available"
+    "new": "https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail",
+    "behavior": "Updated package, on another branch; the original files stay on the main branch"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/tree/main/examples/nsf",
-    "new": "https://github.com/WVURAIL/gr-rail/tree/main/examples/nsf",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail/examples/nsf",
     "behavior": "Updated copy; the old address still works"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/chart_recorder.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/chart_recorder.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/chart_recorder.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/chart_recorder.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/grc/radio_astro_chart_recorder.block.yml",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/grc/rail_chart_recorder.block.yml",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/grc/rail_chart_recorder.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_chart_recorder.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_chart_recorder.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/qa_chart_recorder.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/qa_chart_recorder.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_chart_recorder.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/python/radio_astro/comparator.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/comparator.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/comparator.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/comparator.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/grc/radio_astro_comparator.block.yml",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/grc/rail_comparator.block.yml",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/grc/rail_comparator.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_comparator.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/correlate.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/correlate.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/correlate.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/correlate.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/grc/radio_astro_correlate.block.yml",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/grc/rail_correlate.block.yml",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/grc/rail_correlate.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_correlate.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_correlate.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/qa_correlate.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/qa_correlate.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_correlate.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/csv_filesink.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/csv_filesink.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/csv_filesink.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/csv_filesink.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/grc/radio_astro_csv_filesink.block.yml",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/grc/rail_csv_filesink.block.yml",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/grc/rail_csv_filesink.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_csv_filesink.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_csv_filesink.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/qa_csv_filesink.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/qa_csv_filesink.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_csv_filesink.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/hdf5_sink.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/hdf5_sink.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/hdf5_sink.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/hdf5_sink.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/grc/radio_astro_hdf5_sink.block.yml",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/grc/rail_hdf5_sink.block.yml",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/grc/rail_hdf5_sink.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_hdf5_sink.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_hdf5_sink.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/qa_hdf5_sink.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/qa_hdf5_sink.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_hdf5_sink.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/integration.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/integration.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/integration.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/integration.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/grc/radio_astro_integration.block.yml",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/grc/rail_integration.block.yml",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/grc/rail_integration.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_integration.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_integration.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/qa_integration.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/qa_integration.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_integration.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/png_print_spectrum.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/png_print_spectrum.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/png_print_spectrum.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/png_print_spectrum.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/grc/radio_astro_png_print_spectrum.block.yml",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/grc/rail_png_print_spectrum.block.yml",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/grc/rail_png_print_spectrum.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_png_print_spectrum.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/powerSpectrum.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/power_spectrum.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/power_spectrum.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/powerSpectrum.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/grc/radio_astro_powerSpectrum.block.yml",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/grc/rail_power_spectrum.block.yml",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/grc/rail_power_spectrum.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_powerSpectrum.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_powerSpectrum.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/qa_power_spectrum.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/qa_power_spectrum.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_powerSpectrum.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/python/radio_astro/running_norm_std.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/running_norm_std.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/running_norm_std.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/running_norm_std.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/grc/radio_astro_running_norm_std.block.yml",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/grc/rail_running_norm_std.block.yml",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/grc/rail_running_norm_std.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_running_norm_std.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/python/radio_astro/qa_running_norm_std.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/qa_running_norm_std.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/qa_running_norm_std.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_running_norm_std.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/systemp_calibration.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/systemp_calibration.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/systemp_calibration.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/systemp_calibration.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/grc/radio_astro_systemp_calibration.block.yml",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/grc/rail_systemp_calibration.block.yml",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/grc/rail_systemp_calibration.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_systemp_calibration.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_systemp_calibration.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/qa_systemp_calibration.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/qa_systemp_calibration.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_systemp_calibration.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/python/radio_astro/triggered_save_csv.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/triggered_save_csv.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/triggered_save_csv.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/triggered_save_csv.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/lightning_dev/grc/radio_astro_triggered_save_csv.block.yml",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/grc/rail_triggered_save_csv.block.yml",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/grc/rail_triggered_save_csv.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_triggered_save_csv.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/vector_moving_average.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/vector_moving_average.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/vector_moving_average.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/vector_moving_average.py"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/grc/radio_astro_vector_moving_average.block.yml",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/grc/rail_vector_moving_average.block.yml",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/grc/rail_vector_moving_average.block.yml",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/grc/radio_astro_vector_moving_average.block.yml"
   },
   {
     "old": "https://github.com/WVURAIL/gr-radio_astro/blob/main/python/radio_astro/qa_vector_moving_average.py",
-    "new": "https://github.com/WVURAIL/gr-rail/blob/main/python/rail/qa_vector_moving_average.py",
+    "new": "https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/python/rail/qa_vector_moving_average.py",
     "behavior": "Updated copy of the block; the old address still works",
     "original": "https://github.com/WVURAIL/gr-radio_astro/blob/cdbda4f577b538c0750b882241f8a36ecc2e88f8/python/radio_astro/qa_vector_moving_average.py"
   }

@@ -102,8 +102,8 @@ Photo and diagram bytes remain unchanged when files move.
 
 ## Files maintained in other projects
 
-- [gr-rail](https://github.com/WVURAIL/gr-rail): GNU Radio blocks, flowgraphs, and telescope programs.
-- [dspira-hardware](https://github.com/WVURAIL/dspira-hardware/tree/main/assembly): amplifier parts guides and component locations.
+- [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail): GNU Radio blocks, flowgraphs, and telescope programs.
+- [dspira-hardware](https://github.com/WVURAIL/os_radio_astro_hw/tree/dspira-hardware/assembly): amplifier parts guides and component locations.
 - [LightWork](https://rail.wvu.edu/lightwork/): technical memos.
 
 Link to those resources instead of committing another copy here.

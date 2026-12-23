@@ -33,7 +33,7 @@ preparation: "Use this route when building an amplifier. Review soldering steps 
 2. Experienced builders can start with the hardest components. Try this order: transistors, ICs, inductors, resistors, capacitors, SMA connectors, and the cover.  
 3. The following is an easy-to-read diagram of the circuit board. Each type of component is color-coded and labeled. The orientation of each component is also indicated (vertical or horizontal).
 
-![Image of the Component Locations on the Circuit Board](https://raw.githubusercontent.com/WVURAIL/dspira-hardware/main/assembly/component-locations.jpg)
+![Image of the Component Locations on the Circuit Board](https://raw.githubusercontent.com/WVURAIL/os_radio_astro_hw/dspira-hardware/assembly/component-locations.jpg)
 
 ## Detailed soldering instructions for each component
 

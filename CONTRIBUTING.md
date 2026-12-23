@@ -13,13 +13,14 @@ Use the submission guide's download links to save these files. Save the Markdown
 ## Repository responsibilities
 
 - `dspira-site`: lessons, worksheets, teacher guides, lesson notebooks and examples, analysis scripts, and website templates.
-- `gr-rail`: GNU Radio blocks and telescope programs. The classroom's are in `examples/dspira`, Glen Langston's in `examples/nsf`, and the pulsar search in `examples/transient`.
-- `dspira-hardware`: board designs and fabrication files.
-- `transient-search`: notebooks, notes, and records for finding pulsars and fast radio bursts.
-- `lightwork-memos`: numbered technical memos.
+- [`gr-rail`](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail): GNU Radio blocks and telescope programs. The classroom's are in `examples/dspira`, Glen Langston's in `examples/nsf`, and the pulsar search in `examples/transient`.
+- [`dspira-hardware`](https://github.com/WVURAIL/os_radio_astro_hw/tree/dspira-hardware): board designs and fabrication files.
+- [`transient-search`](https://github.com/WVURAIL/gr-transient/tree/transient-search): notebooks, notes, and records for finding pulsars and fast radio bursts.
+- [`lightwork-memos`](https://github.com/WVURAIL/lightwork/tree/lightwork-memos): numbered technical memos.
 - `rail.wvu.github.io`: the lab website.
 
-The older repositories stay as they are for people who still use them. Send changes to the ones above.
+The middle four are branches of our older repositories. Choose that branch as the base of a pull request; GitHub suggests `main`.
+The `main` branches there stay as they are for people who still use them.
 
 Link to the authoritative application or hardware download instead of copying it here.
 Keep editable lesson originals with the lesson's other assets. Large datasets and

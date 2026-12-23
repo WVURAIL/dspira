@@ -23,7 +23,7 @@ Passing a software check does not establish receiver compatibility or scientific
 
 ## Repairs
 
-The software fixes are in [dspira-software 227b1c6](https://github.com/WVURAIL/dspira-software/commit/227b1c6d1c396dfb92fb297fed076e74cea8d4a7).
+The software fixes are in [dspira-software 227b1c6](https://github.com/WVURAIL/gr-radio_astro/commit/227b1c6d1c396dfb92fb297fed076e74cea8d4a7).
 Calibration now processes every spectrum in a scheduler batch. CSV recording no longer drops later spectra or overwrites captures sharing a timestamp.
 Teaching flowgraphs use supported window names, FFT sizes, integer decimation, current Pluto blocks, and portable recording settings.
 FM source, resampler, demodulator, and audio rates now agree.
@@ -131,7 +131,7 @@ External exceptions and checks requiring equipment are stated explicitly.
 
 ## Follow-up and limitations
 
-1. **Receiver and calibration verification:** [software issue 1](https://github.com/WVURAIL/dspira-software/issues/1). Test an actual receiver from installation through saved observations. Record OS, driver, application revision, receiver, amplifier, and calibration reference. Two-horn, lightning, audio-device, Raspberry Pi, and boot-image operation remain unverified.
+1. **Receiver and calibration verification:** software issue 1. Test an actual receiver from installation through saved observations. Record OS, driver, application revision, receiver, amplifier, and calibration reference. Two-horn, lightning, audio-device, Raspberry Pi, and boot-image operation remain unverified.
 2. **Historical observation file:** [lesson issue 37](https://github.com/WVURAIL/dspira/issues/37). The 2017 GBT notebook's 16 code cells pass syntax checks, but its observation file is missing. Its original rendered results remain readable.
 
 All four GNU Radio wiki destinations rendered in a browser after initially returning security-verification pages.
@@ -146,7 +146,7 @@ Frozen historical HTML copies are outside the current-lesson layout gate. Their 
 
 ## Publication verification
 
-The software fixes passed [GitHub CI](https://github.com/WVURAIL/dspira-software/actions/runs/36219675859).
+The software fixes passed GitHub CI.
 The lesson changes passed [the site build and browser checks](https://github.com/WVURAIL/dspira/actions/runs/36219979856) and [deployed successfully](https://github.com/WVURAIL/dspira/actions/runs/36219979878).
 After deployment, all 49 public lesson headings and main-content regions matched the tested local build.
 

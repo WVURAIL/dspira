@@ -57,4 +57,4 @@ Confirm reception and calibration with your equipment before collecting observat
 
 ## Glen Langston's PlutoSDR programs
 
-The programs in the `examples/nsf` folder for this receiver, such as `NsfIntegrate45.py`, use a [different driver](https://github.com/WVURAIL/gr-rail/blob/main/docs/receivers.md#plutosdr).
+The programs in the `examples/nsf` folder for this receiver, such as `NsfIntegrate45.py`, use a [different driver](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/docs/receivers.md#plutosdr).

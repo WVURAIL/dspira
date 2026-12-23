@@ -15,7 +15,7 @@ python3 tools/check_notebook_pages.py --site _site
 ```
 
 Teaching sources live in `lesson-examples/`. Edit their `.ipynb` files, retaining plot descriptions in output metadata under `dspira_alt`.
-Research sources stay in `transient-search`; each build reads all four from one resolved commit.
+Research sources stay on the `transient-search` branch of `WVURAIL/gr-transient`; each build reads all four from one resolved commit.
 The daily publication check detects research updates as well as hardware updates.
 Notebook publication never executes code. It shows saved outputs when available and labels examples without saved outputs.
 It extracts static plots from older Matplotlib widgets and removes executable notebook HTML.
@@ -49,7 +49,7 @@ Keep those explanations consistent when changing the guide's probe or can dimens
 ## Hardware document publication
 
 `publish_assets.py` also publishes the hardware documents listed in `_data/hardware_publication.json`.
-Each build copies their original bytes from one commit of `WVURAIL/dspira-hardware`.
+Each build copies their original bytes from one commit of the `dspira-hardware` branch of `WVURAIL/os_radio_astro_hw`.
 Files appear under `_site/assets/hardware/`; `source.json` records the source commit and each file's SHA256 checksum.
 PDF and Word links receive content versions, so revised documents get fresh browser URLs.
 Missing files or invalid document formats fail the build, leaving the last successful website online.
