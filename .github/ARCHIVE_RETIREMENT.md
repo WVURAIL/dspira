@@ -16,18 +16,15 @@ archive-dependent institute, CRA, and transient website copies.
 Original source records, author credits, and licenses stay with retained files.
 The current repository map identifies maintained projects and replacement links.
 
-## Software repository name swap
+## Software repositories
 
-On September 25, the original `gr-dspira` repository became the active
-`dspira-software` repository. Its GitHub repository ID is `139190089`.
-Its default branch includes the current software and both projects' Git histories.
-Its original star, fork, and contributor history remain attached to that repository.
+`gr-rail` holds the current software. It replaces `dspira-software`, which was
+created on October 23, 2026.
 
-The former `dspira-software` repository took the name `gr-dspira` with repository
-ID `1386771762`. Both software issues moved to the active repository and retained
-their numbers. Use repository IDs when distinguishing the historical projects.
-
-The current software is now in `gr-rail`, which replaces `dspira-software`.
+`gr-dspira`, John Makous's practice blocks from 2018, was deleted on December 22,
+2026. Its original commits are in `gr-rail` under the tag
+`archive/gr-dspira/2026-12-16`; keep that tag. Two of its blocks are the exercises
+in `lesson-examples/signal-sources`.
 
 ## Preservation record
 

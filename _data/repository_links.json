@@ -17,7 +17,7 @@
   {
     "old": "https://github.com/WVURAIL/gr-dspira",
     "new": "https://github.com/WVURAIL/gr-rail",
-    "behavior": "Newer software; the older repository stays available"
+    "behavior": "Newer software; the older repository was removed in December 2026"
   },
   {
     "old": "https://github.com/WVURAIL/cra",
