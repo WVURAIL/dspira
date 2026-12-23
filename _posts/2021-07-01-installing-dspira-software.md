@@ -58,7 +58,7 @@ The programs are in your `gr-rail` folder:
 | `examples/nsf` | [Glen Langston's programs](#nsf-programs) |
 
 Open a `.grc` file in GNU Radio Companion.
-Companion lists our blocks under **RAIL**, in the groups Averaging, Calibration, Detection, Math and Recording.
+Companion lists our blocks under **RAIL**, in the groups Averaging, Calibration, Detection, Math, Pulsars and Recording.
 The [block guide](https://github.com/WVURAIL/gr-rail/blob/main/docs/blocks.md) says what each block does.
 
 Before you observe, set up [your receiver]({{ '/Spectrometer_sourceblock_settings' | relative_url }}) and [the folder for your data]({{ '/HornOperation_runningSpectrometer' | relative_url }}).
@@ -71,8 +71,8 @@ Their [guide](https://github.com/WVURAIL/gr-rail/blob/main/examples/nsf/README.m
 
 ## Update gr-rail
 
-1. Save copies of flowgraphs you changed.
-2. In the `gr-rail` folder, run `git pull --ff-only`.
+1. Save copies of files you changed in the `gr-rail` folder. The next step undoes your changes there.
+2. In that folder, run `git restore .` and then `git pull --ff-only`.
 3. Repeat the `apt-get install` command above. A new version can need more packages.
 4. Repeat the commands above from the first `cmake` to the end.
 
@@ -80,12 +80,11 @@ If you use Glen Langston's programs, [update your copy of them](https://github.c
 
 ## Older packages
 
-- **gr-radio_astro** can stay installed. Its programs and flowgraphs keep using its own blocks.
+- **gr-radio_astro** can stay installed. Its programs keep using its own blocks, and so do its flowgraphs if both packages are in `/usr/local`, the usual place.
   You can also open those flowgraphs with gr-rail alone. Companion then adds "(old name)" to their blocks, and they work like the new ones.
-- **dspira-software** and **lightwork-software** are now part of gr-rail. To uninstall them, run `sudo cmake --build build --target uninstall` in the folder of each.
+- **dspira-software** and **lightwork-software** are now part of gr-rail. To uninstall them, run `sudo xargs rm -f < build/install_manifest.txt` in the folder of each.
 
-If Companion still shows blocks of a package you removed, close it, delete its cache and start it again.
-The cache is `~/.cache/grc_gnuradio`, or `~/.cache/gnuradio/grc` on Ubuntu 26.04.
+If Companion is open, restart it.
 
 For GNU Radio 3.8, use the [historical guide]({{ '/gr_radio_astro_Installation_Ubuntu20' | relative_url }}).
 If a step fails, email the message you see to [rail@wvu.edu](mailto:rail@wvu.edu).
