@@ -10,12 +10,12 @@
 | transient-search | `transient-search` branch of gr-transient | Pulsar and fast radio burst search, 2019: notebooks, notes and records; called radio-research-software until December 2026 |
 | lightwork-memos | `lightwork-memos` branch of lightwork | Numbered technical memos |
 | rail.wvu.github.io | its own repository | Lab website, rail.wvu.edu, which also publishes the lessons |
-| rail-preview | its own repository | Archived approval preview; the lesson build carries its own stylesheet checks |
 
 The `main` branches of the older repositories stay as they are for people who still use them, with fixes only.
 The four branches were repositories of their own until December 23, 2026. Links to those addresses no longer work.
-Keep the `archive/` and `pinned-` tags in gr-radio_astro, gr-transient and os_radio_astro_hw: the history page links to files in those commits.
-GitHub runs Dependabot, scheduled checks and manual runs only from a default branch, so update the actions and packages of the four branches by hand.
+Pages and data files here link to old commits in gr-radio_astro, gr-transient and os_radio_astro_hw. Keep all branches there and the `archive/` and `pinned-` tags, which hold most of those commits.
+Two of them in gr-radio_astro, 9de98c9 and cdbda4f, are held only by its pull requests 51 to 53.
+GitHub reads the settings for Dependabot, scheduled checks and manual runs from the default branch, `main`, which we keep as it is. Update the actions and packages of the four branches by hand.
 GNU Radio blocks and telescope programs have one maintained home in gr-rail.
 gr-rail installs `gnuradio.rail`; the older gr-radio_astro package installs `gnuradio.radio_astro`. Both can be on one computer.
 Block identifiers begin with `rail_`. gr-rail also defines the older identifiers, so saved flowgraphs open.
@@ -39,7 +39,7 @@ The public map is generated from `_data/repository_links.json` and available at
 ## Audit scope
 
 The original audit reviewed text in all 24 organization repositories, plus the DSPIRA
-and gr-radio_astro wikis. The approval preview has since been archived.
+and gr-radio_astro wikis. The approval preview, rail-preview, is no longer on GitHub.
 The lab publishes the lessons from main. The lesson build carries its own stylesheet tools in .github/site-tools.
 Binary attachments were preserved. Search counts below identify repositories that
 contained relevant names before the reorganization; they are not broken-link counts.

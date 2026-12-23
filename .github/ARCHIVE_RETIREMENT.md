@@ -26,12 +26,15 @@ created on October 23, 2026.
 `archive/gr-dspira/2026-12-16`; keep that tag. Two of its blocks are the exercises
 in `lesson-examples/signal-sources`.
 
-On December 23, 2026, four repositories became branches of the older ones, with every commit and tag:
+On December 23, 2026, four repositories became branches of the older ones:
 
 - `gr-rail` in `gr-radio_astro`
 - `dspira-hardware` in `os_radio_astro_hw`
 - `transient-search` in `gr-transient`
 - `lightwork-memos` in `lightwork`
+
+Each branch has the full history of the repository's `main`, and all tags moved too.
+Commits that were only in pull requests did not move.
 
 The four repositories were then deleted, so links to them, and to the earlier names
 `dspira-software` and `radio-research-software`, no longer work.
