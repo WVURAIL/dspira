@@ -9,6 +9,8 @@ categories: ['Astronomy']
 order: 1
 keywords: ["Doppler effect", "light", "electromagnetic spectrum", "middle school", "high school", "Stellarium", "Chromebook", "worksheet"]
 meta_description: "Build the skills needed for radio astronomy observations. Explore the electromagnetic spectrum, Doppler shifts, and celestial coordinates."
+needs: "A browser and a worksheet"
+handouts: "observation-planning"
 equipment: "Internet access, student worksheets, and Stellarium Web. These introductory activities do not require a telescope."
 no_telescope: "Use the coordinate worksheet to locate targets in Stellarium Web."
 preparation: "Read the teacher notes. Choose activities covering the electromagnetic spectrum, Doppler shifts, coordinates, and sky planning."

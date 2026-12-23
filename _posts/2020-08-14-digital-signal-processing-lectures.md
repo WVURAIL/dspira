@@ -9,6 +9,8 @@ categories: ['Digital signal processing']
 order: 1
 keywords: ["filter", "FFT", "sampling", "slides", "video"]
 meta_description: "Watch DSPIRA lectures and demonstrations on signals, sampling, Fourier analysis, and filters. Find related GNU Radio laboratory exercises."
+needs: "A browser"
+handouts: "dsp-slides"
 equipment: "A browser for the recordings and slides. Following the software demonstrations also requires GNU Radio."
 preparation: "Choose recordings relevant to your class. Prepare the corresponding slides or examples before following along."
 ---

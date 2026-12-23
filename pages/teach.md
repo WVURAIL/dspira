@@ -1,12 +1,12 @@
 ---
 layout: page
-title: Teach with DSPIRA
+title: For teachers
 permalink: /teach/
 meta_description: "Plan a radio astronomy class with DSPIRA. Choose activities for your equipment, review teacher notes, prepare downloads, and share classroom materials."
-lead: Choose an activity, review its materials, and prepare it for your class.
+lead: Find a lesson that fits your equipment, download its materials, and prepare your class.
 ---
 
-## Choose your starting point
+## Choose by equipment
 
 | Your class has | Start here | Prepare first |
 |---|---|---|
@@ -18,6 +18,31 @@ lead: Choose an activity, review its materials, and prepare it for your class.
 
 Browse [activities that need no telescope]({{ '/all/' | relative_url }}?no_telescope=1). Filter by equipment such as a browser or a worksheet.
 
+## Choose by topic
+
+Each table follows the order of the lessons. **You need** is the least you need for the main activity. The lesson page lists everything.
+
+{% assign topics = 'Astronomy,Digital signal processing,Observing' | split: ',' %}
+{% for topic in topics %}
+### {{ topic }}
+
+<table>
+<caption class="visually-hidden">{{ topic }} lessons, what they need and their handouts</caption>
+<thead><tr><th scope="col">Lesson</th><th scope="col">You need</th><th scope="col">Handouts</th></tr></thead>
+<tbody>
+{% assign lessons = site.categories[topic] | sort: 'order' %}
+{% for lesson in lessons %}
+<tr>
+<th scope="row"><a href="{{ lesson.url | relative_url }}">{{ lesson.title }}</a></th>
+<td>{{ lesson.needs | default: lesson.equipment }}</td>
+<td>{% if lesson.handouts %}<a href="{{ '/teaching-resources/' | relative_url }}#{{ lesson.handouts }}" aria-label="Handouts for {{ lesson.title | escape }}">Download</a>{% else %}<span class="visually-hidden">None</span>{% endif %}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% endfor %}
+
+The [simple spectrometer worksheets]({{ '/Simple_Spectrometer' | relative_url }}) introduce GNU Radio step by step.
 For a longer sequence, follow the [seven institute labs]({{ '/institute/' | relative_url }}).
 The [drift scan exercise]({{ '/institute/' | relative_url }}#read-the-drift-scan) uses archived Green Bank Telescope observations from 2017. Students can work from saved plots with a calculator.
 
@@ -29,6 +54,16 @@ Lesson pages link directly to the printable PDFs.
 
 Browse [notebook examples]({{ '/notebooks/' | relative_url }}) for Python code and saved plots.
 Download a notebook from its preview page to adapt it for your class.
+
+## Get the software and build the telescope
+
+| You want to | Go to |
+|---|---|
+| Run the GNU Radio labs or the telescope | [Install gr-rail]({{ '/install-software/' | relative_url }}), our package for GNU Radio. The classroom flowgraphs are in [examples/dspira](https://github.com/WVURAIL/gr-rail/tree/main/examples/dspira). |
+| Build the horn and the stand | [Horn construction]({{ '/categories/horn-construction/' | relative_url }}) |
+| Build or buy the amplifier | [Amplifier options]({{ '/LNA' | relative_url }}). The design files are in [dspira-hardware](https://github.com/WVURAIL/dspira-hardware). |
+| Ask for a receiver and an amplifier | [Telescope kits]({{ '/kits/' | relative_url }}) |
+| See what others built and measured | [LightWork memos]({{ site.lab_url }}/lightwork/) by Glen Langston and others |
 
 ## Prepare for class
 

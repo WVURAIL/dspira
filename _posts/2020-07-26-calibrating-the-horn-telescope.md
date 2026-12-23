@@ -10,6 +10,7 @@ order: 6
 meta_description: "Calibrate a horn radio telescope with the DSPIRA spectrometer. Follow the setup steps to prepare the system for measuring hydrogen signals."
 timing: "Allow about 20 minutes for warm-up before calibrating. Wait for the display to settle during each measurement."
 keywords: ["calibration", "calibrate", "hot cold"]
+needs: "A horn telescope"
 equipment: "A working horn telescope and running spectrometer. The horn must be movable between ground and open sky."
 preparation: "Complete telescope setup and read the spectrometer controls. Warm up the system before collecting hot and cold references."
 ---

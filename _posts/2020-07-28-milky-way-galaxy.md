@@ -9,6 +9,8 @@ categories: ['Astronomy']
 order: 5
 keywords: ["high school", "galaxy rotation", "Stellarium", "spreadsheet", "Doppler effect"]
 meta_description: "Explore the Milky Way with classroom models and student activities. Learn how a horn radio telescope detects hydrogen in our galaxy."
+needs: "Worksheets, a browser and a spreadsheet"
+handouts: "milky-way"
 equipment: "Student worksheets, model diagrams, a spreadsheet, and Stellarium. A telescope is needed only for the final observing activity."
 no_telescope: "Use Stellarium to find the galactic center. Save the final observing activity for a telescope session."
 preparation: "Choose activities from the sequence. Review celestial coordinates before observation planning, and prepare the model worksheets in advance."
