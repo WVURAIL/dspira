@@ -1,7 +1,8 @@
 # Content consolidation
 
 This record uses the repository names of September 2026. `radio-research-software` is now `transient-search`.
-Glen Langston's programs, which it also held, are in `gr-rail`, with everything from `dspira-software` that uses GNU Radio.
+Glen Langston's programs, which it also held, are in `gr-rail`.
+The `dspira-software` files are in `gr-rail` too, except the analysis scripts and the signal source exercises, which are in `lesson-examples` here.
 
 Useful materials now live as ordinary files in their active projects and have links from the DSPIRA website.
 The retained resources are stored in active repositories and do not depend on the deleted recovery releases.

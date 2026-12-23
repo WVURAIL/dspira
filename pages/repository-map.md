@@ -28,7 +28,7 @@ gr-rail has two groups of telescope programs. Both use the same blocks, so you [
 ## Older names and links
 
 gr-rail is the successor to `gr-radio_astro`. It also replaces `dspira-software` and `lightwork-software`.
-The older repositories stay as they are, so existing lesson plans and links keep working. They receive fixes only.
+The original repositories, such as `gr-radio_astro`, stay as they are, so existing lesson plans and links keep working. They receive fixes only.
 The list below shows where the updated copy of each file is.
 
 Retained experiments and lab images are available as [historical material]({{ '/history/' | relative_url }}).
