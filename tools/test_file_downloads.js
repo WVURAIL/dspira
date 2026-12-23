@@ -5,7 +5,7 @@ const test = require('node:test');
 const vm = require('node:vm');
 
 const code = fs.readFileSync(path.join(__dirname, '../assets/js/file-downloads.js'), 'utf8');
-const source = 'https://raw.githubusercontent.com/WVURAIL/gr-rail/main/examples/dspira/filters/fundamental-frequency-fir.grc';
+const source = 'https://raw.githubusercontent.com/WVURAIL/gr-radio_astro/gr-rail/examples/dspira/filters/fundamental-frequency-fir.grc';
 
 function setup(fetch, href = source) {
    const downloads = [], blobs = [], statuses = [], timers = [];

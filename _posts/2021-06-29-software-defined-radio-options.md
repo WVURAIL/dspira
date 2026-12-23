@@ -31,8 +31,8 @@ Options:
 
 Our software, [gr-rail]({{ '/install-software/' | relative_url }}), has programs that are set up for these receivers:
 
-+ [DSPIRA's spectrometers](https://github.com/WVURAIL/gr-rail/blob/main/examples/dspira/README.md#telescope) for the Airspy R2, RTL-SDR, PlutoSDR and LimeSDR
-+ [Glen Langston's programs](https://github.com/WVURAIL/gr-rail/blob/main/examples/nsf/README.md#choose-a-program) for the RTL-SDR, Airspy, Airspy Mini, PlutoSDR and SDRplay RSP1A
++ [DSPIRA's spectrometers](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/dspira/README.md#telescope) for the Airspy R2, RTL-SDR, PlutoSDR and LimeSDR
++ [Glen Langston's programs](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/nsf/README.md#choose-a-program) for the RTL-SDR, Airspy, Airspy Mini, PlutoSDR and SDRplay RSP1A
 
 For source block changes, see the [spectrometer source block settings page]({{ site.baseurl }}/Spectrometer_sourceblock_settings).
 

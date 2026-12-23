@@ -8,7 +8,7 @@ lead: Check your computer and receiver before choosing an installation route or 
 
 ## Before you install
 
-The telescope programs are part of [gr-rail](https://github.com/WVURAIL/gr-rail), our package for GNU Radio. It also has the blocks they use.
+The telescope programs are part of [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail), our package for GNU Radio. It also has the blocks they use.
 You need GNU Radio 3.10 on Ubuntu 22.04, 24.04 or 26.04, and a compatible SDR receiver.
 
 Check your computer, receiver model, and GNU Radio version together.
@@ -30,10 +30,10 @@ Older instructions may target GNU Radio 3.8. Do not assume they apply unchanged 
 
 ### Software download
 
-[Download gr-rail (ZIP)](https://github.com/WVURAIL/gr-rail/archive/refs/heads/main.zip){: .btn .btn-wvu-blue}
+[Download gr-rail (ZIP)](https://github.com/WVURAIL/gr-radio_astro/archive/refs/heads/gr-rail.zip){: .btn .btn-wvu-blue}
 
 The [installation steps]({{ '/install-software/' | relative_url }}) download gr-rail with Git, so they do not need this file.
-To install from the ZIP instead, extract it and open a terminal in its folder. Then start at the first `cmake` command.
+To install from the ZIP instead, extract it and open a terminal in its folder, `gr-radio_astro-gr-rail`. Then start at the first `cmake` command.
 
 Install the receiver's GNU Radio plugin too. Osmocom and LimeSDR source blocks come from `gr-osmosdr` and `gr-limesdr`, respectively.
 A PlutoSDR has [its own setup page]({{ '/PlutoSDR_installation' | relative_url }}).
@@ -65,7 +65,7 @@ A first single-horn observation needs only the calibrated spectrometer. gr-rail 
 | Folder | What it holds |
 | --- | --- |
 | `examples/dspira` | Spectrometers for other receivers, two [interferometers]({{ '/SettingUp2HornInterferometer' | relative_url }}), and [signal-processing exercises]({{ '/dsp-examples/' | relative_url }}) |
-| `examples/nsf` | Glen Langston's programs, such as `NsfIntegrate24.py`. They record hydrogen spectra and detect events. Their [guide](https://github.com/WVURAIL/gr-rail/blob/main/examples/nsf/README.md) shows which one fits your receiver |
+| `examples/nsf` | Glen Langston's programs, such as `NsfIntegrate24.py`. They record hydrogen spectra and detect events. Their [guide](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/nsf/README.md) shows which one fits your receiver |
 | `examples/lightning` | Four experimental lightning detectors by Kevin Bandura |
 | `examples/transient` | A search for pulsars by Andrew Dyck, with simulated data. It needs no receiver |
 
@@ -73,7 +73,7 @@ For more on pulsars and fast radio bursts, see the [research notebooks and data]
 
 ## Contribute or find older files
 
-Changes to programs and blocks belong in [gr-rail](https://github.com/WVURAIL/gr-rail).
+Changes to programs and blocks belong in [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail).
 Include software versions, receiver details, and test results.
 
 The [repository map]({{ '/repository-map/' | relative_url }}) explains older addresses and releases.

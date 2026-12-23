@@ -22,9 +22,19 @@ The current repository map identifies maintained projects and replacement links.
 created on October 23, 2026.
 
 `gr-dspira`, John Makous's practice blocks from 2018, was deleted on December 22,
-2026. Its original commits are in `gr-rail` under the tag
+2026. Its original commits are in `gr-radio_astro` under the tag
 `archive/gr-dspira/2026-12-16`; keep that tag. Two of its blocks are the exercises
 in `lesson-examples/signal-sources`.
+
+On December 23, 2026, four repositories became branches of the older ones, with every commit and tag:
+
+- `gr-rail` in `gr-radio_astro`
+- `dspira-hardware` in `os_radio_astro_hw`
+- `transient-search` in `gr-transient`
+- `lightwork-memos` in `lightwork`
+
+The four repositories were then deleted, so links to them, and to the earlier names
+`dspira-software` and `radio-research-software`, no longer work.
 
 ## Preservation record
 

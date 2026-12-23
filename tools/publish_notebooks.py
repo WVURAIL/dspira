@@ -17,7 +17,8 @@ from version_downloads import CanonicalURL
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / '_data/notebooks.json'
-REPOSITORY = 'WVURAIL/transient-search'
+REPOSITORY = 'WVURAIL/gr-transient'
+BRANCH = 'transient-search'
 
 
 def revision_value(value):
@@ -27,7 +28,7 @@ def revision_value(value):
 
 
 def current_revision(fetch=download):
-    return revision_value(json.loads(fetch(f'https://api.github.com/repos/{REPOSITORY}/commits/main'))['sha'])
+    return revision_value(json.loads(fetch(f'https://api.github.com/repos/{REPOSITORY}/commits/{BRANCH}'))['sha'])
 
 
 def inside(root, name):
@@ -48,7 +49,7 @@ def validate_manifest(entries):
             raise ValueError('Notebook IDs must be unique slugs')
         if not re.fullmatch(r'/[a-z0-9/-]+/', entry['url']) or entry['url'] in urls:
             raise ValueError('Notebook page addresses must be unique local paths')
-        if entry.get('repository') not in (None, REPOSITORY):
+        if (entry.get('repository'), entry.get('branch')) not in ((None, None), (REPOSITORY, BRANCH)):
             raise ValueError('Unrecognized notebook source repository')
         inside(ROOT, entry['source'])
         if not entry['source'].endswith('.ipynb'):

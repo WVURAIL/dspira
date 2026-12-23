@@ -10,7 +10,7 @@ from urllib.error import HTTPError
 
 import nbformat
 from bs4 import BeautifulSoup
-from publish_notebooks import REPOSITORY, needs_update, publish_notebooks, render_notebook
+from publish_notebooks import BRANCH, REPOSITORY, needs_update, publish_notebooks, render_notebook
 
 REVISION = 'a' * 40
 PNG = base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=')
@@ -33,7 +33,7 @@ class NotebookPublication(unittest.TestCase):
         self.site = self.root / 'site'
         self.site.mkdir()
         (self.site / 'index.html').write_text('<link rel="canonical" href="https://example.edu/preview/dspira/">')
-        self.entries = [{'id': 'example', 'url': '/notebooks/example/', 'source': 'examples/example.ipynb', 'repository': REPOSITORY}]
+        self.entries = [{'id': 'example', 'url': '/notebooks/example/', 'source': 'examples/example.ipynb', 'repository': REPOSITORY, 'branch': BRANCH}]
         self.page = self.site / 'notebooks/example/index.html'
         self.page.parent.mkdir(parents=True)
         self.page.write_text('<h1>Example</h1><!-- notebook:example:start -->pending<!-- notebook:example:end -->')
@@ -45,7 +45,7 @@ class NotebookPublication(unittest.TestCase):
 
     def fetch(self, url):
         self.calls.append(url)
-        if url.endswith('/commits/main'):
+        if url.endswith('/commits/transient-search'):
             return json.dumps({'sha': REVISION}).encode()
         self.assertIn('/' + REVISION + '/', url)
         return self.data
@@ -69,7 +69,7 @@ class NotebookPublication(unittest.TestCase):
         original = self.page.read_bytes()
         publish_notebooks(self.site, self.entries, REVISION, fetch=self.fetch)
         self.assertEqual(self.page.read_bytes(), original)
-        self.assertEqual(sum(url.endswith('/commits/main') for url in self.calls), 1)
+        self.assertEqual(sum(url.endswith('/commits/transient-search') for url in self.calls), 1)
 
     def test_missing_outputs_are_labeled_and_active_content_is_removed(self):
         notebook = nbformat.v4.new_notebook(cells=[nbformat.v4.new_markdown_cell(
@@ -118,6 +118,7 @@ class NotebookPublication(unittest.TestCase):
         path.write_bytes(self.data)
         entries = deepcopy(self.entries)
         entries[0].pop('repository')
+        entries[0].pop('branch')
         record = publish_notebooks(self.site, entries, REVISION, fetch=self.fetch, source_root=self.root)
         self.assertFalse(self.calls)
         fetch = lambda url: json.dumps(record).encode()

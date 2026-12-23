@@ -33,16 +33,16 @@ The [asset directory guide](assets/README.md) lists the attachment folders and e
 ## Keep each resource in one project
 
 - Lesson pages, worksheets, teacher materials, and analysis scripts belong here.
-- GNU Radio blocks, flowgraphs, and telescope programs belong in [gr-rail](https://github.com/WVURAIL/gr-rail).
-- Board designs and amplifier assembly references belong in [dspira-hardware](https://github.com/WVURAIL/dspira-hardware).
-- Technical memos belong in [lightwork-memos](https://github.com/WVURAIL/lightwork-memos).
+- GNU Radio blocks, flowgraphs, and telescope programs belong in [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail).
+- Board designs and amplifier assembly references belong in [dspira-hardware](https://github.com/WVURAIL/os_radio_astro_hw/tree/dspira-hardware).
+- Technical memos belong in [lightwork-memos](https://github.com/WVURAIL/lightwork/tree/lightwork-memos).
 
 Link to the maintained resource instead of uploading another copy.
 Keep original author credits, licenses, and editable files with the material.
 
 Amplifier PDFs and Word files are published automatically from `dspira-hardware` during the site build.
 Edit the originals there; the website copies are generated files.
-A daily check republishes DSPIRA when the hardware repository changes.
+A daily check republishes DSPIRA when the hardware files change.
 See the [hardware publication instructions](tools/README.md#hardware-document-publication) for adding a document or rebuilding immediately.
 
 ## Add or update a lesson

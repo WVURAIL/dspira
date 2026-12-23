@@ -42,7 +42,7 @@ What you do next depends on which sink you used.
 The current calibrated spectrometer saves two-column CSV files by default.
 Open those directly in a spreadsheet, or load them with `np.loadtxt(filename, delimiter=",")`.
 The HDF5 mapping commands below require raw, uncalibrated HDF5 spectra with frequency metadata and recorded pointing.
-The [polyphase spectrometers](https://github.com/WVURAIL/gr-rail/tree/main/examples/dspira/spectrometry) in [gr-rail]({{ '/install-software/' | relative_url }}) record HDF5 files.
+The [polyphase spectrometers](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail/examples/dspira/spectrometry) in [gr-rail]({{ '/install-software/' | relative_url }}) record HDF5 files.
 Set their output folder, receiver settings, pointing, and notes before collecting data.
 Do not feed already calibrated CSV spectra into the HDF5 calibration procedure.
 

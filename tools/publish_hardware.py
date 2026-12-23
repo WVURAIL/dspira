@@ -12,7 +12,8 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from zipfile import BadZipFile, ZipFile
 
-REPOSITORY = 'WVURAIL/dspira-hardware'
+REPOSITORY = 'WVURAIL/os_radio_astro_hw'
+BRANCH = 'dspira-hardware'
 MANIFEST = Path(__file__).resolve().parents[1] / '_data/hardware_publication.json'
 
 
@@ -34,7 +35,7 @@ def validate_revision(revision):
 
 
 def current_revision(fetch=download):
-    record = json.loads(fetch(f'https://api.github.com/repos/{REPOSITORY}/commits/main'))
+    record = json.loads(fetch(f'https://api.github.com/repos/{REPOSITORY}/commits/{BRANCH}'))
     return validate_revision(record.get('sha'))
 
 
