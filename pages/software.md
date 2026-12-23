@@ -67,8 +67,9 @@ A first single-horn observation needs only the calibrated spectrometer. gr-rail 
 | `examples/dspira` | Spectrometers for other receivers, two [interferometers]({{ '/SettingUp2HornInterferometer' | relative_url }}), and [signal-processing exercises]({{ '/dsp-examples/' | relative_url }}) |
 | `examples/nsf` | Glen Langston's programs, such as `NsfIntegrate24.py`. They record hydrogen spectra and detect events. Their [guide](https://github.com/WVURAIL/gr-rail/blob/main/examples/nsf/README.md) shows which one fits your receiver |
 | `examples/lightning` | Four experimental lightning detectors by Kevin Bandura |
+| `examples/transient` | A search for pulsars by Andrew Dyck, with simulated data. It needs no receiver |
 
-For pulsars and fast radio bursts, see the [transient notebooks and data]({{ '/research-examples/' | relative_url }}).
+For more on pulsars and fast radio bursts, see the [research notebooks and data]({{ '/research-examples/' | relative_url }}).
 
 ## Contribute or find older files
 

@@ -6,7 +6,7 @@
    document.querySelectorAll("a[data-download]").forEach(function (link) {
       var source = new URL(link.href);
       if (source.origin !== "https://raw.githubusercontent.com" ||
-          !/^\/WVURAIL\/(gr-rail|transient-search)\/main\/.+\.grc$/.test(source.pathname)) return;
+          !/^\/WVURAIL\/gr-rail\/main\/.+\.grc$/.test(source.pathname)) return;
       var filename = decodeURIComponent(source.pathname.split("/").pop());
       var pending = false;
       var status;

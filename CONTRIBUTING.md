@@ -13,9 +13,9 @@ Use the submission guide's download links to save these files. Save the Markdown
 ## Repository responsibilities
 
 - `dspira-site`: lessons, worksheets, teacher guides, lesson notebooks and examples, analysis scripts, and website templates.
-- `gr-rail`: GNU Radio blocks and telescope programs. The classroom's are in `examples/dspira`, and Glen Langston's in `examples/nsf`.
+- `gr-rail`: GNU Radio blocks and telescope programs. The classroom's are in `examples/dspira`, Glen Langston's in `examples/nsf`, and the pulsar search in `examples/transient`.
 - `dspira-hardware`: board designs and fabrication files.
-- `transient-search`: notebooks, GNU Radio graphs, and recordings for finding pulsars and fast radio bursts.
+- `transient-search`: notebooks, notes, and records for finding pulsars and fast radio bursts.
 - `lightwork-memos`: numbered technical memos.
 - `rail.wvu.github.io`: the lab website.
 

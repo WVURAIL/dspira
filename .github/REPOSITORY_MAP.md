@@ -5,9 +5,9 @@
 | Repository | Responsibility |
 | --- | --- |
 | dspira-site | Educational site, lessons, worksheets, teacher guides, small lesson-specific code, observation-processing scripts |
-| gr-rail | GNU Radio blocks and telescope programs: the classroom's in examples/dspira, Glen Langston's in examples/nsf. The successor to gr-radio_astro; it replaces dspira-software and lightwork-software |
+| gr-rail | GNU Radio blocks and telescope programs: the classroom's in examples/dspira, Glen Langston's in examples/nsf, the 2019 pulsar search in examples/transient. The successor to gr-radio_astro; it replaces dspira-software and lightwork-software |
 | dspira-hardware | Physical designs and fabrication files; copied from os_radio_astro_hw |
-| transient-search | Pulsar and fast radio burst search, 2019: notebooks, graphs and recordings; called radio-research-software until December 2026; copied from gr-transient and gr-radio_astro |
+| transient-search | Pulsar and fast radio burst search, 2019: notebooks, notes and records; called radio-research-software until December 2026; copied from gr-transient and gr-radio_astro |
 | lightwork-memos | Numbered technical memos; copied from lightwork |
 | rail.wvu.github.io | Lab website, rail.wvu.edu, which also publishes the lessons |
 | rail-preview | Archived approval preview; the lesson build carries its own stylesheet checks |
