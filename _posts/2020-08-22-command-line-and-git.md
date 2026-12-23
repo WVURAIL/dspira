@@ -134,7 +134,9 @@ Do exactly that, with your own name and email, then run `git stash` and
 
 ## Updating the GNU Radio blocks
 
-The full sequence for picking up new versions of `dspira-software`:
+A new version can need more packages, so first run the `apt-get install` command
+from the [installation lesson]({{ site.baseurl }}/install-software/) again.
+The full sequence for picking up new versions of `dspira-software` is then:
 
 ```bash
 cd dspira-software
@@ -143,6 +145,7 @@ cmake -S . -B build -DPYTHON_EXECUTABLE=/usr/bin/python3
 cmake --build build
 ctest --test-dir build --output-on-failure
 sudo cmake --install build
+sudo ldconfig
 ```
 
 The [installation lesson]({{ site.baseurl }}/install-software/) covers
