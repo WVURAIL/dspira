@@ -2,7 +2,7 @@
 
 These six scripts turn recorded spectra into calibration files, sky maps, spreadsheets and power plots.
 The [observing lesson](https://rail.wvu.edu/dspira/Observations/) explains the method.
-They read the HDF5 files of the `hdf5_sink` block in [gr-rail](https://github.com/WVURAIL/gr-rail). They do not need GNU Radio.
+They read the HDF5 files of the `hdf5_sink` block in [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail). They do not need GNU Radio.
 
 ## Get the scripts
 

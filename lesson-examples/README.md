@@ -16,5 +16,5 @@ Choose an example, then follow its README for dependencies and instructions.
 | [Signal sources](signal-sources/) | Two exercises on sample timing in GNU Radio blocks |
 
 Keep lesson examples, analysis scripts and small datasets here.
-GNU Radio blocks, flowgraphs and programs belong in [gr-rail](https://github.com/WVURAIL/gr-rail).
+GNU Radio blocks, flowgraphs and programs belong in [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail).
 Website publishing and checks remain in [tools](https://github.com/WVURAIL/dspira-site/tree/main/tools).
