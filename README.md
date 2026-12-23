@@ -16,7 +16,7 @@ The lab website build publishes the main branch at https://rail.wvu.edu/dspira/.
 | [assets/worksheets](assets/worksheets/) | Student exercises, answer keys, and editable originals |
 | [assets/templates](assets/templates/) | Lesson contribution templates |
 | [images](images/) | Figures, screenshots, photographs, and branding, grouped by topic |
-| [lesson-examples](lesson-examples/) | Lesson notebooks, sample data, and figure generators |
+| [lesson-examples](lesson-examples/) | Lesson notebooks, analysis scripts, sample data, and figure generators |
 | [pages](pages/) | Teaching, installation, hardware, history, and contribution guides |
 | [categories](categories/) | Module introduction pages |
 | [_data](_data/) | Navigation, module definitions, resource catalogs, and compatibility maps |
@@ -32,8 +32,8 @@ The [asset directory guide](assets/README.md) lists the attachment folders and e
 
 ## Keep each resource in one project
 
-- Lesson pages, worksheets, and teacher materials belong here.
-- Telescope applications, GNU Radio flowgraphs, and reusable observation-processing scripts belong in [dspira-software](https://github.com/WVURAIL/dspira-software).
+- Lesson pages, worksheets, teacher materials, and analysis scripts belong here.
+- GNU Radio blocks, flowgraphs, and telescope programs belong in [gr-rail](https://github.com/WVURAIL/gr-rail).
 - Board designs and amplifier assembly references belong in [dspira-hardware](https://github.com/WVURAIL/dspira-hardware).
 - Technical memos belong in [lightwork-memos](https://github.com/WVURAIL/lightwork-memos).
 

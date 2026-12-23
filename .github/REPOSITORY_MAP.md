@@ -4,20 +4,19 @@
 
 | Repository | Responsibility |
 | --- | --- |
-| dspira-site | Educational site, lessons, worksheets, teacher guides, small lesson-specific code |
-| dspira-software | Seven classroom telescope applications and twelve processing blocks; copied from gr-radio_astro |
+| dspira-site | Educational site, lessons, worksheets, teacher guides, small lesson-specific code, observation-processing scripts |
+| gr-rail | GNU Radio blocks and telescope programs: the classroom's in examples/dspira, Glen Langston's in examples/nsf. The successor to gr-radio_astro; it replaces dspira-software and lightwork-software |
 | dspira-hardware | Physical designs and fabrication files; copied from os_radio_astro_hw |
-| transient-search | Pulsar and fast radio burst search, 2019; called radio-research-software until December 2026; copied from gr-transient and gr-radio_astro |
+| transient-search | Pulsar and fast radio burst search, 2019: notebooks, graphs and recordings; called radio-research-software until December 2026; copied from gr-transient and gr-radio_astro |
 | lightwork-memos | Numbered technical memos; copied from lightwork |
-| lightwork-software | Glen Langston's programs and their eight blocks, which the memos describe; copied from gr-radio_astro |
-| rail.wvu.edu | Lab website published separately from the lessons |
+| rail.wvu.github.io | Lab website, rail.wvu.edu, which also publishes the lessons |
 | rail-preview | Archived approval preview; the lesson build carries its own stylesheet checks |
 
 The older repositories stay as they are for people who still use them, with fixes only.
-DSPIRA applications and blocks have one maintained home in dspira-software.
-DSPIRA installs `gnuradio.dspira`; the older gr-radio_astro package installs `gnuradio.radio_astro`. Both can be on one computer.
-Existing GRC identifiers are preserved so saved flowgraphs can be reopened.
-Regenerate saved flowgraphs after installing the new DSPIRA package.
+GNU Radio blocks and telescope programs have one maintained home in gr-rail.
+gr-rail installs `gnuradio.rail`; the older gr-radio_astro package installs `gnuradio.radio_astro`. Both can be on one computer.
+Block identifiers begin with `rail_`. gr-rail also defines the older identifiers, so saved flowgraphs open.
+Its docs/blocks.md lists the names that changed.
 
 ## Compatibility policy
 
@@ -78,7 +77,6 @@ The first teacher trial is prepared but has not been conducted.
 
 ## Software validation boundary
 
-DSPIRA's copied implementations keep their file notices. Later corrections are in the Git history.
-All seven applications generate and pass syntax checks using the DSPIRA package alone.
-Block checks cover exports, averaging, and single-vector calibration and CSV capture.
-See dspira-software/docs/compatibility.md for compatibility results and remaining hardware checks.
+The copied blocks keep their file notices. Later corrections are in the Git history.
+The checks in gr-rail install the package, test its blocks, and generate its flowgraphs. They do not use a receiver.
+See the docs folder in gr-rail for the installation, block, and receiver guides.

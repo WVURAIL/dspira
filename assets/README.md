@@ -98,11 +98,11 @@ Photo and diagram bytes remain unchanged when files move.
 - [js](js/): website behavior.
 - [wvu-design-system](wvu-design-system/): the vendored stylesheet, navigation script, and notices.
 - [../css](../css/): lesson and notebook styles.
-- [../lesson-examples](../lesson-examples/): lesson notebooks, figure generators, and sample data, using lowercase Python filenames.
+- [../lesson-examples](../lesson-examples/): lesson notebooks, analysis scripts, figure generators, and sample data, using lowercase Python filenames.
 
 ## Files maintained in other projects
 
-- [dspira-software](https://github.com/WVURAIL/dspira-software): telescope applications, GNU Radio flowgraphs, and reusable observation-processing scripts.
+- [gr-rail](https://github.com/WVURAIL/gr-rail): GNU Radio blocks, flowgraphs, and telescope programs.
 - [dspira-hardware](https://github.com/WVURAIL/dspira-hardware/tree/main/assembly): amplifier parts guides and component locations.
 - [LightWork](https://rail.wvu.edu/lightwork/): technical memos.
 

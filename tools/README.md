@@ -74,6 +74,11 @@ Add `--hardware-revision <full-commit-sha>` to reproduce a particular hardware r
 Serve the completed `_site` directory under `/dspira/` to preview its generated downloads.
 Rerun the publication step after rebuilding Jekyll.
 
+## Example scripts
+
+CI runs the tests of [sky-mapping](../lesson-examples/sky-mapping/README.md#tests) and [signal-sources](../lesson-examples/signal-sources/README.md#trace-the-sample-numbers) on Ubuntu 24.04.
+Their guides list the commands.
+
 ## check_links.py
 
 Finds broken links in the lessons.

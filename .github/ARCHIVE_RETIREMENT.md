@@ -27,6 +27,8 @@ The former `dspira-software` repository took the name `gr-dspira` with repositor
 ID `1386771762`. Both software issues moved to the active repository and retained
 their numbers. Use repository IDs when distinguishing the historical projects.
 
+The current software is now in `gr-rail`, which replaces `dspira-software`.
+
 ## Preservation record
 
 Before retirement, five recovery packages captured 573 default-branch files,

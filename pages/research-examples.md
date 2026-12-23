@@ -9,7 +9,7 @@ meta_description: "Download radio transient research notebooks, binary reference
 
 These exploratory examples support advanced work on pulsars and radio transients.
 Andrew Dyck developed them in 2019, with project setup and documentation by Pranav Sanghavi.
-They live in the `transient-search` repository.
+They live in the [transient-search](https://github.com/WVURAIL/transient-search) repository, with the project's other notebooks, GNU Radio graphs, and recordings.
 
 [Original notebooks, pulse-detection code and observing records](https://github.com/WVURAIL/transient-search/tree/main/reference/experiments) include a guide to the source revisions. Start with the classroom examples below for current instructions.
 

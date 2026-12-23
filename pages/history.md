@@ -37,5 +37,5 @@ These photographs, diagrams, and project graphics appeared on earlier versions o
 ## Finding current resources
 
 Use the [repository map]({{ '/repository-map/' | relative_url }}) to find maintained projects.
-The [software guide]({{ '/software/' | relative_url }}) covers classroom applications and DSPIRA processing blocks.
+The [software guide]({{ '/software/' | relative_url }}) covers gr-rail, with the telescope programs and their GNU Radio blocks.
 The [hardware guide]({{ '/hardware/' | relative_url }}) covers telescope construction and circuit designs.

@@ -12,12 +12,11 @@ Use the submission guide's download links to save these files. Save the Markdown
 
 ## Repository responsibilities
 
-- `dspira-site`: lessons, worksheets, teacher guides, lesson notebooks and examples, and website templates.
-- `dspira-software`: classroom telescope programs, their processing blocks, and reusable observation-processing scripts.
+- `dspira-site`: lessons, worksheets, teacher guides, lesson notebooks and examples, analysis scripts, and website templates.
+- `gr-rail`: GNU Radio blocks and telescope programs. The classroom's are in `examples/dspira`, and Glen Langston's in `examples/nsf`.
 - `dspira-hardware`: board designs and fabrication files.
-- `transient-search`: notebooks and GNU Radio graphs for finding pulsars and fast radio bursts.
+- `transient-search`: notebooks, GNU Radio graphs, and recordings for finding pulsars and fast radio bursts.
 - `lightwork-memos`: numbered technical memos.
-- `lightwork-software`: Glen Langston's programs, which the memos describe.
 - `rail.wvu.github.io`: the lab website.
 
 The older repositories stay as they are for people who still use them. Send changes to the ones above.
@@ -110,7 +109,7 @@ Record presenters, authors, and source details in the lecture README. Do not cre
 Worksheets belong in `assets/worksheets/<lesson-slug>/`, including complete worksheets saved as images.
 Figures, screenshots, and photographs belong in `images/<topic>/`.
 Guides and background handouts belong in `assets/lessons/<lesson-slug>/`.
-GNU Radio applications, flowgraphs, and reusable observation-processing scripts belong in `dspira-software`.
+GNU Radio blocks, flowgraphs, and telescope programs belong in `gr-rail`. Analysis scripts belong in `lesson-examples/`.
 Board designs and amplifier assembly references belong in `dspira-hardware`.
 Technical memos belong in `lightwork-memos`. Link to their maintained files instead of uploading another copy.
 
