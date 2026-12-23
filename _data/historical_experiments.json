@@ -1330,7 +1330,7 @@
     },
     {
       "path": "notices/dspira-software/NOTICE",
-      "sha256": "cacb120667cf89079a446b94b331b9e2961919f2c59a53085bc24b4f1fb5c930"
+      "sha256": "c023fbb2842a56e49d2b18445164d9ee8141036c30480dc7eb6e2ad5a326d908"
     },
     {
       "path": "notices/radio-research-software/LICENSE",
@@ -1355,7 +1355,7 @@
   ],
   "package": {
     "path": "/assets/history/radio-experiments-2026-10-01.zip",
-    "bytes": 18143465,
-    "sha256": "42d687aff05f0437a6bcd2529d7eec20b74e079dabe29bd8ef5e58d2e854e1d4"
+    "bytes": 18151599,
+    "sha256": "209e95b0a7408ff7a31c1e006c2515f2b60c016306fda5a4d1d93f5c0a3d621b"
   }
 }
