@@ -15,6 +15,7 @@ lead: Find a lesson that fits your equipment, download its materials, and prepar
 | Computers with GNU Radio | [Signals and sound lab]({{ '/dsplab-intro/' | relative_url }}) | Follow the [current software guide]({{ '/software/' | relative_url }}) and test the first flowgraph. |
 | Time and workspace for construction | [Build a telescope]({{ '/start/#build' | relative_url }}) | Review parts, costs, tools, and software compatibility. |
 | A working horn telescope | [Observe the radio sky]({{ '/categories/observing/' | relative_url }}) | Check setup, calibration, and data storage. |
+{: .whole-words}
 
 Browse [activities that need no telescope]({{ '/all/' | relative_url }}?no_telescope=1). Filter by equipment such as a browser or a worksheet.
 

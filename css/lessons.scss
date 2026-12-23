@@ -59,6 +59,8 @@ h1, h2, h3, h4, h5, h6 { overflow-wrap: break-word; }
 
 .prose { overflow-wrap: break-word; }
 .prose a { overflow-wrap: anywhere; }
+/* For a table of short links: keep its words whole on a phone. */
+.whole-words a { overflow-wrap: break-word; }
 .teaching-downloads td { white-space: nowrap; }
 .prose :not(pre) > code { color: inherit; }
 .prose .reversefootnote {
