@@ -9,6 +9,7 @@ categories: ['Observing']
 order: 8
 keywords: ["interferometer", "GNU Radio"]
 meta_description: "Set up two horn telescopes with a LimeSDR. Follow the equipment checklist, cable connections, alignment steps, and data recording procedure."
+needs: "Two horn telescopes"
 equipment: "Two horn telescopes, amplifiers, stands, cables, a two-channel LimeSDR, and a computer with the interferometer software."
 preparation: "Use this as an optional extension after single-horn setup. Review the wiring, alignment, and software compatibility before connecting both horns."
 optional: true

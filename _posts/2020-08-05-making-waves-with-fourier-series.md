@@ -9,6 +9,8 @@ categories: ['Digital signal processing']
 order: 2
 keywords: ["Fourier transform", "sound", "harmonics", "high school", "Chromebook", "worksheet"]
 meta_description: "Build complex waves by adding sine and cosine signals. Use this classroom activity to explore Fourier series and how waveforms are formed."
+needs: "A browser or a worksheet"
+handouts: "fourier-series"
 equipment: "Use a browser for the interactive exercise, GNU Radio for the flowgraph or the worksheet for the paper exercise. No receiver is needed."
 no_telescope: "Open the Fourier explorer in a browser and remove the third harmonic. Which peak disappears?"
 preparation: "Choose a browser, software or paper activity. Review sine waves before combining harmonics."

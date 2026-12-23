@@ -10,7 +10,7 @@ meta_description: "Find DSPIRA classroom materials in one teacher download catal
 Choose a topic below to view or download materials for your class.
 Each resource includes a printable PDF and an editable Word or PowerPoint file.
 View PDFs in your browser. Download editable files to adapt them for your class.
-For lesson planning, visit [Teach with DSPIRA]({{ '/teach/' | relative_url }}).
+For lesson planning, visit [the page for teachers]({{ '/teach/' | relative_url }}).
 
 ## Create new materials
 

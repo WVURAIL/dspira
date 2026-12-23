@@ -10,6 +10,7 @@ order: 4
 keywords: ["RTL-SDR", "Airspy", "AM", "FM radio", "modulation", "filter"]
 permalink: /dsplab-sdr/
 meta_description: "Use a software-defined radio with GNU Radio. Explore receiver settings, amplitude and frequency modulation, and an FM radio flowgraph."
+needs: "GNU Radio and a receiver"
 equipment: "GNU Radio, GQRX, an SDR receiver with its driver, an antenna, and computer audio output."
 preparation: "Complete the introductory lab first. Confirm receiver access in GQRX before building the FM radio flowgraph."
 ---

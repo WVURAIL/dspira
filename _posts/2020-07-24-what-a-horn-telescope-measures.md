@@ -9,6 +9,7 @@ categories: ['Observing']
 order: 2
 keywords: ["21 cm hydrogen line", "spectrum", "Milky Way", "Chromebook"]
 meta_description: "Find out what a horn radio telescope can measure. Explore hydrogen signals from the Milky Way and the main parts of the DSPIRA receiver."
+needs: "A browser"
 equipment: "A browser to read the example spectrum. No telescope is needed for this introduction."
 no_telescope: "Find the hydrogen peak near 1420.4 MHz in the sample spectrum. How does it differ from the receiver spike?"
 preparation: "Review what the hydrogen line and background represent before operating the spectrometer."

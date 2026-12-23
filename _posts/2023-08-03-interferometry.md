@@ -9,6 +9,7 @@ categories: ['Astronomy']
 order: 7
 keywords: ["interferometer", "fringes", "two horns"]
 meta_description: "Learn how two horn telescopes work as an interferometer. Explore the theory, operating steps, and ways to interpret the measured spectra."
+needs: "A browser"
 equipment: "A browser and PDF reader for the theory. Practical observations require the equipment in the two-horn setup guide."
 preparation: "Review single-horn observations before this optional extension. Use the notebook for simulations or the setup guide for hardware work."
 optional: true
