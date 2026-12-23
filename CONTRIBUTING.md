@@ -12,12 +12,14 @@ Use the submission guide's download links to save these files. Save the Markdown
 
 ## Repository responsibilities
 
-- `dspira`: lessons, worksheets, teacher guides, lesson notebooks and examples, and website templates.
-- `dspira-software`: classroom telescope applications, DSPIRA processing blocks, and reusable observation-processing scripts.
-- `radio-research-software`: research applications, event detection, and transient experiments.
+- `dspira-site`: lessons, worksheets, teacher guides, lesson notebooks and examples, and website templates.
+- `dspira-software`: telescope programs, including Glen Langston's NSF programs, their processing blocks, and reusable observation-processing scripts.
 - `dspira-hardware`: board designs and fabrication files.
-- `lightwork`: numbered technical memos.
-- `wvurail.github.io`: the lab website.
+- `transient-search`: notebooks and GNU Radio graphs for finding pulsars and fast radio bursts.
+- `lightwork-memos`: numbered technical memos.
+- `rail.wvu.github.io`: the lab website.
+
+The older repositories stay as they are for people who still use them. Send changes to the ones above.
 
 Link to the authoritative application or hardware download instead of copying it here.
 Keep editable lesson originals with the lesson's other assets. Large datasets and
@@ -109,7 +111,7 @@ Figures, screenshots, and photographs belong in `images/<topic>/`.
 Guides and background handouts belong in `assets/lessons/<lesson-slug>/`.
 GNU Radio applications, flowgraphs, and reusable observation-processing scripts belong in `dspira-software`.
 Board designs and amplifier assembly references belong in `dspira-hardware`.
-Technical memos belong in `lightwork`. Link to their maintained files instead of uploading another copy.
+Technical memos belong in `lightwork-memos`. Link to their maintained files instead of uploading another copy.
 
 The former `FilesUploaded` directory is generated during publication for old links.
 Add new material to its proper source folder. Record future moves in `_data/legacy_assets.json` when existing public addresses must survive.

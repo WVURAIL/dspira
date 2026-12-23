@@ -14,7 +14,7 @@
       "id": "nsf",
       "title": "NSF configurations and diagnostic figures",
       "current_label": "Current NSF application catalog",
-      "current_url": "https://github.com/WVURAIL/radio-research-software/tree/main/applications/nsf"
+      "current_url": "https://github.com/WVURAIL/dspira-software/tree/main/applications/nsf"
     },
     {
       "id": "audio",
@@ -524,7 +524,7 @@
       ],
       "download_path": "/assets/history/radio-experiments/transients/observed-pulsar-detection-pipeline.ipynb",
       "python3_copy_path": "/assets/history/python3-copies/observed-pulsar-detection-pipeline-python3.ipynb",
-      "recovery_issue_url": "https://github.com/WVURAIL/radio-research-software/issues/1"
+      "recovery_issue_url": "https://github.com/WVURAIL/transient-search/issues/1"
     },
     {
       "id": "pulse-simulation-and-detection-pipeline",
@@ -575,7 +575,7 @@
       ],
       "download_path": "/assets/history/radio-experiments/transients/40-foot-telescope-pulsar-experiment.ipynb",
       "python3_copy_path": "/assets/history/python3-copies/40-foot-telescope-pulsar-experiment-python3.ipynb",
-      "recovery_issue_url": "https://github.com/WVURAIL/radio-research-software/issues/2"
+      "recovery_issue_url": "https://github.com/WVURAIL/transient-search/issues/2"
     },
     {
       "id": "pulse-in-beam-spectrum",

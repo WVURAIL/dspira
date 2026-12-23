@@ -116,7 +116,9 @@ told to. If you want to keep your changes, copy the file elsewhere first. Then:
 git stash
 ```
 
-which puts your changes aside so the pull can proceed.
+which puts your changes aside so the pull can proceed. It also brings back the supplied
+version of every settings and calibration file you changed. If you ran the NSF programs
+in this folder, first copy their `.conf`, `.not`, `.hot` and `.ast` files elsewhere.
 
 The first time you run that, git may stop and ask who you are:
 
@@ -134,7 +136,9 @@ Do exactly that, with your own name and email, then run `git stash` and
 
 ## Updating the GNU Radio blocks
 
-The full sequence for picking up new versions of `dspira-software`:
+A new version can need more packages, so first run the `apt-get install` command
+from the [installation lesson]({{ site.baseurl }}/install-software/) again.
+The full sequence for picking up new versions of `dspira-software` is then:
 
 ```bash
 cd dspira-software

@@ -35,7 +35,7 @@ The [asset directory guide](assets/README.md) lists the attachment folders and e
 - Lesson pages, worksheets, and teacher materials belong here.
 - Telescope applications, GNU Radio flowgraphs, and reusable observation-processing scripts belong in [dspira-software](https://github.com/WVURAIL/dspira-software).
 - Board designs and amplifier assembly references belong in [dspira-hardware](https://github.com/WVURAIL/dspira-hardware).
-- Technical memos belong in [LightWork](https://github.com/WVURAIL/lightwork).
+- Technical memos belong in [lightwork-memos](https://github.com/WVURAIL/lightwork-memos).
 
 Link to the maintained resource instead of uploading another copy.
 Keep original author credits, licenses, and editable files with the material.

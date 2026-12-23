@@ -6,7 +6,7 @@
    document.querySelectorAll("a[data-download]").forEach(function (link) {
       var source = new URL(link.href);
       if (source.origin !== "https://raw.githubusercontent.com" ||
-          !/^\/WVURAIL\/(dspira-software|radio-research-software)\/main\/.+\.grc$/.test(source.pathname)) return;
+          !/^\/WVURAIL\/(dspira-software|transient-search)\/main\/.+\.grc$/.test(source.pathname)) return;
       var filename = decodeURIComponent(source.pathname.split("/").pop());
       var pending = false;
       var status;

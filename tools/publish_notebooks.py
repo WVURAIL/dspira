@@ -17,7 +17,7 @@ from version_downloads import CanonicalURL
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / '_data/notebooks.json'
-REPOSITORY = 'WVURAIL/radio-research-software'
+REPOSITORY = 'WVURAIL/transient-search'
 
 
 def revision_value(value):
