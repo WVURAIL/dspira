@@ -14,7 +14,7 @@ preparation: "Review software compatibility and identify your receiver. Preserve
 ---
 
 The `dspira-software` repository contains the telescope applications and their processing blocks.
-These instructions target GNU Radio 3.10 on Ubuntu.
+These instructions are for GNU Radio 3.10 on Ubuntu 22.04, 24.04 or 26.04.
 The [software guide]({{ '/software/' | relative_url }}) records compatibility checks and remaining hardware testing.
 
 ## Install dependencies
@@ -23,10 +23,10 @@ Open a terminal and run:
 
 ```sh
 sudo apt-get update
-sudo apt-get install gnuradio-dev gr-osmosdr airspy cmake g++ git python3-h5py python3-matplotlib python3-yaml
+sudo apt-get install gnuradio-dev gr-osmosdr airspy cmake build-essential git python3-h5py python3-matplotlib python3-yaml python3-ephem
 ```
 
-For LimeSDR applications, also install `gr-limesdr` and check the receiver's driver requirements.
+For a LimeSDR, also install `gr-limesdr`. A PlutoSDR has [its own setup page]({{ '/PlutoSDR_installation' | relative_url }}).
 
 ## Install DSPIRA software
 
@@ -37,6 +37,7 @@ cmake -S . -B build -DPYTHON_EXECUTABLE=/usr/bin/python3
 cmake --build build
 ctest --test-dir build --output-on-failure
 sudo cmake --install build
+sudo ldconfig
 ```
 
 Check that Python can load the installed package:
@@ -49,10 +50,16 @@ Restart GNU Radio Companion. The installed processing blocks appear in its **DSP
 From your `dspira-software` folder, open `applications/spectrometry/calibrated-spectrometer.grc`.
 Configure [receiver settings]({{ '/Spectrometer_sourceblock_settings' | relative_url }}) and [recording paths]({{ '/HornOperation_runningSpectrometer' | relative_url }}).
 
+## Glen Langston's programs {#nsf-programs}
+
+The programs named in the [LightWork memos]({{ site.lab_url }}/lightwork/), such as `NsfIntegrate24.py`, are a package of their own, [lightwork-software](https://github.com/WVURAIL/lightwork-software).
+Its guide explains how to install them, record and calibrate. Both packages can be on one computer.
+
 ## Update an existing installation
 
 Preserve local receiver settings and customized flowgraphs first.
-From your `dspira-software` directory, run:
+A new version can need more packages, so run the `apt-get install` command at the top of this page again.
+Then, from your `dspira-software` directory, run:
 
 ```sh
 git status
@@ -61,6 +68,7 @@ cmake -S . -B build -DPYTHON_EXECUTABLE=/usr/bin/python3
 cmake --build build
 ctest --test-dir build --output-on-failure
 sudo cmake --install build
+sudo ldconfig
 ```
 
 If Git reports local changes, review and preserve them before continuing.
@@ -69,7 +77,7 @@ Reopen saved flowgraphs to regenerate their Python code with the current package
 
 ## Older environments
 
-Existing images may contain the former combined `gr-radio_astro` package.
+Existing images may contain the older `gr-radio_astro` package. It keeps working, and both packages can be on one computer.
 Use the current DSPIRA installation for new GNU Radio 3.10 setups.
 The [GNU Radio 3.8 guide]({{ '/gr_radio_astro_Installation_Ubuntu20' | relative_url }}) describes a frozen historical release.
 

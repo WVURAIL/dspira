@@ -32,7 +32,7 @@ A progress poster. They are replacing a voltage box and stepper motors with Rasp
 
 ## If you want to try this
 
-Find event detection and dedispersion in [radio research software](https://github.com/WVURAIL/radio-research-software).
+Find event detection in [lightwork-software](https://github.com/WVURAIL/lightwork-software) and a dedispersion block in [transient-search](https://github.com/WVURAIL/transient-search).
 The correlator and triggered CSV recorder are part of [DSPIRA software](https://github.com/WVURAIL/dspira-software). The [LightWork memo series]({{ site.lab_url }}/lightwork/) covers event capture in memos 023 and 027.
 
 The group's own site is at [wisrd.org](https://www.wisrd.org/).

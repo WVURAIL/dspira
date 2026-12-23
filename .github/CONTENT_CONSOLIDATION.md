@@ -1,5 +1,8 @@
 # Content consolidation
 
+This record uses the repository names of September 2026. `radio-research-software` is now `transient-search`.
+Glen Langston's programs, which it also held, are in `lightwork-software`.
+
 Useful materials now live as ordinary files in their active projects and have links from the DSPIRA website.
 The retained resources are stored in active repositories and do not depend on the deleted recovery releases.
 

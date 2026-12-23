@@ -5,16 +5,17 @@
 | Repository | Responsibility |
 | --- | --- |
 | dspira-site | Educational site, lessons, worksheets, teacher guides, small lesson-specific code |
-| dspira-software | Seven classroom telescope applications and twelve DSPIRA processing blocks |
-| radio-research-software | Research acquisition, event detection, and transient experiments; formerly gr-radio_astro |
-| dspira-hardware | Physical designs and fabrication files; formerly os_radio_astro_hw |
-| lightwork | Numbered technical memos |
+| dspira-software | Seven classroom telescope applications and twelve processing blocks; copied from gr-radio_astro |
+| dspira-hardware | Physical designs and fabrication files; copied from os_radio_astro_hw |
+| transient-search | Pulsar and fast radio burst search, 2019; called radio-research-software until December 2026; copied from gr-transient and gr-radio_astro |
+| lightwork-memos | Numbered technical memos; copied from lightwork |
+| lightwork-software | Glen Langston's programs and their eight blocks, which the memos describe; copied from gr-radio_astro |
 | rail.wvu.edu | Lab website published separately from the lessons |
 | rail-preview | Archived approval preview; the lesson build carries its own stylesheet checks |
 
+The older repositories stay as they are for people who still use them, with fixes only.
 DSPIRA applications and blocks have one maintained home in dspira-software.
-Migration manifests there record original paths and byte hashes.
-DSPIRA installs `gnuradio.dspira`; research retains `gnuradio.radio_astro`.
+DSPIRA installs `gnuradio.dspira`; the older gr-radio_astro package installs `gnuradio.radio_astro`. Both can be on one computer.
 Existing GRC identifiers are preserved so saved flowgraphs can be reopened.
 Regenerate saved flowgraphs after installing the new DSPIRA package.
 
@@ -23,9 +24,9 @@ Regenerate saved flowgraphs after installing the new DSPIRA package.
 The public map is generated from `_data/repository_links.json` and available at
 `/dspira/repository-map/` and `/dspira/repository-links.json`.
 
-- os_radio_astro_hw and gr-radio_astro still identify distinct repositories. Use the maintained hardware and research links.
-- Individual GitHub file moves have no redirect. The map includes replacement
-  flowgraph URLs and immutable original commit links.
+- os_radio_astro_hw and gr-radio_astro still identify distinct repositories. Use the maintained hardware and software links.
+- The older repositories keep their files at their original addresses. The map lists the
+  maintained copy of each file and a link to the original commit.
 - Archive-dependent websites and recovery downloads were retired after their releases were deleted.
 - See ARCHIVE_RETIREMENT.md for current hosting ownership and retained material.
 - Original commit messages, tags, citations, binary documents, and frozen research
@@ -77,8 +78,7 @@ The first teacher trial is prepared but has not been conducted.
 
 ## Software validation boundary
 
-The remaining research package passes nine QA tests.
-DSPIRA's moved implementations retain their original bytes and file notices.
+DSPIRA's copied implementations keep their file notices. Later corrections are in the Git history.
 All seven applications generate and pass syntax checks using the DSPIRA package alone.
 Block checks cover exports, averaging, and single-vector calibration and CSV capture.
 See dspira-software/docs/compatibility.md for compatibility results and remaining hardware checks.

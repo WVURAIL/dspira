@@ -15,7 +15,7 @@ python3 tools/check_notebook_pages.py --site _site
 ```
 
 Teaching sources live in `lesson-examples/`. Edit their `.ipynb` files, retaining plot descriptions in output metadata under `dspira_alt`.
-Research sources stay in `radio-research-software`; each build reads all four from one resolved commit.
+Research sources stay in `transient-search`; each build reads all four from one resolved commit.
 The daily publication check detects research updates as well as hardware updates.
 Notebook publication never executes code. It shows saved outputs when available and labels examples without saved outputs.
 It extracts static plots from older Matplotlib widgets and removes executable notebook HTML.

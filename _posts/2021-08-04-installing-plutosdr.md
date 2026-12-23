@@ -49,3 +49,7 @@ Follow the [receiver settings]({{ '/Spectrometer_sourceblock_settings' | relativ
 Set **LO Frequency** to `int(freq)` and **Sample Rate** to `int(samp_rate)`.
 Use `freq = 1421e6` and `samp_rate = 3.5e6` for this lesson.
 Confirm reception and calibration with your equipment before collecting observations.
+
+## Glen Langston's PlutoSDR programs
+
+The programs in [lightwork-software](https://github.com/WVURAIL/lightwork-software) for this receiver, such as `NsfIntegrate45`, use a [different driver](https://github.com/WVURAIL/lightwork-software/blob/main/docs/receivers.md#plutosdr).

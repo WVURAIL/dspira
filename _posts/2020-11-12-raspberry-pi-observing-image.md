@@ -18,6 +18,7 @@ preparation: "This is an optional historical setup route. Review image compatibi
 ### Glen Langston, October 21, 2020 {#glen-langston--2020-october-21}
 
 **Historical setup:** The 2020 guide is retained below, but its original download link for `NsfSdr-20Aug31.img.xz` now returns "not found." For maintained installation options and compatibility information, start with the [software guide]({{ '/software/' | relative_url }}).
+The programs in this guide, such as `NsfIntegrate24.py`, are now in [lightwork-software](https://github.com/WVURAIL/lightwork-software). Its guide explains how to install them, record and calibrate.
 
 [Download the illustrated guide (view PDF)]({{ site.baseurl }}/assets/lessons/software-setup/raspberry-pi-guide-2020.pdf){: .btn .btn-wvu-blue}
 

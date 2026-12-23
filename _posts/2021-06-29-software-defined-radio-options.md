@@ -18,7 +18,7 @@ A software-defined radio (SDR) is needed for digitizing the radio signal to feed
 
 Options:
 
-+ The SDR we prefer is the [Airspy R2](https://airspy.com/airspy-r2/), $169. This operates in a 10 MHz bandwidth and is the SDR that the DSPIRA software is coded for.
++ The SDR we prefer is the [Airspy R2](https://airspy.com/airspy-r2/), $169. This operates in a 10 MHz bandwidth and is the SDR that the classroom spectrometer is set up for.
 
 + A less expensive option is the [Airspy Mini](https://airspy.com/airspy-mini/), $99. It operates in a 6 MHz bandwidth. Only a minor adjustment to the software is needed if this SDR is used. For details see the [spectrometer source block settings page]({{ site.baseurl }}/Spectrometer_sourceblock_settings).
 
@@ -28,6 +28,8 @@ Options:
 
 + ADALM-PLUTO uses the PlutoSDR source block, which needs additional installation steps on Linux. Change both its sample rate and tuning frequency. For details see the [spectrometer source block settings page]({{ site.baseurl }}/Spectrometer_sourceblock_settings).
 
+
+Glen Langston's [programs](https://github.com/WVURAIL/lightwork-software#choose-a-program) come ready for the RTL-SDR, Airspy, Airspy Mini, PlutoSDR and SDRplay RSP1A.
 
 For source block changes, see the [spectrometer source block settings page]({{ site.baseurl }}/Spectrometer_sourceblock_settings).
 
