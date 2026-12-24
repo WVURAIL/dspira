@@ -106,6 +106,8 @@ FIR filters are mathematically fast and relatively easy to design and implement 
 
 We shall design FIR filters using the graphical tool that ships with GNU Radio. Install the additional dependency in a terminal: ``sudo apt install python3-pyqtgraph``. After installation, move the mouse to the window's top. In the taskbar, click ``tools``, then ``filter design tool``.
 
+On Ubuntu 24.04, the tool opens only if you start GNU Radio Companion from a terminal with ``PYQTGRAPH_QT_LIB=PyQt5 gnuradio-companion``.
+
 ![filterdesign]({{ site.baseurl }}/images/digital-filters/filter-design-tool.png)
 
 We shall design all our filters with this tool. There are several ways to design a filter. The most common is to use a window function.  First, design an ideal filter that may have an infinite impulse response. Multiply that response by a finite window to truncate it. The result is a finite impulse response filter whose frequency response is modified from that of the IIR filter. Multiplying by a window in time convolves the frequency response with the window's Fourier transform. [^source]
