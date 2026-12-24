@@ -19,8 +19,9 @@ INSPECT A TEXT FILE
                               Count records, including any header.
 
 PRACTICE WITH THE SAMPLE
-  Download quadrants_ii_iii_velocity_vs_longitude.csv from the institute
-  exercises. Open the folder containing it in a terminal. Try these lines.
+  Download quadrants_ii_iii_velocity_vs_longitude.csv from the Course page,
+  https://rail.wvu.edu/dspira/course/. Open the folder containing it in a
+  terminal. Try these lines.
 
   sample=quadrants_ii_iii_velocity_vs_longitude.csv
   head -n 2 "$sample"

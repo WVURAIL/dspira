@@ -11,4 +11,4 @@ meta_description: "Read the Green Bank Telescope drift scan notebook on DSPIRA. 
 
 [Download the earlier analysis with its ten saved plots]({{ '/lesson-examples/gbt-drift/gbt_drift_2017_notes.ipynb' | relative_url }}){: download="gbt_drift_2017_notes.ipynb" }.
 Compare the order of the plots with the example below.
-The [institute exercises]({{ '/institute/' | relative_url }}#read-the-drift-scan) explain how to check the calibration and elapsed time.
+The [exercise in the summer course]({{ '/course/' | relative_url }}#read-the-drift-scan) explains how to check the calibration and elapsed time.

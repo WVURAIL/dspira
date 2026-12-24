@@ -1,0 +1,6 @@
+*.pdf binary
+*.docx binary
+*.pptx binary
+
+# Keep the original bytes of the preserved experiment downloads.
+assets/history/radio-experiments/** -text whitespace=cr-at-eol

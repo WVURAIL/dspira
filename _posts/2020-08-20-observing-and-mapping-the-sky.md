@@ -42,7 +42,7 @@ What you do next depends on which sink you used.
 The current calibrated spectrometer saves two-column CSV files by default.
 Open those directly in a spreadsheet, or load them with `np.loadtxt(filename, delimiter=",")`.
 The HDF5 mapping commands below require raw, uncalibrated HDF5 spectra with frequency metadata and recorded pointing.
-The [polyphase spectrometers](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail/examples/dspira/spectrometry) in [gr-rail]({{ '/install-software/' | relative_url }}) record HDF5 files.
+The [polyphase spectrometers](https://github.com/WVURAIL/gr-radio_astro/tree/new-site/examples/dspira/spectrometry) in [gr-rail]({{ '/install-software/' | relative_url }}) record HDF5 files.
 Set their output folder, receiver settings, pointing, and notes before collecting data.
 Do not feed already calibrated CSV spectra into the HDF5 calibration procedure.
 
@@ -290,7 +290,7 @@ The 19,280 integrations span about 10.70 hours from the first integration timest
 * [Read the GBT drift scan notebook]({{ '/notebooks/gbt-drift/' | relative_url }}){: .btn .btn-wvu-blue}
 
 Start with the saved spectra. The team used a reference interval and assumed temperatures to estimate gain.
-[Check the gain and the elapsed time]({{ '/institute/' | relative_url }}#read-the-drift-scan) without the original HDF5 recording.
+[Check the gain and the elapsed time]({{ '/course/' | relative_url }}#read-the-drift-scan) without the original HDF5 recording.
 Compare the reference interval with the next 100 integrations.
 The frequency reversal, clock correction and integration ranges belong to this observation.
 

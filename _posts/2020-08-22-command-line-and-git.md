@@ -66,7 +66,7 @@ terminal.
 
 [Save the DSPIRA terminal reference (plain text)]({{ '/assets/lessons/institute/terminal-reference.txt' | relative_url }}){: download="terminal-reference.txt" }.
 Print a copy or keep it with your observation files.
-The [institute practice exercise]({{ '/institute/' | relative_url }}#inspect-a-recording) uses a sample CSV and leaves it unchanged.
+The [practice exercise in the summer course]({{ '/course/' | relative_url }}#inspect-a-recording) uses a sample CSV and leaves it unchanged.
 
 ---
 
@@ -79,12 +79,12 @@ Most of what these lessons ask of git is "get a copy" and "get the updates".
 Open a terminal, move to wherever you want the copy to live, and:
 
 ```bash
-git clone --branch gr-rail --single-branch https://github.com/WVURAIL/gr-radio_astro.git gr-rail
+git clone --branch new-site --single-branch https://github.com/WVURAIL/gr-radio_astro.git gr-rail
 ```
 
 That makes a folder named `gr-rail` with our telescope software in it.
 
-The address is the repository, which is where the files are kept. This one has several versions of our software, each on its own *branch*. `--branch gr-rail` picks the current one, and `--single-branch` leaves the others out. The last word is the name of your folder.
+The address is the repository, which is where the files are kept. This one has several versions of our software, each on its own *branch*. `--branch new-site` picks the current one, and `--single-branch` leaves the others out. The last word is the name of your folder.
 
 Many repositories need only `git clone` and the address. The folder then gets the repository's name.
 

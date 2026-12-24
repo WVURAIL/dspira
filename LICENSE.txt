@@ -1,0 +1,58 @@
+Third-party material on this branch.
+
+The lessons and code of DSPIRA are MIT (see LICENSE). This file covers the
+parts of the branch written by others. The MIT text below applies to the
+Bootstrap and Font Awesome stylesheets named in it.
+
+
+BOOTSTRAP 3.3.6 and 3.3.7
+-------------------------
+  Copyright 2011-2015 Twitter, Inc.   (3.3.6)
+  Copyright 2011-2016 Twitter, Inc.   (3.3.7)
+  https://github.com/twbs/bootstrap/blob/master/LICENSE
+
+Inlined by nbconvert into the two exported notebooks, about 246 KB apiece:
+
+  pages/iq-quadrature-sampling.html
+  lesson-examples/gbt-drift/gbt_rendered_2017.html
+
+
+FONT AWESOME 4.2.0 (stylesheet only)
+------------------------------------
+  Copyright Dave Gandy, http://fontawesome.io
+  http://fontawesome.io/license  (Font: SIL OFL 1.1, CSS: MIT)
+
+Also inlined into the same two notebook exports. Only the stylesheet is here.
+The font files it requests are not in this repository, so the OFL half of that
+dual licence does not apply, and the few icons it styles do not render on those
+two pages.
+
+
+SIGNAL SOURCE EXERCISES
+-----------------------
+  Written by John Makous, 2018, with corrections by Dylan Gormley.
+  GNU General Public License, version 3 or later
+
+The files in lesson-examples/signal-sources, with the license text beside them.
+
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

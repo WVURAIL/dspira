@@ -63,15 +63,15 @@ Clips from later lectures appear in the lessons that use them:
 
 ## The slides
 
-All thirteen, in the order they were given.
+All thirteen, in the order of the original site.
 
 ## Dr. Loren Anderson
 
-* [Units and scales (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/units-and-scales.pdf){: .btn .btn-wvu-blue}
+* [Units and scales (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/units-and-scales.pdf){: .btn .btn-wvu-blue} Slides by Markus Boettcher
 * [Motion of the sky (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/motion-of-the-sky.pdf){: .btn .btn-wvu-blue}
 * [Time and planning observations (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/time-and-planning-observations.pdf){: .btn .btn-wvu-blue}
 * [Gravity (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/gravity.pdf){: .btn .btn-wvu-blue}
-* [Dark matter (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/dark-matter.pdf){: .btn .btn-wvu-blue}
+* [Dark matter (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/dark-matter.pdf){: .btn .btn-wvu-blue} Slides by Mark Voit
 * [Galactic rotation curves (view PDF)]({{ site.baseurl }}/assets/lessons/lectures/astronomy/rotation-curves.pdf){: .btn .btn-wvu-blue}
 
 Gravity, dark matter, and rotation curves are the three that the

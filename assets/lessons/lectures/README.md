@@ -71,5 +71,5 @@ These third-party materials are not relicensed by their inclusion here.
 The [original source notice](SOURCE-NOTICE.txt) and [source license](SOURCE-LICENSE.txt) remain unchanged.
 Ask the named rights holder before adapting or redistributing third-party material.
 
-The [consolidation record](../../../.github/CONTENT_CONSOLIDATION.json) lists historical source paths and current destinations.
-The [compatibility map](../../../_data/legacy_assets.json) preserves old download addresses.
+The [consolidation record](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/dspira/docs/CONTENT_CONSOLIDATION.json) lists historical source paths and current destinations.
+The [compatibility map](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/dspira/_data/legacy_assets.json) preserves old download addresses.
