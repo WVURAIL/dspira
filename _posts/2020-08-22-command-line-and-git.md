@@ -66,7 +66,7 @@ terminal.
 
 [Save the DSPIRA terminal reference (plain text)]({{ '/assets/lessons/institute/terminal-reference.txt' | relative_url }}){: download="terminal-reference.txt" }.
 Print a copy or keep it with your observation files.
-The [practice exercise in the summer course]({{ '/course/' | relative_url }}#inspect-a-recording) uses a sample CSV and leaves it unchanged.
+The [practice exercise in the course]({{ '/course/' | relative_url }}#inspect-a-recording) uses a sample CSV and leaves it unchanged.
 
 ---
 

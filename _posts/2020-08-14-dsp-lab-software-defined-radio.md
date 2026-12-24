@@ -19,6 +19,8 @@ preparation: "Complete the introductory lab first. Confirm receiver access in GQ
 
 ## 2. Software-defined radio: Hardware
 
+No receiver yet? Read this lab and continue with [Lab 3]({{ site.baseurl }}/dsplab-fourier1/). You can build the FM radio later.
+
 In [Lab 1]({{ site.baseurl }}/dsplab-intro/) we learned how to work around GNU Radio Companion (GRC) and simulate signals and instruments. We shall now step into the real world with real signals. 
 
 <!-- TOC -->

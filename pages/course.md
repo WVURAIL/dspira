@@ -1,31 +1,42 @@
 ---
 layout: page
-title: The DSPIRA summer course
+title: The DSPIRA course
 permalink: /course/
-lead: Follow the seven labs in order. Use the lecture recordings, slides and exercises to prepare or to review.
-meta_description: "Follow the DSPIRA summer course for teachers. Work through seven labs in order, watch the lectures, find the slides and try two exercises with saved data."
+lead: For teachers, students and hobbyists who want to learn the subject. Follow the seven labs in order, at your own pace.
+meta_description: "Take the DSPIRA course, for teachers, students and hobbyists. Work through seven labs in order, watch the lectures, find the slides and try two exercises with saved data."
 ---
 
-DSPIRA stands for Digital Signal Processing in Radio Astronomy.
-West Virginia University ran this summer course for high school teachers, working with Green Bank Observatory.
-Summer groups met from 2017 through 2019.
-The labs start with simulated signals and end with observations of hydrogen in the Milky Way.
+The labs start with simulated signals and end with observations of hydrogen in the Milky Way. Lecture recordings and slides go with them.
+
+Planning a class? [For teachers]({{ '/teach/' | relative_url }}) shows where to start with the equipment that your class has.
+The labs are also in the list of [all {{ site.posts | size }} lessons]({{ '/all/' | relative_url }}), under their topics.
 
 ## Choose a starting point
 
 - **With a browser**, [read the drift scan](#read-the-drift-scan) and check the numbers with a calculator.
 - **With a spreadsheet or a terminal**, [inspect a recording](#inspect-a-recording) that has seven rows of data.
 - **With GNU Radio**, start at [Lab 1](#seven-labs) and compare your output at each step.
+- **With Python in a browser**, [fit a curve to seven measurements]({{ '/notebooks/velocity-curve/' | relative_url }}). There is nothing to install.
 - **To review the theory**, watch the [signal processing](#signal-processing-lectures) or [astronomy](#astronomy-lectures) lectures.
 
 ## What you need
 
-- **Labs 1, 3, 4 and 5:** a computer with [GNU Radio]({{ '/software/' | relative_url }}). Lab 4 also uses audio input and output.
+- **Labs 1, 3, 4 and 5:** a computer with [GNU Radio]({{ '/GNURadio_Installation' | relative_url }}). Lab 4 also uses audio input and output.
 - **Lab 2:** GNU Radio, a software-defined radio receiver and an antenna.
 - **Lab 6:** the [telescope parts]({{ '/BuildingHornTelescope_Overview' | relative_url }}), tools and space to build.
 - **Lab 7:** Python, and spectra recorded with a horn telescope. This site has no recordings to download. Without a telescope, [read the drift scan](#read-the-drift-scan) instead.
 
 Parts of Labs 1, 4 and 5 use a receiver. You can skip those parts.
+
+**No receiver yet?** Read Lab 2 and continue with Lab 3. You can build the FM radio later.
+
+**No Ubuntu?** Our installation steps are for Ubuntu Linux. You can [add it to a Windows computer]({{ '/Ubuntu_Installation' | relative_url }}) or [start it from a USB drive]({{ '/Install_Ubuntu_spectrometer_onFlashdrive' | relative_url }}).
+
+**A Mac?** DSPIRA has not been able to run GNU Radio on a Mac. [GNU Radio's own installation page](https://wiki.gnuradio.org/index.php/InstallingGR) covers macOS and Windows.
+
+**What should you know?** The labs were written for high school teachers. You make the programs by connecting blocks. Labs 1, 5 and 7 also use some Python.
+Some explanations use calculus (Labs 2, 3 and 5) or complex numbers (Labs 3 and 5).
+
 For help with a Linux terminal, read the [command line and Git guide]({{ '/CommandLine_and_Git/' | relative_url }}).
 
 ## Seven labs in order {#seven-labs}
@@ -146,6 +157,8 @@ It preserves the early cell order and ten static plots from August 3, 2017.
 Compare how the two versions introduce the reference spectrum and the uncalibrated data.
 
 ## Who taught the course
+
+DSPIRA stands for Digital Signal Processing in Radio Astronomy. West Virginia University ran this course in the summer for high school teachers, working with Green Bank Observatory. Summer groups met from 2017 through 2019.
 
 - **Principal investigators:** Natalia Schmid and Kevin Bandura, West Virginia University.
 - **Green Bank Observatory coordinator:** Richard Prestage.

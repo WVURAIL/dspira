@@ -7,14 +7,14 @@ lead: Browse earlier radio astronomy experiments, original files, and lab images
 meta_description: "Explore earlier DSPIRA radio astronomy experiments and lab images. Download original experiment files with source records and author credits."
 ---
 
-Useful course materials now have active homes. Browse [teaching downloads]({{ '/teaching-resources/' | relative_url }}) and [research examples]({{ '/research-examples/' | relative_url }}).
+Useful course materials now have active homes. Browse [teaching downloads]({{ '/teaching-resources/' | relative_url }}) and the [pulsar search]({{ '/research-examples/' | relative_url }}).
 
 Start with the [current lessons]({{ '/' | relative_url }}) when planning a class.
 The material below records earlier courses and research projects. Historical software may need older tools or unsupported hardware.
 
 ## The summer course
 
-[Follow the summer course]({{ '/course/' | relative_url }}): seven labs, the lectures and slides, and an exercise with a 2017 Green Bank Telescope observation.
+[Follow the course]({{ '/course/' | relative_url }}): seven labs, the lectures and slides, and an exercise with a 2017 Green Bank Telescope observation.
 It links the original plots and notes.
 
 [Build a waveform in the Fourier explorer]({{ '/fourier/' | relative_url }}).
@@ -36,6 +36,6 @@ These photographs, diagrams, and project graphics appeared on earlier versions o
 
 ## Finding current resources
 
-Use the [repository map]({{ '/repository-map/' | relative_url }}) to find maintained projects.
-The [software guide]({{ '/software/' | relative_url }}) covers gr-rail, with the telescope programs and their GNU Radio blocks.
-The [hardware guide]({{ '/hardware/' | relative_url }}) covers telescope construction and circuit designs.
+See [Parts and repositories]({{ '/repository-map/' | relative_url }}) to find maintained projects.
+[Telescope software]({{ '/software/' | relative_url }}) covers gr-rail, with the telescope programs and their GNU Radio blocks.
+[Build a telescope]({{ '/start/' | relative_url }}) covers telescope construction, and [Amplifier]({{ '/hardware/' | relative_url }}) covers circuit designs.

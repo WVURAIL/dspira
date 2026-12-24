@@ -72,5 +72,5 @@ All spectrometers except the LimeSDR demonstration need gr-rail installed.
 Open the moving average demonstration and press Generate first. The moving average comparison uses it.
 Check the output folder and receiver settings before you run a spectrometer.
 The spectrometers that record HDF5 files need your pointing and notes before you start.
-For telescope applications, return to the [software guide]({{ '/software/' | relative_url }}).
+For telescope applications, return to [Telescope software]({{ '/software/' | relative_url }}).
 For lecture slides, browse [teaching downloads]({{ '/teaching-resources/' | relative_url }}).

@@ -45,7 +45,10 @@ This page guides you through our primary tool, GNU Radio. GNU Radio is a popular
 
 ## 1.1. Installing GNU Radio
 
-[Software info]({{ site.baseurl }}/BuildingHorn_SoftwareInfo){: .btn .btn-wvu-blue}
+[Install GNU Radio]({{ site.baseurl }}/GNURadio_Installation) on Ubuntu Linux. You do not need gr-rail for this lab.
+
+No Ubuntu? You can [add it to a Windows computer]({{ site.baseurl }}/Ubuntu_Installation) or [start it from a USB drive]({{ site.baseurl }}/Install_Ubuntu_spectrometer_onFlashdrive).
+DSPIRA has not been able to run GNU Radio on a Mac. [GNU Radio's own installation page](https://wiki.gnuradio.org/index.php/InstallingGR) covers macOS and Windows.
 
 
 [↑ Back to top](#)
