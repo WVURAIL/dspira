@@ -1,0 +1,7 @@
+# Files that computers add by themselves
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+~$*
+.ipynb_checkpoints/
+__pycache__/

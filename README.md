@@ -1,43 +1,66 @@
-<span style="color:red"> NOTE: A MORE ACTIVELY UPDATED WEBSITE CAN BE FOUND HERE: [https://wvurail.org/dspira-lessons/](https://wvurail.org/dspira-lessons/)</span>
+# The DSPIRA course
 
-# DSP in Radio Astronomy
+A course in signal processing and radio astronomy. Its seven labs go from simulated signals to a telescope that detects hydrogen in the Milky Way. Lecture recordings and slides go with them.
 
-<!-- TOC -->
+**Who it is for:** teachers, students and hobbyists who want to learn the subject. To plan a class, see [cra](https://github.com/WVURAIL/cra/tree/new-site).
 
-- [DSP in Radio Astronomy](#dsp-in-radio-astronomy)
-    - [Introduction](#introduction)
-    - [Software Defined Radio](#software-defined-radio)
-    - [Labs](#labs)
+**Where to read it:** [rail.wvu.edu/dspira/course](https://rail.wvu.edu/dspira/course/). Come here to change something, or to get the notebooks and analysis scripts.
 
-<!-- /TOC -->
+**Related:** most of the labs use GNU Radio. Labs 6 and 7 use the telescope lessons in [dspira-lessons](https://github.com/WVURAIL/dspira-lessons/tree/new-site).
 
-## Introduction 
+Pranav Sanghavi and Kevin Bandura wrote the labs in 2017 for DSPIRA (Digital Signal Processing in Radio Astronomy), a summer program for high school teachers at West Virginia University.
 
-Digital Signal Processing in Radio Astronomy (DSPIRA) is an NSF Research Experiences for Teachers (RET) in Engineering and Computer Science Site at the West Virginia University Lane Department of Computer Science and Engineering. The Principal Investigators are Professors Natalia Schmid and Kevin Bandura. The GBO coordinator is Richard Prestage
+## What is here
 
-Aims of this program: 
-1. Prepare teachers to implement DSP projects with their students, exposing them to exciting STEM career opportunities;
-2. Inspire high school students to pursue careers in STEM disciplines; 
-3. Broaden the reach of the DSP activities developed through DSPIRA, and 
-4. Develop the communication / pedagogical skills of the teachers, project staff, graduate and undergraduate students. 
+| Path | What it is |
+| --- | --- |
+| [pages/course.md](pages/course.md) | The Course page, which puts everything in order |
+| [_posts](_posts/) | The labs and the lecture pages |
+| [assets/lessons/lectures](assets/lessons/lectures/) | The slides, as PDF and PowerPoint, with their credits |
+| [lesson-examples](lesson-examples/) | Notebooks and analysis scripts |
+| [images](images/) | Pictures, in one folder per lab |
 
-## Software Defined Radio
+## Which repository do you need?
 
-A software defined radio (SDR) is a “Radio in which some or all of the physical layer functions are software defined.” A radio is any kind of device that transmits and/or receives signals wirelessly in the radio frequency (RF) spectrum above 3 kHz. Traditional radio devices are defined by their hardware and are typically only usable in a specific frequency band and for a particular type of modulation. SDRs, on the other hand, perform most of the complex signal processing needed for modern communications systems at baseband, using digital signal processing (DSP). Analog hardware is then used to translate between a (complex-valued) baseband signal and its corresponding (real-valued) bandpass signal in a frequency band that is suitable for wireless transmission and reception. In its purest form, a SDR consists of an antenna and an analog-to-digital converter for the receiving part and a digital-to-analog converter connected to a power amplifier and an antenna for the transmitting part. All the filtering and signal processing then takes place in the digital domain that can be more precisely controlled in an economic fashion than is possible for traditional analog signal processing. In modern practice, DSP is used for frequencies up to several tens or a few hundreds of MHz and analog hardware is used for frequencies of several hundreds of MHz and beyond. Often the device that translates the digial baseband signal to the analog bandpass signal is referred to as the SDR and then the device (computer) that generates the digital baseband signal is referred to as the DSP.
+Each part of the lab's telescope projects has a page on the website and a repository:
 
-The main advantage of an SDR over a traditional radio is that (most of) the radio’s operating functions referred to as physical layer processing are implemented through modifiable and upgradable software and firmware on programmable devices such as field programmable gate arrays (FPGA), programmable System on a Chip (SoC), etc. The use of these technologies allows new wireless features and capabilities to be added to an existing radio system without replacing or modifying its hardware.
+| You want to | On the website | Repository |
+| --- | --- | --- |
+| Teach a class with ready activities and worksheets | [For teachers](https://rail.wvu.edu/dspira/teach/) | [cra](https://github.com/WVURAIL/cra/tree/new-site) |
+| Learn the subject, from signals to observations | [Course](https://rail.wvu.edu/dspira/course/) | **This one** |
+| Build a horn telescope and observe with it | [Build a telescope](https://rail.wvu.edu/dspira/start/) | [dspira-lessons](https://github.com/WVURAIL/dspira-lessons/tree/new-site) |
+| Run the telescope software, or use its GNU Radio blocks | [Telescope software](https://rail.wvu.edu/dspira/software/) | [gr-radio_astro](https://github.com/WVURAIL/gr-radio_astro/tree/new-site) |
+| Make the telescope's amplifier | [Amplifier](https://rail.wvu.edu/dspira/hardware/) | [os_radio_astro_hw](https://github.com/WVURAIL/os_radio_astro_hw/tree/new-site) |
+| Read what other telescope builders made and measured | [LightWork memos](https://rail.wvu.edu/lightwork/) | [lightwork](https://github.com/WVURAIL/lightwork/tree/new-site) |
+| See how a search for pulsars works | [Pulsar search](https://rail.wvu.edu/dspira/research-examples/) | [transient-search](https://github.com/WVURAIL/transient-search) |
+| Change the website itself | [rail.wvu.edu](https://rail.wvu.edu/) | [rail.wvu.github.io](https://github.com/WVURAIL/rail.wvu.github.io) |
 
-Modern Radio Astronomy is driven by algorithmic advances. As mentioned above, programmable hardware components makes designing a system robust and highly flexible. FPGAs are epecially used in almost all current and upcoming telescopes. Programming an FPGA is a skill in itself but one of the most used tools in FPGA developement involves coding in a fashion similar to the tools we shall work with vis-a-vis flowgraphs. The difference in implementation almost indistinuishable without peering at the guts (and relative perfomance which is due to different hardware involved). 
+[This picture](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/.github/REPOSITORIES.md) shows how they fit together.
 
-## Labs
+## Two versions
 
-We shall explore SDR through guided labs leading up to a project of building a radio telescope and do some science.
-The modules would be structure as below and you get begin by clicking [here](labs)
+- **`new-site`**, this branch, is the current version.
+- **`main`** is the original site from 2017, online at [wvurail.org/dspira](https://wvurail.org/dspira/). Lesson plans, papers and other websites link to it, so it gets fixes only.
 
-1. [Introduction to GNU Radio & Signals](labs/01)
-2. [First steps with SDR Hardware](labs/02)   
-3. [Introduction to Fourier Analysis](labs/03)   
-4. [Filters](labs/04)   
-5. [Fourier Analysis -- Expert Mode!](labs/05)
-6. [A Radio Telescope](labs/06)  
-7. [Observations](labs/07)
+Never merge one into the other.
+
+## Change something
+
+1. Edit the file on this branch. For a pull request, choose `new-site` as the base; GitHub suggests `main`.
+2. A check builds the whole website with your change.
+3. After the merge, the page is online within a day.
+
+You do not need a GitHub account for this. You can email a correction or a draft to rail@wvu.edu.
+
+To work on your own computer, download only this branch:
+
+```sh
+git clone --branch new-site --single-branch https://github.com/WVURAIL/dspira.git
+```
+
+[The contributor guide](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/dspira/CONTRIBUTING.md) explains how to add a lesson or slides.
+[This page](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/dspira/README.md#preview-the-site) shows how to preview the website with your copy of this branch: add `--course` and the name of its folder.
+
+## License
+
+MIT, see [LICENSE](LICENSE). It does not cover the lecture slides. The [slide credits](assets/lessons/lectures/README.md) say who wrote them.

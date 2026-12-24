@@ -1,0 +1,196 @@
+[
+  {
+    "title": "Teaching figures",
+    "documents": [
+      {
+        "title": "Frequency and radial velocity",
+        "pdf": "/assets/lessons/astronomy-figures/frequency-and-radial-velocity.pdf",
+        "editable": "/assets/lessons/astronomy-figures/frequency-and-radial-velocity.docx",
+        "format": "Word"
+      },
+      {
+        "title": "Galactic rotation geometry",
+        "pdf": "/assets/lessons/astronomy-figures/galactic-rotation.pdf",
+        "editable": "/assets/lessons/astronomy-figures/galactic-rotation.docx",
+        "format": "Word"
+      }
+    ]
+  },
+  {
+    "title": "Astronomy lecture slides",
+    "documents": [
+      {
+        "title": "All galaxies great and small",
+        "pdf": "/assets/lessons/lectures/astronomy/all-galaxies-great-and-small.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/all-galaxies-great-and-small.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Dark matter (2018 edition)",
+        "pdf": "/assets/lessons/lectures/astronomy/dark-matter-2018.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/dark-matter-2018.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Dark matter",
+        "pdf": "/assets/lessons/lectures/astronomy/dark-matter.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/dark-matter.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Discovery of the milky way",
+        "pdf": "/assets/lessons/lectures/astronomy/discovery-of-the-milky-way.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/discovery-of-the-milky-way.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Doppler effect and telescopes",
+        "pdf": "/assets/lessons/lectures/astronomy/doppler-effect-and-telescopes.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/doppler-effect-and-telescopes.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Galactic rotation (2018 edition)",
+        "pdf": "/assets/lessons/lectures/astronomy/galactic-rotation-2018.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/galactic-rotation-2018.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Galaxy interactions and dark matter",
+        "pdf": "/assets/lessons/lectures/astronomy/galaxy-interactions-and-dark-matter.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/galaxy-interactions-and-dark-matter.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Gravity",
+        "pdf": "/assets/lessons/lectures/astronomy/gravity.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/gravity.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Introduction to astronomy (2018 edition)",
+        "pdf": "/assets/lessons/lectures/astronomy/introduction-to-astronomy-2018.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/introduction-to-astronomy-2018.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Light and telescopes",
+        "pdf": "/assets/lessons/lectures/astronomy/light-and-telescopes.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/light-and-telescopes.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Motion of the sky (2018 edition)",
+        "pdf": "/assets/lessons/lectures/astronomy/motion-of-the-sky-2018.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/motion-of-the-sky-2018.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Motion of the sky",
+        "pdf": "/assets/lessons/lectures/astronomy/motion-of-the-sky.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/motion-of-the-sky.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Time, planning observations, and coordinate systems (2018 edition)",
+        "pdf": "/assets/lessons/lectures/astronomy/planning-observations-2018.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/planning-observations-2018.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Rotation curves",
+        "pdf": "/assets/lessons/lectures/astronomy/rotation-curves.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/rotation-curves.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Stars",
+        "pdf": "/assets/lessons/lectures/astronomy/stars.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/stars.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Stellar evolution",
+        "pdf": "/assets/lessons/lectures/astronomy/stellar-evolution.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/stellar-evolution.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Time and planning observations",
+        "pdf": "/assets/lessons/lectures/astronomy/time-and-planning-observations.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/time-and-planning-observations.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Units and scales",
+        "pdf": "/assets/lessons/lectures/astronomy/units-and-scales.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/units-and-scales.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Your observations (2018 edition)",
+        "pdf": "/assets/lessons/lectures/astronomy/your-observations-2018.pdf",
+        "editable": "/assets/lessons/lectures/astronomy/your-observations-2018.pptx",
+        "format": "PowerPoint"
+      }
+    ]
+  },
+  {
+    "title": "Digital signal processing slides",
+    "documents": [
+      {
+        "title": "Filters (2018 edition)",
+        "pdf": "/assets/lessons/lectures/digital-signal-processing/filters-2018.pdf",
+        "editable": "/assets/lessons/lectures/digital-signal-processing/filters-2018.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Fourier series project (2018 edition)",
+        "pdf": "/assets/lessons/lectures/digital-signal-processing/fourier-project-2018.pdf",
+        "editable": "/assets/lessons/lectures/digital-signal-processing/fourier-project-2018.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Fourier series (2018 edition)",
+        "pdf": "/assets/lessons/lectures/digital-signal-processing/fourier-series-2018.pdf",
+        "editable": "/assets/lessons/lectures/digital-signal-processing/fourier-series-2018.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Fourier transform (2018 edition)",
+        "pdf": "/assets/lessons/lectures/digital-signal-processing/fourier-transform-2018.pdf",
+        "editable": "/assets/lessons/lectures/digital-signal-processing/fourier-transform-2018.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Mixing and modulation (2018 edition)",
+        "pdf": "/assets/lessons/lectures/digital-signal-processing/mixing-2018.pdf",
+        "editable": "/assets/lessons/lectures/digital-signal-processing/mixing-2018.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Sampling (2018 edition)",
+        "pdf": "/assets/lessons/lectures/digital-signal-processing/sampling-2018.pdf",
+        "editable": "/assets/lessons/lectures/digital-signal-processing/sampling-2018.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Signal processing for radio astronomy (2018 edition)",
+        "pdf": "/assets/lessons/lectures/digital-signal-processing/signals-2018.pdf",
+        "editable": "/assets/lessons/lectures/digital-signal-processing/signals-2018.pptx",
+        "format": "PowerPoint"
+      }
+    ]
+  },
+  {
+    "title": "Radio astronomy slides",
+    "documents": [
+      {
+        "title": "Imaging and deconvolution — David J. Wilner, 2014",
+        "pdf": "/assets/lessons/lectures/radio-astronomy/imaging-and-deconvolution-wilner-2014.pdf",
+        "editable": "/assets/lessons/lectures/radio-astronomy/imaging-and-deconvolution-wilner-2014.pptx",
+        "format": "PowerPoint"
+      }
+    ]
+  }
+]
