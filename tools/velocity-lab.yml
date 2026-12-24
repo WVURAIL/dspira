@@ -1,2 +1,0 @@
-# Enable the launcher only when the same deployment also builds JupyterLite.
-velocity_lab: true

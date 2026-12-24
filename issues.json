@@ -1,0 +1,34 @@
+[
+ {
+  "number": 20,
+  "title": "Confirm three lesson details: insulation thickness, amplifier cost, velocity sign",
+  "state": "open",
+  "author": "djgormley",
+  "created": "2026-12-21T07:28:57Z",
+  "closed": null,
+  "labels": [
+   "question"
+  ],
+  "text": "Three details on the lesson pages need a check from someone who has built the telescope or taught the unit.\n\n- [ ] **Insulation thickness for the horn.** The 2021 drawings do not give a thickness. The [2017 horn instructions](https://rail.wvu.edu/dspira/assets/history/horn-assembly-2017.pdf) used ¾-inch foil-faced board, and the [horn assembly page](https://rail.wvu.edu/dspira/Horn_can) gives that as the 2017 value. Is ¾ inch still right?\n- [ ] **Cost of the amplifier parts.** The [receiver electronics page](https://rail.wvu.edu/dspira/categories/receiver-electronics/) says around $30. The [amplifier options page](https://rail.wvu.edu/dspira/LNA) and the [horn construction guide](https://rail.wvu.edu/dspira/Horn_Construction_Information) say about $60. Which is closer today?\n- [ ] **Sign of the velocities.** The teacher notes for [Part 1](https://rail.wvu.edu/dspira/assets/lessons/velocity-curve/part-1-teacher-notes.pdf) and [Part 2](https://rail.wvu.edu/dspira/assets/lessons/velocity-curve/part-2-teacher-notes.pdf) count motion away from us as positive, which is the usual convention in astronomy. The [sine fit notebook](https://github.com/WVURAIL/dspira-site/blob/main/lesson-examples/velocity-curve/galactic_plane_sine_fit.ipynb) counts motion toward us as positive. Should the notebook change to match? Its sample data and −9.4 km/s solar offset would need to change with it.\n"
+ },
+ {
+  "number": 43,
+  "title": "Recover the 40-foot telescope recordings (testfile.h5, testfile2.h5)",
+  "state": "open",
+  "author": "djgormley",
+  "created": "2026-10-23T17:46:35Z",
+  "closed": null,
+  "labels": [],
+  "text": "The historical notebook [Pulsar_detection_40ft.ipynb](https://github.com/WVURAIL/gr-transient/blob/1c2f2e2aab7117c9347a9714ee5ff5bf06e6a7e8/examples/Pulsar_detection_python/Pulsar_detection_40ft.ipynb) (2019-08-19) reads two local HDF5 recordings from the 40-foot telescope, `testfile.h5` and `testfile2.h5`, that were never committed and are not in any preserved repository.\n\nIf you have a copy, attach it here or share a download link. The DSPIRA [historical experiments page](https://rail.wvu.edu/dspira/history/experiments/) links to this issue."
+ },
+ {
+  "number": 42,
+  "title": "Recover the observed-pulsar recording (5434_003_chB.sdf)",
+  "state": "open",
+  "author": "djgormley",
+  "created": "2026-10-23T17:46:34Z",
+  "closed": null,
+  "labels": [],
+  "text": "The historical notebook [Pulsar_Detection_Pipeline.ipynb](https://github.com/WVURAIL/gr-transient/blob/e66fd1b86dcfb2cd8ecabf04437fdede4280c90b/examples/transient_jupyter_pipeline/Pulsar_Detection_Pipeline.ipynb) (2019-09-30) reads a local recording, `5434_003_chB.sdf`, that was never committed and is not in any preserved repository.\n\nIf you have a copy, attach it here or share a download link. The DSPIRA [historical experiments page](https://rail.wvu.edu/dspira/history/experiments/) links to this issue."
+ }
+]

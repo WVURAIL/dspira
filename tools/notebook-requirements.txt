@@ -1,3 +1,0 @@
-nbconvert==7.18.0
-beautifulsoup4==4.15.0
-bleach==6.4.0
