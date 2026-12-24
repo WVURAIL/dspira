@@ -1,0 +1,15 @@
+# Build the whole DSPIRA website with this branch and check it.
+# The steps are in WVURAIL/rail.wvu.github.io, .github/workflows/dspira.yml.
+name: Check
+on:
+  push:
+    branches: [new-site]
+  pull_request:
+    branches: [new-site]
+permissions:
+  contents: read
+jobs:
+  site:
+    uses: WVURAIL/rail.wvu.github.io/.github/workflows/dspira.yml@main
+    with:
+      part: course
