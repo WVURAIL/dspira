@@ -704,7 +704,7 @@
     </param>
     <param>
       <key>decim</key>
-      <value>int((integration_time)*samp_rate/vec_length)/int(display_integration*samp_rate/vec_length)</value>
+      <value>int((integration_time)*samp_rate/vec_length)//int(display_integration*samp_rate/vec_length)</value>
     </param>
     <param>
       <key>_enabled</key>
@@ -3747,6 +3747,10 @@
     <param>
       <key>vec_length</key>
       <value>vec_length</value>
+    </param>
+    <param>
+      <key>save_toggle</key>
+      <value>True</value>
     </param>
   </block>
   <connection>

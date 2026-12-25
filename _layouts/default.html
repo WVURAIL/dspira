@@ -6,6 +6,11 @@
     <title>{{ site.title | default: site.github.repository_name }} by {{ site.github.owner_name }}</title>
 
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <style>
+      .site-moved { margin: -50px -50px 30px; }
+      @media screen and (max-width: 480px) { .site-moved { margin: -15px -15px 15px; } }
+      @media print { .site-moved { margin: 0 0 20px; } }
+    </style>
     <meta name="viewport" content="width=device-width">
     <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>    
@@ -14,6 +19,7 @@
     <![endif]-->
   </head>
   <body>
+    {% include moved-banner.html %}
     <div class="wrapper">
       <header>
         <h1>{{ site.title | default: site.github.repository_name }}</h1>
@@ -24,7 +30,7 @@
         <h3><a href="{{ site.path }}/dspira/labs/">Labs</a></h3>
         <h3><a href="{{ site.path }}/dspira/resources/">Resources</a></h3>
         <h3><a href="{{ site.path }}/dspira/linux/">Linux Cheat Sheet</a></h3>
-        <h3><a href="https://drive.google.com/open?id=1SKVH2mWM725HXmFyRb3ysDgcLhqJ6Lwd"> Lessons </a></h3>
+        <h3><a href="https://drive.google.com/drive/folders/18yLzd1aN4zfvHI_1W8MB_NY1yc1OJdgc"> Lessons </a></h3>
         
 <div id="js_clock">       
 <script type="text/javascript">

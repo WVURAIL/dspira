@@ -5,6 +5,7 @@ layout: Default
 <title>Fourier Analysis</title>
 <link href="css/styles.css" rel="stylesheet" type="text/css">
 <meta name="viewport" content="width=device-width" />
+{% include moved-banner.html %}
 
 # Fourier Analysis
 
