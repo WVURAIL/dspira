@@ -35,10 +35,10 @@ You can use an out-of-tree module to instead save the data to an HDF5 file, whic
 
 [gnuradio OOT radio astronomy package ](https://github.com/WVURAIL/gr-radio_astro)
 
-0.)  Make sure swig is installed
+0.)  Make sure that the tools for the build are installed
 
 ```
-sudo apt install swig
+sudo apt install git cmake swig liborc-0.4-dev gnuradio-dev build-essential
 ```
 
 1.) Clone the repository into an appropriate folder/repository: 
@@ -53,6 +53,8 @@ git clone https://github.com/WVURAIL/gr-radio_astro.git
 cd gr-radio_astro
 mkdir build
 ```
+
+This version needs GNU Radio 3.10. With GNU Radio 3.7 (Ubuntu 18.04), now type `git checkout gr37-maint`. On Ubuntu 20.04, follow [these steps](https://wvurail.org/dspira-lessons/gr_radio_astro_Installation_Ubuntu20) instead.
 
 3.)  run cmake inside the build directory:
 
@@ -80,6 +82,8 @@ Blocks should now be available in gnuradio-companion.
  sudo apt install python-h5py
  sudo apt install python-ephem
  ```
+
+On Ubuntu 22.04 or newer, install `python3-h5py` and `python3-ephem` instead.
 
 Blocks should now be available in gnuradio-companion, in the 'radio_astro' section.
 

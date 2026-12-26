@@ -88,6 +88,8 @@ FIR filters are mathematically fast and relatively easier to design and implemen
 
 We shall design FIR filters using the graphical tool that ships with gnuradio. This tool requires an additional software dependency to work which can be installed by opening a new termina window and entering``sudo apt install python-qwt5-qt4``. Once the dependency is installed, in the taskbar (move mouse to the top of the window) click on ``tools`` and then ``filter design tool``
 
+On Ubuntu 20.04 or newer, skip this command: the package no longer exists, and GNU Radio already installs what the tool needs. If the tool does not open on Ubuntu 24.04, start GNU Radio from a terminal with ``PYQTGRAPH_QT_LIB=PyQt5 gnuradio-companion``. On Ubuntu 20.04, update GNU Radio first: ``sudo add-apt-repository ppa:gnuradio/gnuradio-releases-3.8``, then ``sudo apt update`` and ``sudo apt install gnuradio``.
+
 ![filterdesign](img/fdt.png)
 
 We shall design all our filters by graphically using this tool. Theoretically, there are several methods employed to design a filter. The most common used method is by designing a window function.  In the window design method, one first designs an ideal filter which may have an infinite time response (IIR) and then truncates the impulse response by multiplying it with a finite length window function. The result is a finite impulse response filter whose frequency response is modified from that of the IIR filter. Multiplying the infinite impulse by the window function in the time domain results in the frequency response of the IIR being convolved with the Fourier transform of the window function [^source]

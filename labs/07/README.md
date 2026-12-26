@@ -26,6 +26,8 @@ sudo apt install ipython ipython3
 sudo apt install jupyter
 ```
 
+On Ubuntu 20.04 or newer, leave `ipython` out of the first line, and type `ipython3` instead of `ipython` below.
+
 Depending on the kind of sink you use you have different kind of data formats - if you used the file sink defualt block the data is saved with``float32`` data in 4096 point vectors encoded in binary. You can reduce that data as follows:
 
 Open IPython from the folder/directory where your data is saved:
