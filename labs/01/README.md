@@ -1,7 +1,7 @@
 
 # 1. Introduction to GNU Radio and Signals
 
-This page shall guide you through our primary tool -- GNU Radio. GNU Radio is very popular and robust Software defined radio package. It is open source and is relatively very easy to use. All "coding" is done using flowgraphs comprised of  interconnected Digital Signal Processing (DSP) blocks. Most commonly used blocks come predefined as part of the software package however  one can program their own blocks as well. 
+This page shall guide you through our primary tool -- GNU Radio. GNU Radio is a very popular and robust Software defined radio package. It is open source and is relatively very easy to use. All "coding" is done using flowgraphs comprised of  interconnected Digital Signal Processing (DSP) blocks. Most commonly used blocks come predefined as part of the software package however  one can program their own blocks as well. 
 
 
 <!-- TOC -->
@@ -67,9 +67,9 @@ Sanity check as to whether the hardware is working (tunes to an local FM radio s
 
 ## 1.2. GQRX - It's cool
 
-[GQRX](http://gqrx.dk) is an application written using gnuradio. It acquired data from the dongle and has a set of preset options to manipulate said signals. It can even store raw data for custom decoding.
+[GQRX](http://gqrx.dk) is an application written using gnuradio. It acquires data from the dongle and has a set of preset options to manipulate said signals. It can even store raw data for custom decoding.
 
-First, we make sure our dongle is plugged into the USB see if it is detected by the computer by typing  ``airspy_info``. If we installed all software correctly it should return information about the dongle and no errors. If everything is in order the type in terminal:
+First, we make sure our dongle is plugged into the USB and see if it is detected by the computer by typing  ``airspy_info``. If we installed all software correctly it should return information about the dongle and no errors. If everything is in order then type in terminal:
 
 ``
 gqrx
@@ -79,7 +79,7 @@ It will open a window that looks like this.
 
 ![gqrx](img/gqrx2.png)
 
- If you are using for the first time the hardware setting window/(IO setting) should open automatically and also automatically detect the dongle.  If not chose ``AirSpy AIRSPY`` from the drop down. 
+ If you are using for the first time the hardware setting window/(IO setting) should open automatically and also automatically detect the dongle.  If not choose ``AirSpy AIRSPY`` from the drop down. 
 Otherwise you can open it by clicking on the "circuit board" icon next to the play triangle. The I/O device settings should look like this:
 
 ![io](img/gqrx3.png)
@@ -92,11 +92,11 @@ Hit play. Change the frequency to 100 Mhz. Notice the bright bands on the waterf
 
 ![io](img/gqrx5.png)
 
-Since the sample rate is very high (a feature of this particular hardware). We click on the "circuit board" button again and change input rate 2500000 (from the drop down). In the receiver options the right change ``Mode`` to ``WFM`` ( wideband FM ) from the drop down and et voila old timey over-the-air radio on your space-age computer.
+Since the sample rate is very high (a feature of this particular hardware). We click on the "circuit board" button again and change input rate to 2500000 (from the drop down). In the receiver options on the right change ``Mode`` to ``WFM`` ( wideband FM ) from the drop down and et voila old timey over-the-air radio on your space-age computer.
 
 ![io](img/gqrx6.png)
 
-We can use this application to receive even decode to all kinds of signals from 24 – 1800 Mhz. Check out [Section 2.4](../02/#24-fun-sdrgnu-radio-things)
+We can use this application to receive and even decode all kinds of signals from 24 – 1800 Mhz. Check out [Section 2.4](../02/#24-fun-sdrgnu-radio-things)
 
 [↑ Go to the Top of the Page](#)
 
@@ -140,7 +140,7 @@ We notice that the “Signal Source” block has two ports, a grey one on the le
 
 ![datatypes](img/06.png)
 
-GNU Radio uses a stream processing model to process large amounts of data in real-time as opposed to a array processing environment (like Matlab). In practice this means that each signal processing block has an independent scheduler running in its own execution thread and each block runs as fast as the CPU, dataflow, and buffer space allows. If there is a hardware source and/or sink that imposes a fixed rate (e.g., 44100 samples/sec for an audio signal, or 10 Msamples/sec for an SDR interface), then that determines the overall processing rate. But if both the source and the sink are implemented purely in software (like a signal generator feeding a time or frequency display), then some form of timing constraint must be imposed in software to limit the processing speed to a specified sampling rate. A special “Throttle” block that we will frequently encounter is used for this purpose. The figure below shows a “Throttle” block connected to the output of the “Signal Source” that we placed earlier. Click on one port follow it by clicking on the other port: this wires the output port of one block to the input port of another block. For the flowgraph to work both ports must use data of the same type (i.e., both ports must be of the same color). If they are of different types, then the arrow of the connection will be red instead of black. It is worth noticing that the word “Throttle” appears in red on the Throttle block, indicating that there is something *wrong* with this block in the flowgraph. Things that can go wrong are unspecified or undefined parameters or, as is the case above, connections to/from some ports are missing. If you see any red arrows or red writing in a flowgraph you will not be able to run the flowgraph until the offending condition has been fixed.
+GNU Radio uses a stream processing model to process large amounts of data in real-time as opposed to an array processing environment (like Matlab). In practice this means that each signal processing block has an independent scheduler running in its own execution thread and each block runs as fast as the CPU, dataflow, and buffer space allows. If there is a hardware source and/or sink that imposes a fixed rate (e.g., 44100 samples/sec for an audio signal, or 10 Msamples/sec for an SDR interface), then that determines the overall processing rate. But if both the source and the sink are implemented purely in software (like a signal generator feeding a time or frequency display), then some form of timing constraint must be imposed in software to limit the processing speed to a specified sampling rate. A special “Throttle” block that we will frequently encounter is used for this purpose. The figure below shows a “Throttle” block connected to the output of the “Signal Source” that we placed earlier. Click on one port follow it by clicking on the other port: this wires the output port of one block to the input port of another block. For the flowgraph to work both ports must use data of the same type (i.e., both ports must be of the same color). If they are of different types, then the arrow of the connection will be red instead of black. It is worth noticing that the word “Throttle” appears in red on the Throttle block, indicating that there is something *wrong* with this block in the flowgraph. Things that can go wrong are unspecified or undefined parameters or, as is the case above, connections to/from some ports are missing. If you see any red arrows or red writing in a flowgraph you will not be able to run the flowgraph until the offending condition has been fixed.
 
 ![throttle blocking](img/07.png)
 
@@ -159,7 +159,7 @@ Now you can run the flowgraph by clicking on the green triangle above the canvas
 
 ### 1.3.2. A Cosine Waveform Generator with Variable Frequency and Sound
 
-We can start from the ``ex01_1.grc`` flowgraph from our first exercise. Under “GUI Widgets” and “QT” select “QT GUI Range”. Double- click on the block so that you get to see its Properties. Change the “ID” from ``variable_qtgui_range_0`` to ``f0``. For the “Default Value” enter ``1000``. For the “Start” and the “Stop” values enter ``-2000`` and ``2000``, respectively. Next we double-click on the “Signal Source” block and change the “Frequency” entry from ``1000`` to ``f0``. The respective windows look like below:
+We can start from the ``ex01_1.grc`` flowgraph from our first exercise. Under “GUI Widgets” and “QT” select “QT GUI Range”. Double-click on the block so that you get to see its Properties. Change the “ID” from ``variable_qtgui_range_0`` to ``f0``. For the “Default Value” enter ``1000``. For the “Start” and the “Stop” values enter ``-2000`` and ``2000``, respectively. Next we double-click on the “Signal Source” block and change the “Frequency” entry from ``1000`` to ``f0``. The respective windows look like below:
 
 ![signal source default freq](img/12.png)
 
@@ -199,7 +199,7 @@ Finally, double-click on the “Signal Source” block and modify the “Propert
 
 ![Waveform properties](img/19.png)
 
-Double click on the sinks and change to autoscale property to "Yes" respectively. Click the green triangle above the flowgraph or click on “Run” and “Execute” in the GRC menu bar. The output is as below:
+Double click on the sinks and change the autoscale property to "Yes" respectively. Click the green triangle above the flowgraph or click on “Run” and “Execute” in the GRC menu bar. The output is as below:
 
 ![Output 1](img/20.png)
 
@@ -224,7 +224,7 @@ We shall rearrange our signal generator with the following GUI Hints
 |Frequency Slider (1,0,1,1) | 				"		  | 
 |Time Display (2,0,1,1)		  | Frequency Display (2,1,1,1)|
 
-The GUI hints are updated as seen the following dialog boxes:
+The GUI hints are updated as seen in the following dialog boxes:
 
 ![GUI Hints](img/211.png)
 ![GUI Hints](img/212.png)
@@ -232,7 +232,7 @@ The GUI hints are updated as seen the following dialog boxes:
 ![GUI Hints](img/214.png)
 ![GUI Hints](img/215.png)
 
-This give the following Output:
+This gives the following Output:
 
 ![Output 1_rearranged](img/21.png)
 
@@ -240,7 +240,7 @@ This give the following Output:
 
 ## 1.4. GNU Radio and Python
 
-GNU Radio is written in python and the final code that does the magic is all in Python. Python is very powerful programing language known for its readability and versatility. The flow graphs created in GNU radio companion are converted into a Python script. All the predefined blocks are written in Python and/or C. One can make their own GNU Radio blocks by coding in Python or C. If you want to know how to do this in depth you can click on this guided tutorial [here](https://wiki.gnuradio.org/index.php/Guided_Tutorial_GNU_Radio_in_Python)
+GNU Radio is written in C++ and Python, and the final code that does the magic is all in Python. Python is a very powerful programing language known for its readability and versatility. The flow graphs created in GNU radio companion are converted into a Python script. All the predefined blocks are written in Python and/or C++. One can make their own GNU Radio blocks by coding in Python or C++. If you want to know how to do this in depth you can click on this guided tutorial [here](https://wiki.gnuradio.org/index.php/Guided_Tutorial_GNU_Radio_in_Python)
 
 
 ### 1.4.1. Arbitrary Function generation 
@@ -257,15 +257,15 @@ We shall import a standard library called ``numpy``. It allows us to make matric
 
 We shall make a rectangular pulse with variable width ``tau`` going from 0 to 10ms, we establish that range using the "QT GUI Range block"  
 
-The function shall be generated shall be generated using the following python code:
+The function shall be generated using the following python code:
 
 ```python
 np.hstack((np.ones(int(tau*samp_rate)), np.zeros(int((1-tau)*samp_rate))))
 ```
 
-Before we place our blocks, we need to add consider a "Tag Object" block [^stream]. It basically helps us synchronize the sinks when the generated *stream tag* associated with our vector source is stopped by the sink. This will alow us to observe the generated pulse. Vector Source has the “Repeat” field which is set to “Yes” so that the pulse of width tau is repeated periodically. Note the "Tag" field. The properties of the blocks are set as below:
+Before we place our blocks, we need to consider a "Tag Object" block [^stream]. It basically helps us synchronize the sinks when the generated *stream tag* associated with our vector source is stopped by the sink. This will allow us to observe the generated pulse. Vector Source has the “Repeat” field which is set to “Yes” so that the pulse of width tau is repeated periodically. Note the "Tag" field. The properties of the blocks are set as below:
 
-[^stream]: For a technical explaination of the block [click here](https://www.gnuradio.org/doc/doxygen-3.7/page_stream_tags.html)
+[^stream]: For a technical explanation of the block [click here](https://www.gnuradio.org/doc/doxygen-3.7/page_stream_tags.html)
 
 ![tau](img/24.png)
 ![tag](img/25.png)
@@ -285,23 +285,23 @@ We should then have the flowgraph and output that looks like this:
 
 ## 1.5. Note on the Frequency Display
 
-This particular display may not seem very intuitive for the those seeing it for the first time. It basically shows, as the name suggests, the 'frequency' components of the signal. This means the peaks in the graph represents the frequencies of the periodic signals that make up that particular signal. This is the basis of a very important concept called Fourier Analysis. Detailed discussions shall be done in class and systematically demonstrated in [Lab 3](../03) and [Lab 5](../05)
+This particular display may not seem very intuitive for those seeing it for the first time. It basically shows, as the name suggests, the 'frequency' components of the signal. This means the peaks in the graph represent the frequencies of the periodic signals that make up that particular signal. This is the basis of a very important concept called Fourier Analysis. Detailed discussions shall be done in class and systematically demonstrated in [Lab 3](../03) and [Lab 5](../05)
 
 
 ## 1.6. Exercises
 
-1. *Delaying Signals:* Use the "delay" block after the signal source and the value of delay can be controlled by a "GUI Range" to make a slider to have the delay change values from 0 to 2000.  See how the the signal changes in a time sink. **NOTE: The delay value indicates the delay in units of number of time samples. Each time sample is** $$ \frac{1}{\verb+samp_rate+} \rm{s} $$
+1. *Delaying Signals:* Use the "delay" block after the signal source and the value of delay can be controlled by a "GUI Range" to make a slider to have the delay change values from 0 to 2000.  See how the signal changes in a time sink. **NOTE: The delay value indicates the delay in units of number of time samples. Each time sample is** $$ \frac{1}{\verb+samp_rate+} \rm{s} $$
 
 2. GNU Radio has a host of "Math Operators" that will allow you to perform a host of operations:
 
 ![ex01_4_output](img/31.png). 
  	
-> Use mulitple signal generators from section [1.3.3](#133-a-general-waveform-generator) to add and subtract and multiply to form new waveforms.  We'll add the examples here!
+> Use multiple signal generators from section [1.3.3](#133-a-general-waveform-generator) to add and subtract and multiply to form new waveforms.  We'll add the examples here!
 
 
 ## 1.7. Random Discrete Signals
 
-Random signals are signals where the next value can be though of as chips drawn from a hat with many many values, where the exact number of chips with those values relative to each other can be given by an equation, the 'distribution'.  One of the simplest is a uniform random signal, where each value has an equal number of chips.  
+Random signals are signals where the next value can be thought of as chips drawn from a hat with many many values, where the exact number of chips with those values relative to each other can be given by an equation, the 'distribution'.  One of the simplest is a uniform random signal, where each value has an equal number of chips.  
 
 In GnuRadio we can create these signals with a 'Random Uniform Source' block.<!-- TOC -->
 
@@ -309,7 +309,7 @@ A very common distribution in nature is the 'gaussian' distribution.
 
 ## 1.8. Sampling
 
-Sampling can always be though of as the act of pulling the chips out of the hat, and rounding the value on the chip to the nearest integer. When a real signal is digitized by an analog to digital converter (ADC), every clock cycle, the level of the signal is measured and recorded to the nearest value.
+Sampling can always be thought of as the act of pulling the chips out of the hat, and rounding the value on the chip to the nearest integer. When a real signal is digitized by an analog to digital converter (ADC), every clock cycle, the level of the signal is measured and recorded to the nearest value.
 
 ## 1.9. Histograms
 
@@ -320,7 +320,7 @@ A histogram is a plot of the number of occurrences of the signal that occur betw
 Create the shown GnuRadio flowgraph.  
 ![sampling](img/sampling.png) 
 
-Use a random source between -10 and 10.  The random source only creates discrete integer values, so you also need and Int to Float block with a 'scale' which will multiply the incoming signal by the scale value.  
+Use a random source between -10 and 10.  The random source only creates discrete integer values, so you also need an Int to Float block with a 'scale' which will multiply the incoming signal by the scale value.  
 
 Run the flowgraph, with the scale factor at 1.  What does the time plot look like?  What does the histogram look like?  Now play with the scale factor.  Can the histogram have large gaps? Can you make the histogram look continuous?  What intuition do you gain from this about sampling a 'random' signal?  
 
@@ -333,7 +333,7 @@ Now again use a cosine input signal as you've used in a previous exercise.  What
 You are now ready to try to make your own gaussian noise block out of other blocks.  
 
 Create a new flowgraph in grc.
- We'll start by using a just a QLFSR block.  This is a 'linear feedback shift register'  block, which is a very simple way to create 'pseudorandom' noise.  Look [here](https://en.wikipedia.org/wiki/Linear-feedback_shift_register) for more details.  Set the type to float, the degree (how many elements in the shift register) to 32, repeat yes.  Change the seed to any number.  Leave the 'mask' at zero to get an 'optimal' source that wont repeat.  Try using other numbers to compare, 1075838979 is a nice choice for random looking data.  Use a histogram sink and a gui sink to look at the output.  Even though the output is only -1 or 1, without knowing the initial seed and how many cycles have gone by, the answer is random.
+ We'll start by using just a GLFSR Source block.  This is a 'linear feedback shift register'  block, which is a very simple way to create 'pseudorandom' noise.  Look [here](https://en.wikipedia.org/wiki/Linear-feedback_shift_register) for more details.  Set the type to float, the degree (how many elements in the shift register) to 32, repeat yes.  Change the seed to any number.  Leave the 'mask' at zero to get an 'optimal' source that repeats only after about 4.3 billion samples.  Try using other numbers to compare, 1075838979 is a nice choice for random looking data.  Use a histogram sink and a gui sink to look at the output.  Even though the output is only -1 or 1, without knowing the initial seed and how many cycles have gone by, the answer is random.
 
  Add a number of these sources together:
  ![gaussian](img/lfsr_noise.png)

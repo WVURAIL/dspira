@@ -44,14 +44,14 @@ multiplied signals.  With just the single incoming tone, demonstrate that you ca
 The Discrete Fourier Transform for N samples is given by:
 
 $$
-X[k] = \sum_{n=0}^{N-1} x[n] \cdot e^\frac{-2\pi kn}{N}
+X[k] = \sum_{n=0}^{N-1} x[n] \cdot e^\frac{-2\pi i kn}{N}
 $$
 
 Evaluating the DFT's sums directly involves $$ N^2 $$ complex multiplications and N(N−1) complex additions, of which $$ O(N) $$ operations can be saved by eliminating trivial operations such as multiplications by 1. Multiplications are particularly expensive computations. 
 
 Fast Fourier transform algorithms drastically reduce the computational complexity. The radix-2 Cooley–Tukey algorithm is a widely used FFT algorithm.  In comparison to the traditional DFT it can compute the same result with only $$ \frac{N}{2}log_2(N) $$ complex multiplications (again, ignoring simplifications of multiplications by 1 and similar) and $$ Nlog_2(N) $$ complex additions. 
 
-[Check out this link for a derviation of the Cooley-Tukey Algorithm](https://web.archive.org/web/20180217150951/http://en.dsplib.org/content/fft_dec_in_freq/fft_dec_in_freq.html)
+[Check out this link for a derivation of the Cooley-Tukey Algorithm](https://web.archive.org/web/20180217150951/http://en.dsplib.org/content/fft_dec_in_freq/fft_dec_in_freq.html)
 
 [↑ Go to the Top of the Page](#)
 
@@ -60,7 +60,7 @@ Fast Fourier transform algorithms drastically reduce the computational complexit
 The DFT implemented through a Cooley-Tukey Decimation in frequency FFT algorithm has the flowgraph shown below.
 ![8pfft](img/fft8p.png)
 
-Use appropriate Constant multiplies and and adders to construct the above in gnuradio ( Where W^{i} = $e^\frac{-2\pi ki}{8})$. Are the outputs the Valid frequency domain results? 
+Use appropriate Constant multiplies and adders to construct the above in gnuradio ( Where W^{i} = $e^\frac{-2\pi ki}{8})$. Are the outputs the Valid frequency domain results? 
 
 [↑ Go to the Top of the Page](#)
 
@@ -70,7 +70,7 @@ You now have the tools necessary to create the digital signal processing for a S
 
 1.  Separates the incoming radio signal into individual frequency components (breaks it into individual cosine wave amplitudes and phases at each frequency)
 2.  Measures the power in each of the cosine waves.
-3.  Integrates (Averages) to get get a more precise measurement of the power at each frequency.
+3.  Integrates (Averages) to get a more precise measurement of the power at each frequency.
 
 Use GnuRadio to create the signal processing chain to achieve this. Use an osmocom airspy source.  Use an FFT to separate frequency components. 
 
@@ -78,13 +78,13 @@ Use GnuRadio to create the signal processing chain to achieve this. Use an osmoc
 
 ## 5.4. The Spectrometer's purpose
 
-As mentioned above, A spectrometer is used to record and measure the spectral content of signals, such as radio waves received from astronomical sources. Specifically, a spectrometer measures the power spectral density (PSD, measured in units of $$W Hz^{−1}$$) of a signal. Analysis of spectral content can reveal details of radio sources, as well as properties of the intervening medium like galactic neutral hydrogen. The Power Spectral Density is given by the Wiener-Kinchin theorem for wide sense stationary signals as: 
+As mentioned above, A spectrometer is used to record and measure the spectral content of signals, such as radio waves received from astronomical sources. Specifically, a spectrometer measures the power spectral density (PSD, measured in units of $$W Hz^{−1}$$) of a signal. Analysis of spectral content can reveal details of radio sources, as well as properties of the intervening medium like galactic neutral hydrogen. The Power Spectral Density is given by the Wiener-Khinchin theorem for wide sense stationary signals as: 
 
 $$
-S_{xx}(\nu) = \int^{\infty}_{^-\infty}r_{xx}(\tau) e^{-2\pi i\nu\tau}d\tau
+S_{xx}(\nu) = \int^{\infty}_{-\infty}r_{xx}(\tau) e^{-2\pi i\nu\tau}d\tau
 $$
 $$
-r_{xx}= E[x(t)(x(t-\tau)]
+r_{xx}(\tau)= E[x(t)x^*(t-\tau)]
 $$
 and in the fourier domain
 $$
@@ -97,27 +97,27 @@ There are therefore two distinct classes of spectrometers: 1) ones that approxim
 ![the two spectrometers](img/spectro.png)
 [Credit](#image-credits)
 
-The one we made above is a Fourier transform filter bank. A filter bank is simply an array of band-pass filters, designed to split an input signal into multiple components . A spectrometer is referred to as a *analysis filterbank* where the output of each filter is squared and averaged.
+The one we made above is a Fourier transform filter bank. A filter bank is simply an array of band-pass filters, designed to split an input signal into multiple components . A spectrometer is referred to as an *analysis filterbank* where the output of each filter is squared and averaged.
 
 ## 5.5. The Window Field in the gnuradio FFT block
 
-The spectrometer we constructed effectively works as a array of band-pass FIR filters. If you recall FIR filters their design involves something called window-functions designed to optimize the filter response. The Discrete Fourier transform as it were uses the rectangular window function across each frequency channel. The response is non-ideal leading to spectral leakage i.e. the signal showing up in neighboring frequency channels. Below is a Demonstration of DFT leakage - a tone at 5.1MHz, sampled at 128MHz, and Fourier-transformed with 64 points, appears to varying levels in all the output frequency bins.
+The spectrometer we constructed effectively works as an array of band-pass FIR filters. If you recall FIR filters their design involves something called window-functions designed to optimize the filter response. The Discrete Fourier transform as it were uses the rectangular window function across each frequency channel. The response is non-ideal leading to spectral leakage i.e. the signal showing up in neighboring frequency channels. Below is a Demonstration of DFT leakage - a tone at 5.1MHz, sampled at 128MHz, and Fourier-transformed with 64 points, appears to varying levels in all the output frequency bins.
 
 ![specleak](img/specleak.png)
 [Credit](#image-credits)
 
-This can be improveed by using better windowing functions to properly define the frequency channel. Below are some commonly used windowing functions. 
+This can be improved by using better windowing functions to properly define the frequency channel. Below are some commonly used windowing functions. 
 
 ![windows](img/windows.png)
 [Credit](#image-credits)
 
-Note the frequncy response, the main lobe width and the attenuation of the side lobes determine how well defined are the frequency channels. The figures below illustrate the difference. The second plot shows the window response in some frequency bins, the ones with the higher side-lobes as responses of boxcar windows and the the lower side-lobes are of the hann window.
+Note the frequency response, the main lobe width and the attenuation of the side lobes determine how well defined are the frequency channels. The figures below illustrate the difference. The second plot shows the window response in some frequency bins, the ones with the higher side-lobes as responses of boxcar windows and the the lower side-lobes are of the hann window.
 
 ![fftvshan](img/fftvshann.png)
 [Credit](#image-credits)
 ![rectvshann](img/nwvsw.png)
 
-In your spectrometer flowgraph, change the window field in the FFT block and observe how the response of a tone ( a sinusoud signal ) changes for different windows. 
+In your spectrometer flowgraph, change the window field in the FFT block and observe how the response of a tone ( a sinusoid signal ) changes for different windows. 
 
 [↑ Go to the Top of the Page](#)
 
@@ -143,7 +143,7 @@ The same process, mathematically:
 $$
 y(n) = \sum_{p=0}^{P-1} x(n + pN) h(n+pN)
 $$
-Where, where the sub-filter coefficients $$h(n + pN)$$ correspond to what are called P-tap 'polyphase sub-filters'. The N such polyphase sub-filters that make up this operation, together with the following DFT stage, are collectively called a 'polyphase filter bank' ('PFB'). A realization of this filter bank is shown below:
+Where the sub-filter coefficients $$h(n + pN)$$ correspond to what are called P-tap 'polyphase sub-filters'. The N such polyphase sub-filters that make up this operation, together with the following DFT stage, are collectively called a 'polyphase filter bank' ('PFB'). A realization of this filter bank is shown below:
 
 ![pfbrealized](img/pfbrealized.png)
 
@@ -153,11 +153,11 @@ Where, where the sub-filter coefficients $$h(n + pN)$$ correspond to what are ca
 
 Add the polyphase filters to your spectrometer just before taking the FFT. Refer to the diagram above, the dotted squares are simply band-pass FIR filters. Use a hann/hamming window. 
 
-The ployphase filter can be realized by implementing following flowgraph:
+The polyphase filter can be realized by implementing following flowgraph:
 
 ![pfb](img/grcpfb1.png)
 
-The ``constant muliplier`` blocks are sections of the filter window as seen the diagram detailing the process above. The filter window is designed by using import block to import ``numpy`` and assigning three constant variables as:
+The ``constant multiplier`` blocks are sections of the filter window as seen in the diagram detailing the process above. The filter window is designed by using import block to import ``numpy`` and assigning three constant variables as:
 
 - sinc_sample_locations
 ```python
@@ -183,13 +183,13 @@ custom_window[0:vec_length]
 
 Save the spectrometer data for science! (Use File Sink)
 
-**NOTE: Our Low Noise Amplifier (LNA) needs to be powered to actually work. We can configure the airspy dongle by settign bias=1 in the device arguments field of the osmocom source block such as:**
+**NOTE: Our Low Noise Amplifier (LNA) needs to be powered to actually work. We can configure the airspy dongle by setting bias=1 in the device arguments field of the osmocom source block such as:**
 
 ![airspy bias](img/grcpfb2.png)
 
 ###### Image Credits
 
-1. The windows, the two types of spectrometers,fft vs hann resposnse [https://arxiv.org/pdf/1607.03579.pdf](https://arxiv.org/pdf/1607.03579.pdf)
+1. The windows, the two types of spectrometers,fft vs hann response [https://arxiv.org/pdf/1607.03579.pdf](https://arxiv.org/pdf/1607.03579.pdf)
 2. The PFB flowgraph, spectral leakage demo, [https://casper.berkeley.edu/wiki/The_Polyphase_Filter_Bank_Technique](https://casper.berkeley.edu/wiki/The_Polyphase_Filter_Bank_Technique)
 3. IQ diagram [https://www.dsprelated.com/showarticle/192.php](https://www.dsprelated.com/showarticle/192.php)
 

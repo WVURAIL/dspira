@@ -1,6 +1,6 @@
 # A Radio Telescope
 
-That's been a lot of Digital Signal Processing so let us just go ahead and build our radio telecope already!
+That's been a lot of Digital Signal Processing so let us just go ahead and build our radio telescope already!
 
 <!-- TOC -->
 - [A Radio Telescope](#a-radio-telescope)auto    

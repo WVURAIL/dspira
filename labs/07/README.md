@@ -1,6 +1,6 @@
 # Observations
 
-Lets use our telescopes! 
+Let's use our telescopes! 
 
 <!-- TOC -->
 
@@ -28,7 +28,7 @@ sudo apt install jupyter
 
 On Ubuntu 20.04 or newer, leave `ipython` out of the first line, and type `ipython3` instead of `ipython` below.
 
-Depending on the kind of sink you use you have different kind of data formats - if you used the file sink defualt block the data is saved with``float32`` data in 4096 point vectors encoded in binary. You can reduce that data as follows:
+Depending on the kind of sink you use you have different kind of data formats - if you used the file sink default block the data is saved with``float32`` data in 4096 point vectors encoded in binary. You can reduce that data as follows:
 
 Open IPython from the folder/directory where your data is saved:
 
@@ -44,14 +44,14 @@ ipython --pylab
 
 spec1 = np.fromfile("data",dtype=np.float32) # open 'data' in read mode and put all the data as a numpy array spec
 spec1.shape # .shape shows the array dimension.shape
-spec = spec.reshape((-1,4096)) # reshapes data into stacks of 4096 points
-spec.shape # get the shape of the new array. The frst number is the number of time intgrations
+spec = spec1.reshape((-1,4096)) # reshapes data into stacks of 4096 points
+spec.shape # get the shape of the new array. The first number is the number of time integrations
 
 ###############################################
 # save to a text file to open on excel or other
 ###############################################
 
-np.savetxt("reshapeddata.csv",np.transpose(spec),delimiter=',') # saved to file reshapeddata.txt with a comma delimiter
+np.savetxt("reshapeddata.csv",np.transpose(spec),delimiter=',') # saved to file reshapeddata.csv with a comma delimiter
 
 ##############################################
 # Plot
@@ -62,7 +62,7 @@ plot(spec[i]) # plots the i-th integration
 
 ```
 
-If you used the Out-of-Tree Module ``hdf5_sink`` your data is in the hdf5 (heirarchichal data format) format. You can reduce it such: 
+If you used the Out-of-Tree Module ``hdf5_sink`` your data is in the hdf5 (hierarchical data format) format. You can reduce it such: 
 
 ``` python 
 ##########################################
@@ -91,14 +91,14 @@ spectrum = f['spectrum'][:]          # get the spectrum data
 # save to a text file to open on excel or other
 ###############################################
 
-np.savetxt("reshapeddata.csv",np.transpose(spectrum),delimiter=',') # saved to file reshapeddata.txt with a comma delimiter
+np.savetxt("reshapeddata.csv",np.transpose(spectrum),delimiter=',') # saved to file reshapeddata.csv with a comma delimiter
 
 ############################################
 # plot
 ############################################
 
 fstart = f.attrs['freq_start']       # get the start frequency
-fstep = f.attrs['freq_step']         # get the stop frequency 
+fstep = f.attrs['freq_step']         # get the frequency step 
 flength = 4096                       # the number of points on the frequency axis, vector length
 freq = np.arange(flength)*fstep + fstart         # make an array of x-axis indices
 rcParams['axes.formatter.useoffset'] = False 
@@ -122,7 +122,7 @@ In the python directory:
 [https://github.com/WVURAIL/dspira/tree/master/python](https://github.com/WVURAIL/dspira/tree/master/python)
 
 There is a program called map_h1_hdf5_drift.py.  This can be used to take your
-drift scan data, and turn it into 2 csv (excel) files, h1map.csv and hitmap.csv.
+drift scan data, and turn it into 2 csv (excel) files, h1map_drift.csv and hitmap_drift.csv.
 
 to use the program:
 
@@ -150,7 +150,7 @@ So for example, create a directory 'my_observation' and then run:
 python map_h1_hdf5_drift.py -d ~/my_observation/ -n -79.872 -l 39.659
 ```
 
-will create the two csv files in your current directory.  If you haven't calibrated your data ahead of time, but ran the 'convert_to_temperature.py' to get a gain and tsys csv, us the '-g' and '-t' to point to where those files are stored.  
+will create the two csv files in your current directory.  If you haven't calibrated your data ahead of time, but ran the 'convert_to_temperature.py' to get a gain and tsys csv, use the '-g' and '-t' to point to where those files are stored.  
 
 You can now open the two map files in excel, where a true map will be (h1map/hitmap).
 To use python to make a plot, move the output csv files also into a new directory, say '~/my_observation_map/'
@@ -193,23 +193,23 @@ See below for a plot of frequency vs. radial velocity for neutral hydrogen.
 
 ### 7.3.2 From Velocities relative to us to relative to the Milky Way center.  
 
-What we want is the speed of the neutral hydrogen moving around the galactic center as a function of the distance away from the galactic center.  What we measure is not the velocity of the neutral hydrogen relative the galactic center, but instead relative to us along a given line of sight.  We can use as a given the speed of the earth around the galactic center as 200 km/s (current numbers are 180-250km/s) at a radius of 8 kpc (7-9 kpc).  (The speed of the earth around the sun is 30 km/s, so should be also taken into account for a more precise measurement, but we'll skip this for now.)
+What we want is the speed of the neutral hydrogen moving around the galactic center as a function of the distance away from the galactic center.  What we measure is not the velocity of the neutral hydrogen relative to the galactic center, but instead relative to us along a given line of sight.  We can use as a given the speed of the earth around the galactic center as 200 km/s (current numbers are 180-250km/s) at a radius of 8 kpc (7-9 kpc).  (The speed of the earth around the sun is 30 km/s, so should be also taken into account for a more precise measurement, but we'll skip this for now.)
 
 ![Galactic Rotation](img/galactic_rotation.png) 
 
-We'll use the *Tangent Point Method* to find the rotation speed at a given radius.  To do this, well assume that the fastest moving hydrogen along the line of sight for a given line of sight will be that which is closest to the center of the galaxy, since it will be also moving along the same line (See diagram).  With this assumption use the 'fastest' speed on a given line of sight (negative or positive) and convert it to a rotational velocity at that radius.  
+We'll use the *Tangent Point Method* to find the rotation speed at a given radius.  To do this, we'll assume that the fastest moving hydrogen along the line of sight for a given line of sight will be that which is closest to the center of the galaxy, since it will be also moving along the same line (See diagram).  With this assumption use the 'fastest' speed on a given line of sight (negative or positive) and convert it to a rotational velocity at that radius.  
 
 The radius will be given by:
 
-$$ R_l = R_e sin(l) $$
+$$ R_l = R_e |sin(l)| $$
 
-where $$ R_e $$ is the earth radius, and $$l$$ is the galactic longitude.  
+where $$ R_e $$ is the radius of the earth's orbit around the galactic center, and $$l$$ is the galactic longitude.  
 
-The radial velocity will be given by:
+The rotational velocity will be given by:
 
-$$ V_l = | V_{los} | + V_e sin(|l|) $$
+$$ V_l = | V_{los} | + V_e |sin(l)| $$
 
-Where $$ V_l $$ is the galactic rotational velocity, $$ V_{los} $$ is the maximal ( negative or positive ) velocity measured at that $$l$$, and $$ V_e $$ is the given earth radial velocity.  
+Where $$ V_l $$ is the galactic rotational velocity, $$ V_{los} $$ is the maximal ( negative or positive ) velocity measured at that $$l$$, and $$ V_e $$ is the given earth rotational velocity.  
 
 You now have all the ingredients to create a plot of the galactic rotation curve for the Milky Way, plotting rotational velocity as a function of radial distance away from the center.  
 
