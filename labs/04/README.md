@@ -70,7 +70,7 @@ Use a sine wave from the ``signal source`` and add noise to it (Discussed in Lab
 Observe the signal before and after the filtering.
 Cascade multiple 8 point average filters (i.e. connect end to start). This will require saving just your filter as a 'hier block' with two 'pad sources' and two 'pad sinks' (why two?).  Once the block is compiled, reload the blocks (refresh button in gnuradio-companion).  There should now be a "GRC Hier Blocks" section with your block named.  How does the signal change adding more and more averaging?
 
-*Note: There are two options for 'hier' block with or without 'QT GUI' appending hier. Choose the one without the 'QT GUI. Make sure you have to disabled blocks in your flowgraph *
+*Note: There are two options for 'hier' block with or without 'QT GUI' appending hier. Choose the one without the 'QT GUI. Make sure you have no disabled blocks in your flowgraph *
 
 [↑ Go to the Top of the Page](#)
 
