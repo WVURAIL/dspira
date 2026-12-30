@@ -7,7 +7,7 @@ Fourier Analysis is a very powerful tool that comes into play when we discuss pe
 - [1. Fourier Analysis](#1-fourier-analysis)
     - [3.1. Introduction](#31-introduction)
     - [3.2. Fourier Series](#32-fourier-series)
-        - [3.2.1. A Sqaure Wave](#321-a-sqaure-wave)
+        - [3.2.1. A Square Wave](#321-a-sqaure-wave)
         - [3.2.2. A Triangle Wave](#322-a-triangle-wave)
         - [3.2.3. A Sawtooth wave.](#323-a-sawtooth-wave)
     - [3.3. Fourier Series and Fourier Transforms](#33-fourier-series-and-fourier-transforms)
@@ -42,7 +42,9 @@ $$
 
 We shall explore this concept by making two waveforms using sinusoids:
 
-### 3.2.1. A Sqaure Wave
+<a id="321-a-sqaure-wave"></a>
+
+### 3.2.1. A Square Wave
 
 From [Lab 1](../01/), we have the function generator. We use that to make a square wave of amplitude = 1. 
 

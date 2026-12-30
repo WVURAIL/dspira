@@ -6,7 +6,7 @@ That's been a lot of Digital Signal Processing so let us just go ahead and build
 - [A Radio Telescope](#a-radio-telescope)auto    
     - [6.1. Horn Antenna](#61-horn-antenna)auto    
     - [6.2  21cm Low Noise Amplifier](#62--21cm-low-noise-amplifier)    
-    - [6.3 Spectrometer.](#63-spectrometer)auto        
+    - [6.3 Spectrometer](#63-spectrometer)auto        
     - [Updating software](#updating-software)autoauto<!-- /TOC -->
 
 ## 6.1. Horn Antenna 
@@ -25,7 +25,7 @@ A brief memo on the initial design and performance of the LNA is here:
 
 [LNA memo](https://github.com/WVURAIL/dspira/blob/master/labs/06/DSPIRA_memo2_LNA.pdf)
 
-## 6.3 Spectrometer.
+## 6.3 Spectrometer
 
 Use the spectrometer you designed in [Lab 5](../05)
 
