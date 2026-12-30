@@ -114,7 +114,7 @@ One way to demodulate the signal is to extract the message encoded in the freque
 $$
 x(t) = a \sin (f(t)t + \phi) \\
 \frac{d x(t)}{dt} = af(t) \cos(f(t)t + \phi) \\
-\ \ \  = A(t) \cos(f(t) + \phi)
+\ \ \  = A(t) \cos(f(t)t + \phi)
 $$
 
 For the FM signal 
