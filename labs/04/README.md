@@ -21,7 +21,7 @@ A filter changes the nature of the signal. A digital filter does so by manipulat
 
 ## 4.1. Introduction
 
-As we have seen in the previous lab every signal in the time domain has an equivalent representation in the frequency domain by way of the Fourier transform. Information in a signal can be distinctly displayed as a function of the three parameters: time, frequency and phase. Different filters are designed to manipulate the said information in the signal with respect the different parameters.
+As we have seen in the previous lab every signal in the time domain has an equivalent representation in the frequency domain by way of the Fourier transform. Information in a signal can be distinctly displayed as a function of the three parameters: time, frequency and phase. Different filters are designed to manipulate the said information in the signal with respect to the different parameters.
 
 Use for example the signal x as a function of time:
 $$ x(t) = A cos(\omega t + \phi) $$
@@ -36,12 +36,12 @@ we can then create filter that when the signal passes through it changes the amp
 - Low Pass: A filter which allows only frequencies *below* the cutoff frequency  to pass
 - High Pass: A filter which allows only frequencies *above* the cutoff frequency  to pass
 - Band Pass: A filter which allows only frequencies *between* a range of frequencies to pass
-- Band Stop: A filter which allows only frequencies *no within* a range of frequencies to pass
+- Band Stop: A filter which allows only frequencies *not within* a range of frequencies to pass
 - Pass-Band: The range of frequencies through which the signal passes
 - Stop Band: The range of frequencies through which no signal passes ideally.
 - Ripple: Oscillations from the expected straight line. 
 - Roll-off: The region between the end of the pass-band and a stop-band.
-- Finite Impulse Response (FIR) Filter:  A filter which has no feedback (or has feed-back that is carefully accounted for), such that an impulse (delta function or step) will have an output that eventually goes to zero.  
+- Finite Impulse Response (FIR) Filter:  A filter which has no feedback (or has feed-back that is carefully accounted for), such that an impulse (delta function) will have an output that eventually goes to zero.  
 - Infinite Impulse Response (IIR) Filter:  A filter with feedback. 
 
 ![diagram](img/1.png)
@@ -63,14 +63,14 @@ $$
 
 ### 4.2.1. Exercise 1: Noise Reduction
 
-Use a sine wave from the ``signal source`` and add noise to it (Discussed in Lab 1). Pass this to a 8-tap moving average filter. The flowgraph should resemble this diagram:
+Use a sine wave from the ``signal source`` and add noise to it (Discussed in Lab 1). Pass this to an 8-tap moving average filter. The flowgraph should resemble this diagram:
 
 ![8 point mvngavg](img/2.png)
 
 Observe the signal before and after the filtering.
 Cascade multiple 8 point average filters (i.e. connect end to start). This will require saving just your filter as a 'hier block' with two 'pad sources' and two 'pad sinks' (why two?).  Once the block is compiled, reload the blocks (refresh button in gnuradio-companion).  There should now be a "GRC Hier Blocks" section with your block named.  How does the signal change adding more and more averaging?
 
-*Note: There are two options for 'heir' block with or without 'QT GUI' appending heir. Choose the one without the 'QT GUI. Male sure you have to disabled blocks in your floegraph *
+*Note: There are two options for 'hier' block with or without 'QT GUI' appending hier. Choose the one without the 'QT GUI. Make sure you have to disabled blocks in your flowgraph *
 
 [↑ Go to the Top of the Page](#)
 
@@ -86,7 +86,7 @@ The flow diagram of an FIR filter is shown below, $$ x[n]\ and\ y[n] $$ are inpu
 
 FIR filters are mathematically fast and relatively easier to design and implement digitally. 
 
-We shall design FIR filters using the graphical tool that ships with gnuradio. This tool requires an additional software dependency to work which can be installed by opening a new termina window and entering``sudo apt install python-qwt5-qt4``. Once the dependency is installed, in the taskbar (move mouse to the top of the window) click on ``tools`` and then ``filter design tool``
+We shall design FIR filters using the graphical tool that ships with gnuradio. This tool requires an additional software dependency to work which can be installed by opening a new terminal window and entering ``sudo apt install python-qwt5-qt4``. Once the dependency is installed, in the taskbar (move mouse to the top of the window) click on ``tools`` and then ``filter design tool``
 
 On Ubuntu 20.04 or newer, skip this command: the package no longer exists, and GNU Radio already installs what the tool needs. If the tool does not open on Ubuntu 24.04, start GNU Radio from a terminal with ``PYQTGRAPH_QT_LIB=PyQt5 gnuradio-companion``. On Ubuntu 20.04, update GNU Radio first: ``sudo add-apt-repository ppa:gnuradio/gnuradio-releases-3.8``, then ``sudo apt update`` and ``sudo apt install gnuradio``.
 
@@ -120,9 +120,9 @@ Now let us extract just the fundamental frequencies by implementing low pass fil
 The outputs of the filters in the frequency sink should look like this by zooming in:
 ![fund. freq](img/freq.png)
 
-You may want to save the filtered audio to disk. Look for the the appropriate "sink" block to do so! You can try this with any other chord. Change the filters accordingly. [Click here](https://en.wikipedia.org/wiki/Piano_key_frequencies) for the frequency of every key on the piano. 
+You may want to save the filtered audio to disk. Look for the appropriate "sink" block to do so! You can try this with any other chord. Change the filters accordingly. [Click here](https://en.wikipedia.org/wiki/Piano_key_frequencies) for the frequency of every key on the piano. 
 
-Fun Fact: Using Fourier transforms and some cool filtering you can transcribe any chords in any any music piece. For example, [deciphering the "mystery" opening chord of the Beatles' *Hard Day's Night*](https://www.wired.com/2008/10/how-a-professor/)
+Fun Fact: Using Fourier transforms and some cool filtering you can transcribe any chords in any music piece. For example, [deciphering the "mystery" opening chord of the Beatles' *Hard Day's Night*](https://www.wired.com/2008/10/how-a-professor/)
 
 [↑ Go to the Top of the Page](#)
 
@@ -173,11 +173,11 @@ The flow diagram of an IIR filter is shown below, $$ x[n]\ and\ y[n] $$ are inpu
 
 ### 4.4.1. Classic Analog Filters
 
-Analog filters built using traditional circuit elements like inductors, resistors, capacitors, transistor, op-amps, etc. have mathematical approximations that allow us to implement them digitally. There are 4 types each excelling in one parameter while under-performing in another:
+Analog filters built using traditional circuit elements like inductors, resistors, capacitors, transistors, op-amps, etc. have mathematical approximations that allow us to implement them digitally. There are 4 types each excelling in one parameter while under-performing in another:
 
 - *Butterworth*: Flattest pass-band but a poor roll-off rate.
 
-- *Chebyshev*: Some pass-band ripple but a better (steeper) roll-off rate. Chebyshev filters where the ripple is only allowed in the pass-band are called type 1 filters. Chebyshev filters that have ripple only in the stop-band are called type 2 filters , but are are seldom used. Chebyshev filters have a poor phase response.
+- *Chebyshev*: Some pass-band ripple but a better (steeper) roll-off rate. Chebyshev filters where the ripple is only allowed in the pass-band are called type 1 filters. Chebyshev filters that have ripple only in the stop-band are called type 2 filters , but are seldom used. Chebyshev filters have a poor phase response.
 
 - *Elliptic*: Some pass- and stop-band ripple but with the steepest roll-off rate.
 
@@ -187,10 +187,10 @@ Analog filters built using traditional circuit elements like inductors, resistor
 
 ![Bessel](img/bessel.png)
 
-IIR or Infinite response filters are the closest digital implementations of these filters. 
+IIR or Infinite impulse response filters are the closest digital implementations of these filters. 
 
 ### 4.4.2. IIR Filter Design
 
-Now create an IIR filter to again pull out the fundamental frequency of the C-chord.  Do this again using the 'Filter design tool'.  When you use an IIR filter, the design is now in 'normalized' units of 'cycles/sample'. To get units of frequency, you must multiply by the sample rate/2 (fs/2) you are using.  So with a sample rate of 48000, you divide the frequency you want by 24000.  For an IIR filter you can use the "IIR Filter" block, where the feed-forward taps are the "b's" and the feed-back taps are the "a's".  Be sure to also select the 'new' style of taps.  How many coefficients (taps) are required for an IIR filter in comparison to an FIR filter with a similar response function?  More? Less?  Why?
+Now create an IIR filter to again pull out the fundamental frequency of the C-chord.  Do this again using the 'Filter design tool'.  When you use an IIR filter, the design is now in 'normalized' units of the Nyquist frequency (half the sample rate). To get units of frequency, you must multiply by the sample rate/2 (fs/2) you are using.  So with a sample rate of 48000, you divide the frequency you want by 24000.  For an IIR filter you can use the "IIR Filter" block, where the feed-forward taps are the "b's" and the feed-back taps are the "a's".  Be sure to also select the 'new' style of taps.  How many coefficients (taps) are required for an IIR filter in comparison to an FIR filter with a similar response function?  More? Less?  Why?
 
 [↑ Go to the Top of the Page](#) ... [Next Lab](../05)

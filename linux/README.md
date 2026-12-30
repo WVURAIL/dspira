@@ -8,10 +8,10 @@ The most used and bare minimum one must know to survive within the command line:
 |-----------|-------------|
 |**man [command]** |	**Display the help information for the specified command.** |
 |cd /directorypath |	Change to directory.|
-|cp [options] | source destination 	Copy files and directories. |
+|cp [options] source destination |	Copy files and directories. |
 |ls [options] |	List directory contents. |
 |mv [options] source destination |	Rename or move file(s) or directories. |
-|mkdir [options] | directory 	Create a new directory. |
+|mkdir [options] directory |	Create a new directory. |
 |locate filename |	Search a copy of your filesystem for the specified filename. |
 |pwd |	Display the pathname for the current directory. |
 |rm [options] directory |	Remove (delete) file(s) and/or directories. |
@@ -24,8 +24,8 @@ Other requently used commands:
 | Command 	| Description |
 |-----------|-------------|
 |cat [filename] |	Display file’s contents to the standard output device (usually your monitor).|
-|chmod [options] |mode filename 	Change a file’s permissions.|
-|chown [options] |filename 	Change who owns a file.|
+|chmod [options] mode filename |	Change a file’s permissions.|
+|chown [options] filename |	Change who owns a file.|
 |clear |	Clear a command line screen/window for a fresh start. |
 |date [options] |	Display or set the system date and time. |
 |df [options] |	Display used and available disk space. |
@@ -95,14 +95,14 @@ Aborting
 ```
 
 - Your changes on a file are spotted by the git software and it wants you to save your checkpoint or commit it or stash it away to forget about it
-- ideally you want to commit changes but if you are not authorised to push commits and you just want to get the updates software you stash it away.
+- ideally you want to commit changes but if you are not authorised to push commits and you just want to get the updated software you stash it away.
 - In terminal type:
 
 ```
 git stash
 ```
 
-- If you have not used git before it wanted to documnet you as the changer on the ledger you shoud get this:
+- If you have not used git before it wanted to document you as the changer on the ledger you should get this:
 
 ```
 *** Please tell me who you are.
@@ -128,7 +128,7 @@ Cannot save the current index state
 
 - Substitute your name and email
 
-- Run ``` git stast ``` again
+- Run ``` git stash ``` again
 - Run ``` git pull ``` again
 
 

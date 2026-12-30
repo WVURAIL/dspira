@@ -26,14 +26,14 @@ Simplifying this further for a general SDR hardware including the energy convers
 
 (EM Waves)))) >-(Antenna)-->(Amplifier)--->(Local Oscillators + Filters)-->(Analog to Digital Convertor)-->(networking control: usually USB)--->[Computer]
 
-Radio Waves excite electrons in the antenna and induces a current. The frequencies the antenna is most sensitive to is determined by the geometry of the antenna's design. The electric current is then initially amplified a bit. This amplifier is generally a "Low Noise Amplifier" because we want as little as possible in the antenna signal from the local electronics. Processing a signal at a fixed frequency gives a radio receiver improved performance so thus a local oscillator (LO) is used. It is an electronic oscillator used with a mixer to change the frequency of a signal. This frequency conversion process, also called heterodyning, produces the sum and difference frequencies from the frequency of the local oscillator and frequency of the input signal. The desired frequency is then filtered out and if required amplified again. The last step is the most crucial step where-in the signal is digitized to be sent to the computer to be manipulated by our gnuradio code!
+Radio Waves excite electrons in the antenna and induce a current. The frequencies the antenna is most sensitive to are determined by the geometry of the antenna's design. The electric current is then initially amplified a bit. This amplifier is generally a "Low Noise Amplifier" because we want as little as possible in the antenna signal from the local electronics. Processing a signal at a fixed frequency gives a radio receiver improved performance so thus a local oscillator (LO) is used. It is an electronic oscillator used with a mixer to change the frequency of a signal. This frequency conversion process, also called heterodyning, produces the sum and difference frequencies from the frequency of the local oscillator and frequency of the input signal. The desired frequency is then filtered out and if required amplified again. The last step is the most crucial step where-in the signal is digitized to be sent to the computer to be manipulated by our gnuradio code!
 
 [↑ Go to the Top of the Page](#)
 ## 2.2 Frequency Correction of the SDR Dongle
 
 The hardware is well made, but a precision clock is quite expensive. The frequency the "tuner" tunes to may be slightly off from the actual frequency it is tuning to. We can correct for that in the software.  For high-end SDR dongles this correction is virtually non existent but some low-end dongles have higher deviations!
 
-We can transmit a signal using a known and reliable tone. Then we use our receiver set up with gqrx to see the signal. If the incoming signal is exactly at the expected frequency then the intenral clock is working well. If not we look at the ``input controls`` tab in gqrx and change the ``freq. correction`` value until the peak is at the correct output.
+We can transmit a signal using a known and reliable tone. Then we use our receiver set up with gqrx to see the signal. If the incoming signal is exactly at the expected frequency then the internal clock is working well. If not we look at the ``input controls`` tab in gqrx and change the ``freq. correction`` value until the peak is at the correct output.
  This value will be different for all dongles.  It also changes with the temperature of the dongle.  It is interesting to watch this change as the dongle warms up. Note your value for future purposes. 
 
 [↑ Go to the Top of the Page](#)
@@ -49,7 +49,7 @@ $$
 f(t) = A \sin(\omega t + \phi).
 $$
 
-This sinusoid has 3 variables that can be altered ti change the function f(t). The first term, A, is called the magnitude, or amplitude of the sinusoid. The next term, $$\omega$$ is known as the frequency, and the last term, $$\phi$$ is known as the phase angle. We can encode our message in either of these three parameters.
+This sinusoid has 3 variables that can be altered to change the function f(t). The first term, A, is called the magnitude, or amplitude of the sinusoid. The next term, $$\omega$$ is known as the frequency, and the last term, $$\phi$$ is known as the phase angle. We can encode our message in any of these three parameters.
 
 The sinusoidal signal that is used in the modulation is known as the carrier signal, or simply "the carrier". The signal that is used in modulating the carrier signal (or sinusoidal signal) is known as the "data signal" or the "message signal".
 
@@ -63,7 +63,7 @@ It follows  from above we encode in the above three variables. Consequently, we 
 
 #### 2.3.1.1 Amplitude Modulation
 
-For our discussion of amplitide modulation consider a carrier wave of frequency $$f_c$$ and amplitude $$A$$ given by:
+For our discussion of amplitude modulation consider a carrier wave of frequency $$f_c$$ and amplitude $$A$$ given by:
 
 $$
 c(t) = A \cdot \sin(2 \pi f_c t).
@@ -99,13 +99,13 @@ As the name suggests the message signal is encoded in the frequency variable of 
 
 $$
 \begin{align} 
-y(t) & = A_c \cos \left( 2 \pi f(t) t \right) \\ 
-     & = A_{c} \cos \left( 2 \pi \left[ f_{c} + f_{\Delta} x_{m}(t) \right] t\right)\\ 
-     & = A_{c} \cos \left( 2 \pi f_{c} t + 2 \pi f_{\Delta} x_{m}(t) t \right) \\ 
+y(t) & = A_c \cos \left( 2 \pi \int_0^t f(u)\,du \right) \\ 
+     & = A_{c} \cos \left( 2 \pi \int_0^t \left[ f_{c} + f_{\Delta} x_{m}(u) \right] du\right)\\ 
+     & = A_{c} \cos \left( 2 \pi f_{c} t + 2 \pi f_{\Delta} \int_0^t x_{m}(u)\,du \right) \\ 
 \end{align}
 $$
 
-where $$f_{\Delta} is the sensitivity of the frequency modulator which adjusts how much bandwidth is used for the signal.
+where $$f_{\Delta}$$ is the sensitivity of the frequency modulator which adjusts how much bandwidth is used for the signal.
 
 ### 2.3.2 Let's Make our FM Radio
 
@@ -120,7 +120,7 @@ $$
 For the FM signal 
 
 $$
-y(t) = A_c \cos \left( 2 \pi f_c t + 2 \pi f_{\Delta} x_{m} (t) t  \right) \\
+y(t) = A_c \cos \left( 2 \pi f_c t + 2 \pi f_{\Delta} \int_0^t x_{m}(u)\,du  \right) \\
  \ \ \  = A_c cos ( \theta(t) )
 $$
 
@@ -152,23 +152,23 @@ The quadrature demodulator uses a different technique than differentiating the s
 
 ![LP Filter](img/7_1.png)
  
-**Resampling Signal**: Use the 'Rational Resampler' block. Resample the signal such that the frequency of the signal is a multiple of out output frequency. The output frequency ( 'out_rate') is the frequency at which the sound card accepts samples i.e. 48 kHz to play audio. The output frequency should still be near to the bandwhith of the message i.e. 200kHz. 192kHz ie 'out_rate' is the closest multiple of 48kHz to it. As noticed on the screen shot here is a new variable 'decimation == int(samp_rate/(2*channel_width))' 
+**Resampling Signal**: Use the 'Rational Resampler' block. Resample the signal such that the frequency of the signal is a multiple of our output frequency. The output frequency ( 'out_rate') is the frequency at which the sound card accepts samples i.e. 48 kHz to play audio. The output frequency should still be near to the bandwidth of the message i.e. 200kHz. 192kHz ie 'out_rate' is the closest multiple of 48kHz to it. As noticed on the screen shot here is a new variable 'decimation == int(samp_rate/(2*channel_width))' 
 
 ![resample](img/7_2.png)
 
 
-**Quadrature demodulation**: This block extracts the time dependend frequency component of the signal which is the audio signal.Use the quad demod block and fill in '(out_rate/(2*math.pi*channel_width))' in the gain field
+**Quadrature demodulation**: This block extracts the time dependent frequency component of the signal which is the audio signal. Use the quad demod block and fill in '(out_rate/(2*math.pi*channel_width))' in the gain field
 
 ![quaddemod](img/7_4.png)
 
-**Lowpass Filter**: Use a lowpass filter with the cutoff frequency at 18 kHz ( because human audio perfecption has an upper limit close to it). Enter the decimation value to downsample the signal coming in from 192kHz to 48kHz the rate at which the sound card works. 
+**Lowpass Filter**: Use a lowpass filter with the cutoff frequency at 18 kHz ( because human audio perception has an upper limit close to it). Enter the decimation value to downsample the signal coming in from 192kHz to 48kHz the rate at which the sound card works. 
 
 ![lp2](img/7_3.png)
 
 
 **_Play audio from an audio sink_**
 
-Lets capture some sweet tunes! 
+Let's capture some sweet tunes! 
 
 <!--
 Our FM Radio design GRC in its most basic has the following flow:
@@ -207,14 +207,14 @@ The choices made so far here may seem a bit arbitrary.  In the future we'll go i
 ## 2.4. Fun SDR/GNU Radio things
 
 1. AM Radio! (see above)
-2. Narrow Band FM ( same are FM but a narrower filter passband)
-3. [Listen to and get airplain ADS-B data](http://www.rtl-sdr.com/adsb-aircraft-radar-with-rtl-sdr/)
-To chekc it out on your own get this software: [dump1090](https://github.com/MalcolmRobb/dump1090) 
+2. Narrow Band FM ( same as FM but a narrower filter passband)
+3. [Listen to and get airplane ADS-B data](http://www.rtl-sdr.com/adsb-aircraft-radar-with-rtl-sdr/)
+To check it out on your own get this software: [dump1090](https://github.com/MalcolmRobb/dump1090) 
 4. Listen to HAM radio chatter ( usually amplitude modulated )
 5. EMS and police and local services radio. [local scanners and frequencies](https://www.radioreference.com/apps/db/)
 6. WeatherFAX. Get latest images of weather data from naval bases! [http://www.rtl-sdr.com/receiving-weather-rtty-rtl-sdr/](http://www.rtl-sdr.com/receiving-weather-rtty-rtl-sdr/)  
 7. Get satellite data (Receive and decode live satellite images of earth):
- These satellite transmit that these frequencies:
+ These satellites transmitted at these frequencies until NOAA retired them in 2025:
 NOAA 15 – 137.6200 MHz
 NOAA 18 – 137.9125 MHz
 NOAA 19 – 137.1000 MHz

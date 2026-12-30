@@ -40,7 +40,7 @@ f(x) = a_0 + \sum_{n=1}^{\infty} a_n cos(nx) + b_n sin(nx)
 $$ 
 
 
-We shall explore this concept by making two waveforms using sinosoids:
+We shall explore this concept by making two waveforms using sinusoids:
 
 ### 3.2.1. A Sqaure Wave
 
@@ -70,19 +70,19 @@ $$
 The corresponding Fourier series of the square wave with period $$2\pi$$
 
 $$
-f(x) = \frac{1}{2} + \sum_{n=1}^{\infty} \frac{2}{(2k-1)\pi} sin[(2k-1)x] \\
+f(x) = \frac{1}{2} + \sum_{k=1}^{\infty} \frac{2}{(2k-1)\pi} sin[(2k-1)x] \\
 \ \ \ = \frac{1}{2} + \frac{2}{\pi}sin(x) + \frac{2}{3\pi}sin(3x) + \frac{2}{5\pi}sin(5x) + \frac{2}{7\pi}sin(7x) + ... + + \frac{2}{n\pi}sin(nx)\ (\ n\ is\ odd)
 $$
 
-and for arbirary period P:
+and for arbitrary period P:
 
 $$
-f(x) = \frac{1}{2} + \sum_{n=1}^{\infty} \frac{2}{(2k-1)\pi} sin[\frac{2\pi}{P}(2k-1)x] \\
+f(x) = \frac{1}{2} + \sum_{k=1}^{\infty} \frac{2}{(2k-1)\pi} sin[\frac{2\pi}{P}(2k-1)x] \\
 \ \ \ = \frac{1}{2} + \frac{2}{\pi}sin(\frac{2\pi}{P}x) + \frac{2}{3\pi}sin(\frac{2\pi}{P}3x) + \frac{2}{5\pi}sin(\frac{2\pi}{P}5x) + \frac{2}{7\pi}sin(\frac{2\pi}{P}7x) + ... + + \frac{2}{n\pi}sin(\frac{2\pi}{P}nx)\ (\ n\ is\ odd)
 $$
 
 
-Use more and more sources to add additional sinusoids and see what waveform you get after each added term.  How many terms until you're square wave looks good?  5?  10?  
+Use more and more sources to add additional sinusoids and see what waveform you get after each added term.  How many terms until your square wave looks good?  5?  10?  
 
 
 
@@ -105,7 +105,7 @@ $$
 Its corresponding fourier series is:
 
 $$
-f(x) = \frac{1}{2} - \sum_{n=1}^{\infty} \frac{4}{(2k-1)^2\pi^2} cos[(2k-1)\pi x] \\
+f(x) = \frac{1}{2} - \sum_{k=1}^{\infty} \frac{4}{(2k-1)^2\pi^2} cos[(2k-1)\pi x] \\
 = \frac{1}{2} - \frac{4}{\pi^2}cos(\pi x) - \frac{4}{9\pi^2}cos(3 \pi x) - \frac{4}{25\pi^2}cos(5\pi x) - ...
 $$
 
@@ -120,7 +120,7 @@ It should give an output like this:
 
 ### 3.2.3. A Sawtooth wave.
 
-Now mathematically define a sawtooth wave and find it's Fourier series expansion.  Then create its flow-graph, again with more and more Fourier components.  Again, do you need more/less Fourier components as compared to a square or triangle wave?  
+Now mathematically define a sawtooth wave and find its Fourier series expansion.  Then create its flow-graph, again with more and more Fourier components.  Again, do you need more/less Fourier components as compared to a square or triangle wave?  
 
 ## 3.3. Fourier Series and Fourier Transforms
 
@@ -138,7 +138,7 @@ $$
 x(t) = \sum_{-\infty}^{\infty} c_n e^{jn\omega t}
 $$
 
-The co-effecients, $$ c_n $$ of $$ x(t) $$ (which  has the period $$ T $$ is given by the relation:
+The coefficients, $$ c_n $$ of $$ x(t) $$ (which  has the period $$ T $$ is given by the relation:
 
 $$
 c_n = \frac{1}{T} X(n\omega_o)
@@ -146,7 +146,7 @@ $$
 
 where $$X(\omega)$$ is the Fourier transform and $$\omega_o = \frac{2\pi}{T}$$
 
-**In summary, the Fourier series of a signal is a sum of sines and cosines. And, the Fourier transform decomposes the signal into it's its frequency components with their relative strength. This can be visually seen in a neat animation as shown below ( *credit: wikipedia* ) and in the next section**
+**In summary, the Fourier series of a signal is a sum of sines and cosines. And, the Fourier transform decomposes the signal into its frequency components with their relative strength. This can be visually seen in a neat animation as shown below ( *credit: wikipedia* ) and in the next section**
 
 ![animation FS](img/Fourier_series_and_transform.gif)
 
@@ -189,7 +189,7 @@ The FFT block is a special block which does the Fourier transform really fast. P
 
 Let us revisit Fourier transform by exploring the concept through their various properties. Refer to this [Table of Fourier Transform Pairs and Properties](https://ws.binghamton.edu/fowler/fowler%20personal%20page/EE301_files/FT%20Tables_rev3.pdf) and implement in gnuradio the following :
 
-1. Fourier Transform a Sinusoid and 
+1. Fourier Transform of a Sinusoid and 
 2. Fourier transform of the sinusoid delayed by one sample
 3. The output of the Fourier transform of a constant source of the value 1 is a dirac delta function. Find the FT of the dirac delta function and the dirac delta function time delayed.
 4. Fourier transform of $$ e^{j\omega_o t} $$
@@ -198,11 +198,11 @@ Let us revisit Fourier transform by exploring the concept through their various 
 
 Try to implement other properties from the link of fourier transform pairs and properties as well. 
 
-**NOTE: Use the ``FFT`` Block for the above exercises. Use complex sources. The `FFT` block takes an input vector and outputs a complex vector. Use to appropriate stream to vector and complex to real/imaginary convertor blocks where necessary**
+**NOTE: Use the ``FFT`` Block for the above exercises. Use complex sources. The `FFT` block takes an input vector and outputs a complex vector. Use the appropriate stream to vector and complex to real/imaginary convertor blocks where necessary**
 
 **The power of the FFT output is given by multiplying the complex output of the FFT by its complex conjugate**
 
-**Use vector sinks for signals that 'vectors' i.e. data comes out in chunks of a particular matrix size(vector length)**
+**Use vector sinks for signals that are 'vectors' i.e. data comes out in chunks of a particular matrix size(vector length)**
 
 [↑ Go to the Top of the Page](#)
 
