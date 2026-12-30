@@ -3,11 +3,11 @@
 That's been a lot of Digital Signal Processing so let us just go ahead and build our radio telescope already!
 
 <!-- TOC -->
-- [A Radio Telescope](#a-radio-telescope)auto    
-    - [6.1. Horn Antenna](#61-horn-antenna)auto    
+- [A Radio Telescope](#a-radio-telescope)    
+    - [6.1. Horn Antenna](#61-horn-antenna)    
     - [6.2  21cm Low Noise Amplifier](#62--21cm-low-noise-amplifier)    
-    - [6.3 Spectrometer](#63-spectrometer)auto        
-    - [Updating software](#updating-software)autoauto<!-- /TOC -->
+    - [6.3 Spectrometer](#63-spectrometer)        
+    - [Updating software](#updating-software)<!-- /TOC -->
 
 ## 6.1. Horn Antenna 
 

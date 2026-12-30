@@ -140,7 +140,7 @@ $$
 x(t) = \sum_{-\infty}^{\infty} c_n e^{jn\omega t}
 $$
 
-The coefficients, $$ c_n $$ of $$ x(t) $$ (which  has the period $$ T $$ is given by the relation:
+The coefficients, $$ c_n $$ of $$ x(t) $$ (which has the period $$ T $$) is given by the relation:
 
 $$
 c_n = \frac{1}{T} X(n\omega_o)

@@ -28,7 +28,7 @@ This page shall guide you through our primary tool -- GNU Radio. GNU Radio is a 
 
 ## 1.1. Installation Guide
 
-It is relative very easy to install *if you are installing on Linux*. We would recommend working on linux however installing on a macOS or windows system is, albeit very hard, possible. First, we install dependences.
+It is relatively easy to install *if you are installing on Linux*. We would recommend working on linux however installing on a macOS or windows system is, albeit very hard, possible. First, we install dependencies.
 
 Open terminal, ( open by right clicking on desktop and choosing open terminal from menu)
 
@@ -54,7 +54,7 @@ Plug in the box into the USB port. Open terminal and type ``airspy_info``. It sh
 ----
 
 <!--
-Sanity check as to whether the hardware is working (tunes to an local FM radio station at 100.1 Mhz) 
+Sanity check as to whether the hardware is working (tunes to an local FM radio station at 100.1 MHz) 
 
 ```bash
 	rtl_fm -f 100.1e6 -M wbfm -s 200000 -r 48000 - | aplay -r 48k -f S16_LE
@@ -88,7 +88,7 @@ Once it is all in order click play. The window should show the spectrum as such:
 
 ![spect out](img/gqrx4.png)
 
-Hit play. Change the frequency to 100 Mhz. Notice the bright bands on the waterfall and the peaks, these are local FM stations
+Hit play. Change the frequency to 100 MHz. Notice the bright bands on the waterfall and the peaks, these are local FM stations
 
 ![io](img/gqrx5.png)
 
@@ -96,7 +96,7 @@ Since the sample rate is very high (a feature of this particular hardware). We c
 
 ![io](img/gqrx6.png)
 
-We can use this application to receive and even decode all kinds of signals from 24 – 1800 Mhz. Check out [Section 2.4](../02/#24-fun-sdrgnu-radio-things)
+We can use this application to receive and even decode all kinds of signals from 24 – 1800 MHz. Check out [Section 2.4](../02/#24-fun-sdrgnu-radio-things)
 
 [↑ Go to the Top of the Page](#)
 
